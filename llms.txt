@@ -10,6 +10,7 @@
 - [Word Family](https://eduplay.cc/word-family/): Word family learning game.
 - [Word Pop](https://eduplay.cc/word-pop/): Word popping game.
 - [Quiet Garden](https://eduplay.cc/quiet-garden/): A calm garden-themed activity.
+- [Idiom Chain](https://eduplay.cc/idiom-chain/): Chinese idiom chaining game — link idioms by the last character, 201 idioms with pinyin and meanings.
 
 ## Blog
 
