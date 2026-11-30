@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PJ712EBEXJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PJ712EBEXJ');
+</script>
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&family=Ma+Shan+Zheng&display=swap">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title data-i18n-doc="page.title">EduPlay 成语接龙 — Free Online Chinese Idiom Chain Game</title>
+<meta name="description" content="EduPlay 成语接龙：免费在线中文成语游戏，用上一个成语的最后一字开头接出下一个成语，积累语文词汇，适合小学四至六年级。">
+<meta name="keywords" content="成语接龙,小学语文,成语游戏,中文成语,免费学习,EduPlay">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://eduplay.cc/idiom-chain/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eduplay.cc/idiom-chain/">
+<meta property="og:title" content="EduPlay 成语接龙 — 免费在线中文成语游戏">
+<meta property="og:description" content="用上一个成语的最后一字开头，接出下一个成语，积累语文词汇。">
+<meta property="og:image" content="https://eduplay.cc/og-cover.jpg">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="EduPlay">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EduPlay 成语接龙 — 免费在线中文成语游戏">
+<meta name="twitter:description" content="用上一个成语的最后一字开头，接出下一个成语，积累语文词汇。">
+<meta name="twitter:image" content="https://eduplay.cc/og-cover.jpg">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "EduPlay 成语接龙",
+  "url": "https://eduplay.cc/idiom-chain/",
+  "description": "用上一个成语的最后一字开头接出下一个成语，积累语文词汇，适合小学四至六年级。",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "zh-CN",
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  }
+}
+</script>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="css/idiom-chain.css">
+<script>window.__DICT = {
+  zh: {
+    'page.title': 'EduPlay 成语接龙 — 免费在线中文成语游戏',
+    'nav.games': '游戏大厅',
+    'nav.wordFamily': '词族点读',
+    'nav.wordMatch': '单词消消乐',
+    'nav.wordPop': '词力消消乐',
+    'nav.memoryFlip': '记忆翻牌',
+    'nav.mathBlitz': '数学口算',
+    'nav.idiomChain': '成语接龙',
+    'nav.blog': '学习博客',
+    'stat.score': '得分',
+    'stat.chain': '连龙',
+    'stat.sec': '秒',
+    'time.60': '60 秒',
+    'time.90': '90 秒',
+    'time.120': '120 秒',
+    'time.0': '无限制',
+    'btn.start': '▶ 开始游戏',
+    'btn.new': '🔄 换一题',
+    'btn.submit': '接龙',
+    'input.ph': '输入一个成语接龙…',
+    'hint.ready': '点击 <b>开始游戏</b>，用上一个成语的<b>最后一字</b>开头，接出下一个成语 🐉',
+    'hint.need': '请用「{ch}」开头的成语接龙',
+    'hint.loading': '正在加载成语库…',
+    'fb.good': '✅ 接上了！{w}：{m}',
+    'fb.used': '⚠️ 「{w}」已经接过了，换一个吧',
+    'fb.notfound': '❌ 成语库里没有「{w}」，再想想',
+    'fb.wrongchar': '❌ 要用「{ch}」开头的成语哦',
+    'fb.len': '❌ 成语一般是四个字',
+    'fb.stuck': '💡 提示：可以接「{w}」（{m}）',
+    'end.title': '时间到了！',
+    'end.sub': '本局接龙结束',
+    'end.score': '总分',
+    'end.chain': '🐉 最长连龙 ×{n}',
+    'end.acc': '🎯 正确率 {n}%',
+    'end.best': '🏆 历史最佳 {n} 分',
+    'end.again': '🔄 再来一局',
+    'end.chainwords': '本局接龙 ▾',
+    'end.chainwords.hide': '收起接龙 ▴',
+    'nav.sitemap': '网站地图',
+    'footer.tagline': '免费在线教育游戏，让学习更有趣 🎮'
+  },
+  en: {
+    'page.title': 'EduPlay Idiom Chain — Free Online Chinese Idiom Chain Game',
+    'nav.games': 'Game Hub',
+    'nav.wordFamily': 'Word Family',
+    'nav.wordMatch': 'Word Match',
+    'nav.wordPop': 'Word Pop',
+    'nav.memoryFlip': 'Memory Flip',
+    'nav.mathBlitz': 'Math Blitz',
+    'nav.idiomChain': 'Idiom Chain',
+    'nav.blog': 'Blog',
+    'stat.score': 'Score',
+    'stat.chain': 'Chain',
+    'stat.sec': 's',
+    'time.60': '60 s',
+    'time.90': '90 s',
+    'time.120': '120 s',
+    'time.0': 'No Limit',
+    'btn.start': '▶ Start Game',
+    'btn.new': '🔄 New Start',
+    'btn.submit': 'Link It',
+    'input.ph': 'Type an idiom to continue…',
+    'hint.ready': 'Tap <b>Start Game</b>, then continue the chain with an idiom starting with the <b>last character</b> of the previous one 🐉',
+    'hint.need': 'Continue with an idiom starting with 「{ch}」',
+    'hint.loading': 'Loading idiom bank…',
+    'fb.good': '✅ Linked! {w}: {m}',
+    'fb.used': '⚠️ "{w}" was already used — try another',
+    'fb.notfound': '❌ "{w}" is not in the idiom bank — think again',
+    'fb.wrongchar': '❌ It must start with 「{ch}」',
+    'fb.len': '❌ An idiom is usually 4 characters',
+    'fb.stuck': '💡 Hint: you could use "{w}" ({m})',
+    'end.title': "Time's up!",
+    'end.sub': 'Round over',
+    'end.score': 'Total Score',
+    'end.chain': '🐉 Longest Chain ×{n}',
+    'end.acc': '🎯 Accuracy {n}%',
+    'end.best': '🏆 Personal Best {n} pts',
+    'end.again': '🔄 Play Again',
+    'end.chainwords': 'Chain this round ▾',
+    'end.chainwords.hide': 'Hide chain ▴',
+    'nav.sitemap': 'Sitemap',
+    'footer.tagline': 'Free educational games that make learning fun 🎮'
+  }
+};</script>
+<script src="/js/i18n.js"></script>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="logo">Edu<span>Play</span></a>
+    <ul class="nav-links">
+      <li><a href="/" data-i18n="nav.games">Game Hub</a></li>
+      <li><a href="/word-family/" data-i18n="nav.wordFamily">Word Family</a></li>
+      <li><a href="/word-match/" data-i18n="nav.wordMatch">Word Match</a></li>
+      <li><a href="/word-pop/" data-i18n="nav.wordPop">Word Pop</a></li>
+      <li><a href="/memory-flip/" data-i18n="nav.memoryFlip">Memory Flip</a></li>
+      <li><a href="/math-blitz/" data-i18n="nav.mathBlitz">Math Blitz</a></li>
+      <li><a href="/idiom-chain/" style="color:var(--pink)" data-i18n="nav.idiomChain">Idiom Chain</a></li>
+      <li><a href="/blog/" data-i18n="nav.blog">Blog</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div id="app">
+  <div class="topbar">
+    <h1 class="logo">Edu<span>Play</span><span class="dot"></span></h1>
+    <div class="top-icons">
+      <div class="stat"><div class="stat-v" id="sScore">0</div><div class="stat-l" data-i18n="stat.score">Score</div></div>
+      <div class="stat"><div class="stat-v blue" id="sChain">0</div><div class="stat-l" data-i18n="stat.chain">Chain</div></div>
+      <div class="stat"><div class="stat-v" id="sTimer">–</div><div class="stat-l" data-i18n="stat.sec">s</div></div>
+    </div>
+  </div>
+
+  <div class="ctrl-row">
+    <select id="timeSel"><option value="60" selected data-i18n="time.60">60 s</option><option value="90" data-i18n="time.90">90 s</option><option value="120" data-i18n="time.120">120 s</option><option value="0" data-i18n="time.0">No Limit</option></select>
+    <button class="btn-go" id="startBtn" data-i18n="btn.start">▶ Start Game</button>
+    <button class="btn-go btn-alt" id="newBtn" data-i18n="btn.new">🔄 New Start</button>
+    <button class="btn-icon on" id="sndBtn">🔊</button>
+  </div>
+
+  <div class="timer-strip"><div class="timer-fill" id="tFill" style="width:100%"></div></div>
+  <div class="hint-box" id="hint" data-i18n-html="hint.ready">Tap <b>Start Game</b>, then continue the chain with an idiom starting with the <b>last character</b> of the previous one 🐉</div>
+
+  <div class="chain-card" id="chainCard">
+    <div class="chain-label" id="chainLabel">🐉</div>
+    <div class="chain-word" id="chainWord">一心一意</div>
+    <div class="chain-pinyin" id="chainPinyin">yī xīn yī yì</div>
+    <div class="chain-meaning" id="chainMeaning">专心致志，一心一意</div>
+    <div class="chain-next" id="chainNext">下一字：意</div>
+  </div>
+
+  <div class="input-row">
+    <input type="text" id="answer" maxlength="8" autocomplete="off" data-i18n-ph="input.ph" placeholder="输入一个成语接龙…">
+    <button class="btn-go" id="submitBtn" data-i18n="btn.submit">接龙</button>
+    <button class="btn-icon" id="hintBtn" title="💡">💡</button>
+  </div>
+  <div class="feedback" id="feedback"></div>
+
+  <div class="history-label" id="historyLabel"></div>
+  <div class="history" id="history"></div>
+</div>
+
+<footer>
+  <div><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/sitemap.xml" data-i18n="nav.sitemap">Sitemap</a> · <a href="mailto:hi@eduplay.cc">Contact</a></div>
+  <div data-i18n="footer.tagline">Free educational games that make learning fun 🎮</div>
+</footer>
+
+<script>
+/* ==================== IDIOM DATA ====================
+ * Bank file: /idiom-chain/data/idioms.json
+ * Accepted shapes (any one):
+ *   - [{"w":"一心一意","p":"yī xīn yī yì","m":"专心致志"}]
+ *   - [{"word":"一心一意","pinyin":"…","meaning":"…"}]
+ *   - ["一心一意","意气风发"]  (plain strings; pinyin/meaning blank)
+ */
+var FALLBACK=[
+  {w:'一心一意',p:'yī xīn yī yì',m:'专心致志'},
+  {w:'意气风发',p:'yì qì fēng fā',m:'精神振奋，气概豪迈'},
+  {w:'发奋图强',p:'fā fèn tú qiáng',m:'下定决心，努力求强'},
+  {w:'强词夺理',p:'qiǎng cí duó lǐ',m:'无理狡辩，硬说成有理'},
+  {w:'理直气壮',p:'lǐ zhí qì zhuàng',m:'理由充分，说话有气势'}
+];
+var BANK=[],BY_FIRST={};
+function norm(e){
+  if(typeof e==='string')return{w:e,p:'',m:''};
+  return{w:e.w||e.word||e.idiom||'',p:e.p||e.pinyin||'',m:e.m||e.meaning||''};
+}
+function buildBank(list){
+  BANK=list.map(norm).filter(function(e){return e.w&&e.w.length>=2});
+  BY_FIRST={};
+  BANK.forEach(function(e){
+    var k=e.w.charAt(0);
+    (BY_FIRST[k]=BY_FIRST[k]||[]).push(e);
+  });
+}
+function loadBank(){
+  return fetch('/idiom-chain/data/idioms.json').then(function(r){
+    if(!r.ok)throw new Error('no bank');
+    return r.json();
+  }).then(function(d){
+    var list=Array.isArray(d)?d:(d.idioms||d.data||[]);
+    if(!list.length)throw new Error('empty bank');
+    buildBank(list);
+  }).catch(function(){buildBank(FALLBACK)});
+}
+
+/* ==================== STATE ==================== */
+var G={score:0,chain:0,maxChain:0,errors:0,answers:0,timer:60,tMax:60,iv:null,
+  running:false,snd:true,cur:null,used:{},history:[]};
+var BEST_KEY='eduplay_idiom_best';
+function best(){try{return +(localStorage.getItem(BEST_KEY)||0)}catch(e){return 0}}
+function saveBest(v){try{localStorage.setItem(BEST_KEY,String(v))}catch(e){}}
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function lastChar(w){return w.charAt(w.length-1)}
+function shuffle(a){var b=a.slice();for(var i=b.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=b[i];b[i]=b[j];b[j]=t}return b}
+
+/* ==================== AUDIO ==================== */
+function playTone(f,d){if(!G.snd)return;try{var ac=new(window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),g=ac.createGain();o.connect(g);g.connect(ac.destination);o.frequency.value=f;o.type='sine';g.gain.setValueAtTime(0.08,ac.currentTime);g.gain.exponentialRampToValueAtTime(0.001,ac.currentTime+d);o.start(ac.currentTime);o.stop(ac.currentTime+d)}catch(e){}}
+
+/* ==================== UI ==================== */
+var $=function(id){return document.getElementById(id)};
+function renderCard(){
+  var c=G.cur;
+  $('chainWord').textContent=c.w;
+  $('chainPinyin').textContent=c.p||'';
+  $('chainMeaning').textContent=c.m||'';
+  $('chainNext').textContent='下一字：'+lastChar(c.w);
+  $('hint').innerHTML=EDU.t('hint.need',{ch:lastChar(c.w)});
+}
+function renderStats(){
+  $('sScore').textContent=G.score;
+  $('sChain').textContent=G.chain;
+  $('sTimer').textContent=G.tMax?G.timer:'–';
+  $('tFill').style.width=G.tMax?Math.max(0,G.timer/G.tMax*100)+'%':'100%';
+  $('tFill').classList.toggle('warn',G.tMax>0&&G.timer<=10);
+}
+function renderHistory(){
+  $('history').innerHTML=G.history.map(function(w,i){
+    return '<span class="hist-chip'+(i===G.history.length-1?' cur':'')+'">'+w+'</span>';
+  }).join('<span class="hist-arrow">→</span>');
+}
+function fb(msg,ok){
+  var el=$('feedback');
+  el.textContent=msg;
+  el.className='feedback '+(ok?'ok':'bad');
+}
+function newStart(){
+  G.cur=pick(BANK);
+  G.used={};G.used[G.cur.w]=1;
+  G.history=[G.cur.w];
+  renderCard();renderHistory();
+  $('answer').value='';$('answer').focus();
+}
+
+/* ==================== GAME FLOW ==================== */
+function startGame(){
+  stopTimer();
+  G.score=0;G.chain=0;G.maxChain=0;G.errors=0;G.answers=0;
+  G.tMax=+$('timeSel').value;G.timer=G.tMax;G.running=true;
+  newStart();
+  fb('',true);
+  renderStats();
+  if(G.tMax>0){
+    G.iv=setInterval(function(){
+      G.timer--;
+      renderStats();
+      if(G.timer<=0){endGame()}
+    },1000);
+  }
+}
+function stopTimer(){if(G.iv){clearInterval(G.iv);G.iv=null}}
+function endGame(){
+  stopTimer();G.running=false;
+  var acc=G.answers?Math.round((G.answers-G.errors)/G.answers*100):100;
+  var b=best();
+  if(G.score>b){saveBest(G.score);b=G.score}
+  var ov=document.createElement('div');
+  ov.className='overlay';
+  ov.innerHTML='<div class="modal"><div class="em">🐉</div><h2>'+EDU.t('end.title')+'</h2>'+
+    '<div class="sub">'+EDU.t('end.sub')+'</div>'+
+    '<span class="big">'+G.score+'</span><div class="big-label">'+EDU.t('end.score')+'</div>'+
+    '<div class="chips"><span class="chip">'+EDU.t('end.chain',{n:G.maxChain})+'</span>'+
+    '<span class="chip">'+EDU.t('end.acc',{n:acc})+'</span>'+
+    '<span class="chip">'+EDU.t('end.best',{n:b})+'</span></div>'+
+    '<button class="btn-go" id="againBtn">'+EDU.t('end.again')+'</button>'+
+    '<button class="btn-link" id="wordsBtn">'+EDU.t('end.chainwords')+'</button>'+
+    '<div class="word-list-wrap" id="wordList" style="display:none"></div></div>';
+  document.body.appendChild(ov);
+  $('againBtn').onclick=function(){ov.remove();startGame()};
+  $('wordsBtn').onclick=function(){
+    var wl=$('wordList');
+    var open=wl.style.display!=='none';
+    wl.style.display=open?'none':'block';
+    $('wordsBtn').textContent=open?EDU.t('end.chainwords'):EDU.t('end.chainwords.hide');
+    if(!open)wl.innerHTML=G.history.map(function(w){return '<div class="word-pair"><span class="en-w">'+w+'</span></div>'}).join('');
+  };
+  ov.onclick=function(e){if(e.target===ov)ov.remove()};
+}
+function submit(){
+  if(!G.running){startGame();return}
+  var v=$('answer').value.trim();
+  if(!v)return;
+  G.answers++;
+  var need=lastChar(G.cur.w);
+  if(v.length!==4){G.errors++;fb(EDU.t('fb.len'),false);playTone(160,0.2);return}
+  if(v.charAt(0)!==need){G.errors++;fb(EDU.t('fb.wrongchar',{ch:need}),false);playTone(160,0.2);return}
+  if(G.used[v]){G.errors++;fb(EDU.t('fb.used',{w:v}),false);playTone(160,0.2);return}
+  var hit=null;
+  for(var i=0;i<BANK.length;i++){if(BANK[i].w===v){hit=BANK[i];break}}
+  if(!hit){G.errors++;fb(EDU.t('fb.notfound',{w:v}),false);playTone(160,0.2);return}
+  G.cur=hit;G.used[v]=1;G.history.push(v);
+  G.chain++;G.maxChain=Math.max(G.maxChain,G.chain);
+  G.score+=10;
+  fb(EDU.t('fb.good',{w:v,m:hit.m||''}),true);
+  playTone(660,0.15);
+  renderCard();renderHistory();renderStats();
+  $('answer').value='';$('answer').focus();
+}
+function giveHint(){
+  if(!G.running)return;
+  var opts=(BY_FIRST[lastChar(G.cur.w)]||[]).filter(function(e){return !G.used[e.w]});
+  if(!opts.length){fb(EDU.t('fb.notfound',{w:'—'}),false);return}
+  var h=pick(opts);
+  fb(EDU.t('fb.stuck',{w:h.w,m:h.m||''}),true);
+}
+
+/* ==================== WIRING ==================== */
+$('startBtn').onclick=startGame;
+$('newBtn').onclick=function(){if(!G.running)startGame();else newStart()};
+$('submitBtn').onclick=submit;
+$('hintBtn').onclick=giveHint;
+$('sndBtn').onclick=function(){G.snd=!G.snd;this.classList.toggle('on',G.snd);this.textContent=G.snd?'🔊':'🔇'};
+$('answer').addEventListener('keydown',function(e){if(e.key==='Enter')submit()});
+document.addEventListener('visibilitychange',function(){if(document.hidden)stopTimer()});
+
+loadBank().then(function(){
+  newStart();
+  renderStats();
+});
+</script>
+</body>
+</html>
