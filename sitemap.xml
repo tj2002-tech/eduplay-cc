@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://eduplay.cc/</loc>
-    <lastmod>2026-06-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://eduplay.cc/word-match/</loc>
@@ -23,6 +23,10 @@
   <url>
     <loc>https://eduplay.cc/word-pop/</loc>
     <lastmod>2026-06-26</lastmod>
+  </url>
+  <url>
+    <loc>https://eduplay.cc/idiom-chain/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://eduplay.cc/blog/</loc>
