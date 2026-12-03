@@ -11,6 +11,7 @@
 - [Word Pop](https://eduplay.cc/word-pop/): Word popping game.
 - [Quiet Garden](https://eduplay.cc/quiet-garden/): A calm garden-themed activity.
 - [Idiom Chain](https://eduplay.cc/idiom-chain/): Chinese idiom chaining game — link idioms by the last character, 201 idioms with pinyin and meanings.
+- [Spelling Bee](https://eduplay.cc/spelling-bee/): Listen-and-spell game — hear the word, spell it right. PEP grade 3 to grade 7 word lists, with Chinese hints and slow replay.
 
 ## Blog
 
