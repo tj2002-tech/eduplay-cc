@@ -1,8 +1,10 @@
 /* EduPlay i18n
  * 规则：默认英文；浏览器语言以 zh 开头时显示中文；手动切换后用 localStorage 记忆。
  * 用法：
- *   1. 页面在 <head> 末尾引入 <script src="/js/i18n.js"></script>
- *   2. 页面定义 <script>window.__DICT = { zh:{...}, en:{...} };</script>（可选，公共文案已内置）
+ *   1. 页面在 <head> 末尾引入 js/i18n.js
+ *   2. 页面定义 window.__DICT = { zh:{...}, en:{...} }（可选，公共文案已内置）
+ * 注意：注释里不得出现字面的 script 结束标签，否则把本文件内联进 HTML 时会提前截断 script 块
+ * （2026-12-03 实测：旧预览因此在页顶泄出整段源码、EDU 未定义、游戏冻住）。
  *   3. 静态文案：元素加 data-i18n="key"（文本）/ data-i18n-ph（placeholder）/ data-i18n-aria（aria-label）/ data-i18n-title（title）
  *   4. 动态文案：window.EDU.t('key')
  *   5. 语言切换按钮由脚本自动注入到 nav .nav-inner 和 #mobileMenu
