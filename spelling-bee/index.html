@@ -171,6 +171,7 @@
   }
 };</script>
 <script src="/js/i18n.js"></script>
+<script src="/js/progress.js"></script>
 </head>
 <body>
 <nav>
@@ -188,6 +189,7 @@
       <li><a href="/word-scramble/" data-i18n="nav.wordScramble">Word Scramble</a></li>
       <li><a href="/blog/" data-i18n="nav.blog">Blog</a></li>
       <li><a href="/guestbook/" data-i18n="nav.guestbook">Guestbook</a></li>
+      <li><a href="/progress/" data-i18n="nav.progress">My Progress</a></li>
     </ul>
   </div>
 </nav>
@@ -412,6 +414,7 @@ function endGame(){
   var acc=G.answers?Math.round(G.correct/G.answers*100):100;
   var b=best();
   if(G.score>b){saveBest(G.score);b=G.score}
+  if(window.EduProgress)EduProgress.record('spelling-bee',{score:G.score,correct:G.correct,total:ROUND_LEN,wrongWords:G.missed.map(function(m){return{word:m[0],meaning:m[1]}})});
   var ov=document.createElement('div');
   ov.className='overlay';
   var review=G.missed.length?G.missed.map(function(m){
