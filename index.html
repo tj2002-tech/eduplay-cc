@@ -141,6 +141,9 @@
     'stat.grades': '适合年级',
     'stat.free': '完全免费',
     'sec.games': '🎮 全部游戏',
+    'prog.title': '📈 我的学习记录',
+    'prog.desc': '完成局数、正确率、连续学习天数和错词本，都在学习记录页。只存本机浏览器，不用注册。',
+    'prog.btn': '查看学习记录 →',
     'tag.hot': '🔥 最热门',
     'tag.new': '✨ 新上线',
     'tag.soon': '即将上线',
@@ -232,6 +235,9 @@
     'stat.grades': 'Grades',
     'stat.free': '100% Free',
     'sec.games': '🎮 All Games',
+    'prog.title': '📈 My Learning Record',
+    'prog.desc': 'Rounds finished, accuracy, day streak and your wrong word book — stored only in this browser, no sign-up.',
+    'prog.btn': 'View my progress →',
     'tag.hot': '🔥 Hottest',
     'tag.new': '✨ New!',
     'tag.soon': 'Coming Soon',
@@ -322,6 +328,7 @@
     <ul class="nav-links">
       <li><a href="/" data-i18n="nav.games">Game Hub</a></li>
       <li><a href="/blog/" data-i18n="nav.blog">Blog</a></li>
+      <li><a href="/progress/" data-i18n="nav.progress">My Progress</a></li>
       <li><a href="/guestbook/" data-i18n="nav.guestbook">Guestbook</a></li>
     </ul>
     <!-- 移动端汉堡菜单按钮 -->
@@ -335,6 +342,7 @@
 <div class="mobile-menu" id="mobileMenu">
   <a href="/" data-i18n="nav.games">🎮 Game Hub</a>
   <a href="/blog/" data-i18n="nav.blog">📖 Blog</a>
+  <a href="/progress/" data-i18n="nav.progress">📈 My Progress</a>
   <a href="/guestbook/" data-i18n="nav.guestbook">💬 Guestbook</a>
 </div>
 
@@ -352,6 +360,16 @@
     <div class="stat-item"><span class="stat-num">1~9</span><span class="stat-label" data-i18n="stat.grades">Grades</span></div>
     <div class="stat-item"><span class="stat-num">100%</span><span class="stat-label" data-i18n="stat.free">100% Free</span></div>
   </div>
+</div>
+
+<div class="section" style="padding-bottom:0">
+  <a href="/progress/" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,#F0FDFA,#EFF6FF);border:2px solid #99F6E4;border-radius:20px;padding:20px 24px;text-decoration:none;color:var(--text)">
+    <span>
+      <span style="display:block;font-family:'Fredoka',cursive;font-size:22px;font-weight:700" data-i18n="prog.title">📈 My Learning Record</span>
+      <span style="display:block;font-size:14px;color:var(--muted);font-weight:700;margin-top:4px" data-i18n="prog.desc">Rounds finished, accuracy, day streak and your wrong word book — stored only in this browser, no sign-up.</span>
+    </span>
+    <span style="background:linear-gradient(135deg,#14B8A6,#4A9EF5);color:#fff;font-weight:900;font-size:14px;padding:10px 20px;border-radius:14px;white-space:nowrap" data-i18n="prog.btn">View my progress →</span>
+  </a>
 </div>
 
 <div class="section">
