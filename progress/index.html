@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PJ712EBEXJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PJ712EBEXJ');
+</script>
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n-doc="page.title">EduPlay My Progress — Learning Record &amp; Wrong Word Book</title>
+<meta name="description" content="See your EduPlay learning record: games played, accuracy, study streak and a wrong word book to review. Progress is stored only in your browser — no account, no upload.">
+<meta name="keywords" content="learning progress,wrong word book,English vocabulary review,学习记录,错词本,EduPlay">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://eduplay.cc/progress/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eduplay.cc/progress/">
+<meta property="og:title" content="EduPlay My Progress — Learning Record &amp; Wrong Word Book">
+<meta property="og:description" content="Games played, accuracy, study streak and a wrong word book to review — stored only in your browser, no account needed.">
+<meta property="og:image" content="https://eduplay.cc/og-cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="EduPlay">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EduPlay My Progress — Learning Record &amp; Wrong Word Book">
+<meta name="twitter:description" content="Games played, accuracy, study streak and a wrong word book to review — stored only in your browser, no account needed.">
+<meta name="twitter:image" content="https://eduplay.cc/og-cover.jpg">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "EduPlay My Progress",
+  "url": "https://eduplay.cc/progress/",
+  "description": "Learning record and wrong word book for EduPlay English word games (PEP grades 3 to 9). Progress is stored locally in the browser only.",
+  "inLanguage": ["en", "zh-CN"],
+  "isPartOf": { "@type": "WebSite", "name": "EduPlay", "url": "https://eduplay.cc/" }
+}
+</script>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/css/progress.css">
+<script>window.__DICT = {
+  zh: {
+    'page.title': 'EduPlay 学习记录 — 我的进度与错词本',
+    'nav.wordFamily': '词族点读',
+    'nav.wordMatch': '单词消消乐',
+    'nav.wordPop': '词力消消乐',
+    'nav.spellingBee': '拼写小蜜蜂',
+    'nav.wordScramble': '单词拼拼乐',
+    'head.title': '📈 我的学习记录',
+    'head.sub': '玩过的局数、正确率、连续学习天数，还有一本专属错词本，都在这里。',
+    'privacy.note': '🔒 隐私说明：学习记录只保存在这台设备的浏览器里，不上传服务器、不需要注册账号。换设备或清除浏览器数据后，记录会消失。',
+    'sec.overview': '⭐ 学习总览',
+    'ov.plays': '完成局数',
+    'ov.accuracy': '总体正确率',
+    'ov.streak': '连续学习（天）',
+    'ov.wrong': '待复习错词',
+    'ov.seen': '点读过的词',
+    'sec.games': '🎮 各游戏进度',
+    'game.plays': '完成局数',
+    'game.best': '最高分',
+    'game.accuracy': '正确率',
+    'game.last': '最近游玩',
+    'game.seenWords': '点读过的词',
+    'game.never': '还没记录。玩一局，这里就会出现你的成绩！',
+    'game.play': '去玩 →',
+    'game.playAgain': '再玩一局 →',
+    'sec.wrong': '📝 错词本',
+    'ww.hint': '点卡片翻开中文意思，先自己想一想再看。学会了就点「已掌握」。',
+    'ww.clearAll': '🗑 清空全部记录',
+    'ww.clearConfirm': '确定要清空全部学习记录吗？局数、错词本都会删掉，不能恢复。',
+    'ww.tapReveal': '👆 点一下看意思',
+    'ww.misses': '错 {n} 次',
+    'ww.from': '来自：{games}',
+    'ww.mastered': '✅ 已掌握',
+    'ww.empty': '错词本是空的，太棒了！玩几局单词游戏，答错的词会自动收进这里，方便复习。',
+    'ww.empty.go': '去游戏大厅玩一局 →',
+    'name.word-match': '单词消消乐',
+    'name.word-pop': '词力消消乐',
+    'name.spelling-bee': '拼写小蜜蜂',
+    'name.word-scramble': '单词拼拼乐',
+    'name.word-family': '词族点读'
+  },
+  en: {
+    'page.title': 'EduPlay My Progress — Learning Record & Wrong Word Book',
+    'nav.wordFamily': 'Word Family',
+    'nav.wordMatch': 'Word Match',
+    'nav.wordPop': 'Word Pop',
+    'nav.spellingBee': 'Spelling Bee',
+    'nav.wordScramble': 'Word Scramble',
+    'head.title': '📈 My Learning Record',
+    'head.sub': 'Games played, accuracy, study streak — and your own wrong word book, all in one place.',
+    'privacy.note': '🔒 Privacy: your progress is stored only in this browser on this device. Nothing is uploaded and no account is needed. Switching devices or clearing browser data will erase it.',
+    'sec.overview': '⭐ Overview',
+    'ov.plays': 'Rounds Finished',
+    'ov.accuracy': 'Overall Accuracy',
+    'ov.streak': 'Day Streak',
+    'ov.wrong': 'Words to Review',
+    'ov.seen': 'Words Explored',
+    'sec.games': '🎮 Progress by Game',
+    'game.plays': 'Rounds finished',
+    'game.best': 'Best score',
+    'game.accuracy': 'Accuracy',
+    'game.last': 'Last played',
+    'game.seenWords': 'Words explored',
+    'game.never': 'No record yet. Finish a round and your score will show up here!',
+    'game.play': 'Play →',
+    'game.playAgain': 'Play again →',
+    'sec.wrong': '📝 Wrong Word Book',
+    'ww.hint': 'Tap a card to reveal the meaning — try to recall it first. Tap "Got it" once you know it.',
+    'ww.clearAll': '🗑 Clear all progress',
+    'ww.clearConfirm': 'Clear all learning progress? Rounds and the wrong word book will be deleted and cannot be recovered.',
+    'ww.tapReveal': '👆 Tap to reveal',
+    'ww.misses': 'Missed {n}×',
+    'ww.from': 'From: {games}',
+    'ww.mastered': '✅ Got it',
+    'ww.empty': 'Your wrong word book is empty — great job! Play a few word games and missed words will collect here for review.',
+    'ww.empty.go': 'Go to the Game Hub →',
+    'name.word-match': 'Word Match',
+    'name.word-pop': 'Word Pop',
+    'name.spelling-bee': 'Spelling Bee',
+    'name.word-scramble': 'Word Scramble',
+    'name.word-family': 'Word Family'
+  }
+};</script>
+<script src="/js/i18n.js"></script>
+<script src="/js/progress.js"></script>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="logo">Edu<span>Play</span></a>
+    <ul class="nav-links">
+      <li><a href="/" data-i18n="nav.games">Game Hub</a></li>
+      <li><a href="/word-match/" data-i18n="nav.wordMatch">Word Match</a></li>
+      <li><a href="/word-pop/" data-i18n="nav.wordPop">Word Pop</a></li>
+      <li><a href="/spelling-bee/" data-i18n="nav.spellingBee">Spelling Bee</a></li>
+      <li><a href="/word-scramble/" data-i18n="nav.wordScramble">Word Scramble</a></li>
+      <li><a href="/word-family/" data-i18n="nav.wordFamily">Word Family</a></li>
+      <li><a href="/progress/" style="color:var(--teal)" data-i18n="nav.progress">My Progress</a></li>
+      <li><a href="/blog/" data-i18n="nav.blog">Blog</a></li>
+      <li><a href="/guestbook/" data-i18n="nav.guestbook">Guestbook</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="page-header">
+    <h1 data-i18n="head.title">📈 My Learning Record</h1>
+    <p data-i18n="head.sub">Games played, accuracy, study streak — and your own wrong word book, all in one place.</p>
+  </div>
+  <div class="privacy-note" data-i18n="privacy.note">🔒 Privacy: your progress is stored only in this browser on this device. Nothing is uploaded and no account is needed. Switching devices or clearing browser data will erase it.</div>
+
+  <h2 class="section-title" data-i18n="sec.overview">⭐ Overview</h2>
+  <div class="overview-grid" id="overview"></div>
+
+  <h2 class="section-title" data-i18n="sec.games">🎮 Progress by Game</h2>
+  <div class="game-grid" id="gameGrid"></div>
+
+  <h2 class="section-title" data-i18n="sec.wrong">📝 Wrong Word Book</h2>
+  <div class="ww-toolbar">
+    <span class="ww-hint" data-i18n="ww.hint">Tap a card to reveal the meaning — try to recall it first. Tap "Got it" once you know it.</span>
+    <button class="btn-clear" id="clearBtn" type="button" data-i18n="ww.clearAll">🗑 Clear all progress</button>
+  </div>
+  <div id="wrongArea"></div>
+</main>
+
+<footer>
+  <div><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/sitemap.xml" data-i18n="nav.sitemap">Sitemap</a> · <a href="mailto:hi@eduplay.cc">Contact</a></div>
+  <div data-i18n="footer.tagline">Free educational games that make learning fun 🎮</div>
+</footer>
+
+<script>
+var GAMES = [
+  { id: 'word-match', emoji: '🫧', url: '/word-match/' },
+  { id: 'word-pop', emoji: '🎈', url: '/word-pop/' },
+  { id: 'spelling-bee', emoji: '🐝', url: '/spelling-bee/' },
+  { id: 'word-scramble', emoji: '🔀', url: '/word-scramble/' },
+  { id: 'word-family', emoji: '🔊', url: '/word-family/', exposure: true }
+];
+function esc(s) {
+  return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+function fmtDate(iso) {
+  if (!iso) return '–';
+  var d = new Date(iso);
+  if (isNaN(d.getTime())) return '–';
+  return d.toLocaleDateString(EDU.getLang() === 'zh' ? 'zh-CN' : 'en-US',
+    { year: 'numeric', month: 'short', day: 'numeric' });
+}
+function gameName(id) {
+  var v = EDU.t('name.' + id);
+  return v === 'name.' + id ? id : v;
+}
+function render() {
+  var data = EduProgress.get();
+  var sum = EduProgress.summary();
+  var ov = [
+    ['c-pink', sum.totalPlays, 'ov.plays'],
+    ['c-blue', sum.accuracy === null ? '–' : sum.accuracy + '%', 'ov.accuracy'],
+    ['c-orange', '🔥 ' + sum.streakDays, 'ov.streak'],
+    ['c-purple', sum.wrongCount, 'ov.wrong'],
+    ['c-teal', sum.seenCount, 'ov.seen']
+  ];
+  document.getElementById('overview').innerHTML = ov.map(function (o) {
+    return '<div class="ov-card"><div class="ov-num ' + o[0] + '">' + esc(o[1]) +
+      '</div><div class="ov-label">' + esc(EDU.t(o[2])) + '</div></div>';
+  }).join('');
+
+  document.getElementById('gameGrid').innerHTML = GAMES.map(function (g) {
+    var st = data.games[g.id] || {};
+    var played = (st.plays || 0) > 0 || (g.exposure && sum.seenCount > 0);
+    var rows = '';
+    if (!played) {
+      rows = '<div class="game-empty">' + esc(EDU.t('game.never')) + '</div>';
+    } else if (g.exposure) {
+      rows = '<div class="game-rows">' +
+        esc(EDU.t('game.seenWords')) + '<b>' + sum.seenCount + '</b><br>' +
+        esc(EDU.t('game.last')) + '<b>' + esc(fmtDate(st.lastPlayed)) + '</b></div>';
+    } else {
+      var acc = st.totalQuestions ? Math.round(st.totalCorrect / st.totalQuestions * 100) + '%' : '–';
+      rows = '<div class="game-rows">' +
+        esc(EDU.t('game.plays')) + '<b>' + (st.plays || 0) + '</b><br>' +
+        esc(EDU.t('game.best')) + '<b>' + (st.bestScore || 0) + '</b><br>' +
+        esc(EDU.t('game.accuracy')) + '<b>' + acc + '</b><br>' +
+        esc(EDU.t('game.last')) + '<b>' + esc(fmtDate(st.lastPlayed)) + '</b></div>';
+    }
+    return '<div class="game-card"><div class="game-head"><span class="game-emoji">' + g.emoji +
+      '</span><span class="game-name">' + esc(gameName(g.id)) + '</span></div>' + rows +
+      '<a class="play-link" href="' + g.url + '">' +
+      esc(EDU.t(played ? 'game.playAgain' : 'game.play')) + '</a></div>';
+  }).join('');
+
+  var wrong = EduProgress.getWrongWords();
+  var area = document.getElementById('wrongArea');
+  if (!wrong.length) {
+    area.innerHTML = '<div class="empty-box"><span class="big-emoji">🎉</span>' +
+      esc(EDU.t('ww.empty')) + '<br><a href="/">' + esc(EDU.t('ww.empty.go')) + '</a></div>';
+    return;
+  }
+  area.innerHTML = '<div class="ww-grid">' + wrong.map(function (w) {
+    var from = (w.games || []).map(gameName).join(' · ');
+    return '<div class="ww-card" data-word="' + esc(w.word) + '">' +
+      '<span class="ww-misses">' + esc(EDU.t('ww.misses', { n: w.misses || 1 })) + '</span>' +
+      '<div class="ww-word">' + esc(w.word) + '</div>' +
+      '<div class="ww-meaning hidden-meaning" data-meaning="' + esc(w.meaning || '') + '">' +
+        esc(EDU.t('ww.tapReveal')) + '</div>' +
+      (from ? '<div class="ww-meta">' + esc(EDU.t('ww.from', { games: from })) + '</div>' : '') +
+      '<div class="ww-actions">' +
+        '<button class="btn-speak" type="button" data-speak="' + esc(w.word) + '">🔊</button>' +
+        '<button class="btn-mastered" type="button" data-mastered="' + esc(w.word) + '">' +
+          esc(EDU.t('ww.mastered')) + '</button>' +
+      '</div></div>';
+  }).join('') + '</div>';
+
+  area.querySelectorAll('.ww-card').forEach(function (card) {
+    card.addEventListener('click', function (e) {
+      if (e.target.closest('button')) return;
+      var m = card.querySelector('.ww-meaning');
+      if (m.classList.contains('hidden-meaning')) {
+        m.textContent = m.getAttribute('data-meaning') || '—';
+        m.classList.remove('hidden-meaning');
+      } else {
+        m.textContent = EDU.t('ww.tapReveal');
+        m.classList.add('hidden-meaning');
+      }
+    });
+  });
+  area.querySelectorAll('[data-speak]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      try {
+        speechSynthesis.cancel();
+        var u = new SpeechSynthesisUtterance(btn.getAttribute('data-speak'));
+        u.lang = 'en-US'; u.rate = 0.9;
+        speechSynthesis.speak(u);
+      } catch (e) { /* speech unavailable */ }
+    });
+  });
+  area.querySelectorAll('[data-mastered]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      EduProgress.removeWrongWord(btn.getAttribute('data-mastered'));
+      render();
+    });
+  });
+}
+document.getElementById('clearBtn').addEventListener('click', function () {
+  if (window.confirm(EDU.t('ww.clearConfirm'))) {
+    EduProgress.clearAll();
+    render();
+  }
+});
+/* Re-render dynamic content when the language switch is used. */
+var _setLang = EDU.setLang;
+EDU.setLang = function (l) { _setLang(l); render(); };
+render();
+</script>
+</body>
+</html>
