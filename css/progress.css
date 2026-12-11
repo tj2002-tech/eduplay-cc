@@ -1,0 +1,50 @@
+/* My Progress / 学习记录 — EduPlay (follows site tokens) */
+:root{
+  --pink:#E85D8C;--blue:#4A9EF5;--purple:#8B5CF6;--orange:#F59E0B;--teal:#14B8A6;
+  --bg:#FFF9F3;--card:#FFFFFF;--text:#3D3D4E;--muted:#A0A0B8;
+  --shadow-sm:0 2px 8px rgba(0,0,0,0.06);--shadow-md:0 8px 24px rgba(0,0,0,0.08);
+}
+html,body{background:var(--bg);font-family:'Nunito',system-ui,-apple-system,sans-serif;min-height:100vh;color:var(--text)}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-links{display:flex;gap:22px;list-style:none}
+@media(max-width:760px){.nav-links{display:none}}
+.wrap{max-width:960px;margin:0 auto;padding:8px 18px 48px}
+.page-header{text-align:center;padding:44px 24px 8px;max-width:680px;margin:0 auto}
+.page-header h1{font-family:'Fredoka',cursive;font-size:36px;font-weight:700;margin-bottom:10px}
+.page-header p{font-size:15px;color:var(--muted);font-weight:700;line-height:1.6}
+.privacy-note{max-width:760px;margin:18px auto 6px;background:#EFF6FF;border:1.5px solid #BFDBFE;border-radius:14px;padding:12px 18px;font-size:13px;font-weight:700;color:#3D3D4E;line-height:1.7;text-align:center}
+.section-title{font-family:'Fredoka',cursive;font-size:24px;font-weight:700;margin:36px 0 18px;display:flex;align-items:center;gap:10px}
+.overview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.ov-card{background:var(--card);border-radius:18px;padding:20px 14px;text-align:center;box-shadow:var(--shadow-sm);border:1.5px solid rgba(0,0,0,0.04)}
+.ov-num{font-family:'Fredoka',cursive;font-size:34px;font-weight:700;line-height:1.1}
+.ov-label{font-size:12px;color:var(--muted);font-weight:800;margin-top:4px}
+.c-pink{color:var(--pink)}.c-blue{color:var(--blue)}.c-purple{color:var(--purple)}.c-orange{color:var(--orange)}.c-teal{color:var(--teal)}
+.game-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.game-card{background:var(--card);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow-sm);border:1.5px solid rgba(0,0,0,0.04)}
+.game-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.game-emoji{font-size:26px}
+.game-name{font-family:'Fredoka',cursive;font-size:18px;font-weight:700}
+.game-rows{font-size:13px;font-weight:700;color:var(--muted);line-height:2}
+.game-rows b{color:var(--text);float:right}
+.game-empty{font-size:13px;font-weight:700;color:var(--muted);line-height:1.7}
+.play-link{display:inline-block;margin-top:12px;background:linear-gradient(135deg,var(--purple),var(--blue));color:#fff;text-decoration:none;font-weight:900;font-size:13px;padding:8px 18px;border-radius:12px;box-shadow:0 4px 14px rgba(139,92,246,0.3)}
+.play-link:hover{transform:translateY(-1px)}
+.ww-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.ww-hint{font-size:13px;color:var(--muted);font-weight:700}
+.btn-clear{background:#fff;border:2px solid #FECDD3;color:#E11D48;border-radius:12px;padding:7px 16px;font-size:13px;font-weight:900;font-family:'Nunito',sans-serif;cursor:pointer}
+.btn-clear:hover{background:#FFF1F2}
+.ww-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:14px}
+.ww-card{background:linear-gradient(135deg,#FFF7ED,#FFF1F2);border:2px solid #FED7AA;border-radius:18px;padding:16px;cursor:pointer;position:relative;transition:transform .12s}
+.ww-card:hover{transform:translateY(-2px)}
+.ww-word{font-family:'Fredoka',cursive;font-size:22px;font-weight:700;word-break:break-word;padding-right:34px}
+.ww-meaning{font-size:15px;font-weight:800;color:var(--teal);margin-top:6px;min-height:22px}
+.ww-meaning.hidden-meaning{color:var(--muted);font-size:13px}
+.ww-meta{font-size:11px;color:var(--muted);font-weight:800;margin-top:10px;line-height:1.8}
+.ww-misses{position:absolute;top:12px;right:12px;background:var(--orange);color:#fff;font-size:11px;font-weight:900;border-radius:20px;padding:2px 9px}
+.ww-actions{display:flex;gap:8px;margin-top:12px}
+.btn-speak,.btn-mastered{border:none;border-radius:10px;padding:7px 12px;font-size:13px;font-weight:900;font-family:'Nunito',sans-serif;cursor:pointer}
+.btn-speak{background:#fff;border:2px solid #EDE5F5}
+.btn-mastered{background:linear-gradient(135deg,#14B8A6,#4A9EF5);color:#fff;flex:1}
+.empty-box{background:var(--card);border:2px dashed #EDE5F5;border-radius:18px;padding:36px 24px;text-align:center;color:var(--muted);font-weight:700;line-height:1.9;font-size:15px}
+.empty-box .big-emoji{font-size:44px;display:block;margin-bottom:8px}
+.empty-box a{color:var(--purple);font-weight:900}
