@@ -1,17 +1,17 @@
 # EduPlay
 
-> Free online English learning games for elementary students (grades 3-7), based on PEP textbook vocabulary. All games run in the browser.
+> Free online English learning games for students in grades 3–9. English word games are based on PEP textbook vocabulary for grades 3–9; math, memory and Chinese idiom games cover their own ranges. All games run in the browser.
 
 ## Games
 
-- [Word Match](https://eduplay.cc/word-match/): Vocabulary matching game.
+- [Word Match](https://eduplay.cc/word-match/): English–Chinese vocabulary matching game, PEP grade 3 to grade 9 word lists, with custom word pairs.
 - [Memory Flip](https://eduplay.cc/memory-flip/): Memory card game.
 - [Math Blitz](https://eduplay.cc/math-blitz/): Quick math practice game.
-- [Word Family](https://eduplay.cc/word-family/): Word family learning game.
-- [Word Pop](https://eduplay.cc/word-pop/): Word popping game.
+- [Word Family](https://eduplay.cc/word-family/): Learn words by meaning family with tap-to-hear pronunciation, PEP grades 3–9 (19 families).
+- [Word Pop](https://eduplay.cc/word-pop/): Flip-and-match word game, PEP grade 3 to grade 9 word banks plus custom import, timed and classroom battle modes.
 - [Quiet Garden](https://eduplay.cc/quiet-garden/): A calm garden-themed activity.
 - [Idiom Chain](https://eduplay.cc/idiom-chain/): Chinese idiom chaining game — link idioms by the last character, 201 idioms with pinyin and meanings.
-- [Spelling Bee](https://eduplay.cc/spelling-bee/): Listen-and-spell game — hear the word, spell it right. PEP grade 3 to grade 7 word lists, with Chinese hints and slow replay.
+- [Spelling Bee](https://eduplay.cc/spelling-bee/): Listen-and-spell game — hear the word, spell it right. PEP grade 3 to grade 9 word lists, with Chinese hints and slow replay.
 - [Word Scramble](https://eduplay.cc/word-scramble/): Unscramble-the-letters game — tap mixed-up letters back into the right order. PEP grade 3 to grade 9 word lists, with Chinese meaning hints.
 
 ## Blog
