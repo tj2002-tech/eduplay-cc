@@ -15,7 +15,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
 <title data-i18n-doc="page.title">EduPlay Word Match — Free Online English Word Match Game</title>
-<meta name="description" content="EduPlay 单词消消乐：免费在线英语单词游戏，趣味英中配对消除，覆盖小学3年级至初一人教版词库，支持自定义词组。每日打卡、成就系统、错词复习，让孩子爱上背单词！">
+<meta name="description" content="EduPlay 单词消消乐：免费在线英语单词游戏，趣味英中配对消除，覆盖人教版3~9年级词库，支持自定义词组。每日打卡、成就系统、错词复习，让孩子爱上背单词！">
 <meta name="keywords" content="单词消消乐,小学英语单词,英语游戏,人教版词汇,单词配对,免费英语学习,EduPlay">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://eduplay.cc/word-match/">
@@ -24,7 +24,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://eduplay.cc/word-match/">
 <meta property="og:title" content="EduPlay 单词消消乐 — 免费在线英语单词游戏">
-<meta property="og:description" content="趣味英中配对消除，覆盖小学3年级至初一词库，支持自定义词组。每日打卡+成就系统，让孩子爱上背单词！">
+<meta property="og:description" content="趣味英中配对消除，覆盖人教版3~9年级词库，支持自定义词组。每日打卡+成就系统，让孩子爱上背单词！">
 <meta property="og:image" content="https://eduplay.cc/og-cover.jpg">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:site_name" content="EduPlay">
@@ -32,7 +32,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="EduPlay 单词消消乐 — 免费在线小学英语单词游戏">
-<meta name="twitter:description" content="趣味英中配对消除，覆盖小学3年级至初一词库，支持自定义词组。每日打卡+成就系统！">
+<meta name="twitter:description" content="趣味英中配对消除，覆盖人教版3~9年级词库，支持自定义词组。每日打卡+成就系统！">
 <meta name="twitter:image" content="https://eduplay.cc/og-cover.jpg">
 
 <!-- Structured Data -->
@@ -42,7 +42,7 @@
   "@type": "WebApplication",
   "name": "EduPlay 单词消消乐",
   "url": "https://eduplay.cc/",
-  "description": "趣味英中配对消除游戏，覆盖小学3年级至初一人教版词库，支持自定义词组，每日打卡，成就系统。",
+  "description": "趣味英中配对消除游戏，覆盖人教版3~9年级词库，支持自定义词组，每日打卡，成就系统。",
   "applicationCategory": "EducationalApplication",
   "operatingSystem": "Any",
   "inLanguage": "zh-CN",
@@ -84,6 +84,8 @@
     'grade.g5': '五年级',
     'grade.g6': '六年级',
     'grade.g7': '初一',
+    'grade.g8': '八年级',
+    'grade.g9': '九年级',
     'grade.wrong': '📝 错词本',
     'grade.custom': '＋ 自定义',
     'pair.6': '6 对',
@@ -223,6 +225,8 @@
     'grade.g5': 'Grade 5',
     'grade.g6': 'Grade 6',
     'grade.g7': 'Grade 7',
+    'grade.g8': 'Grade 8',
+    'grade.g9': 'Grade 9',
     'grade.wrong': '📝 Wrong Words',
     'grade.custom': '＋ Custom',
     'pair.6': '6 pairs',
@@ -398,6 +402,8 @@
       <button class="gbtn" data-book="pep5" data-i18n="grade.g5">Grade 5</button>
       <button class="gbtn" data-book="pep6" data-i18n="grade.g6">Grade 6</button>
       <button class="gbtn" data-book="jr1" data-i18n="grade.g7">Grade 7</button>
+      <button class="gbtn" data-book="jr2" data-i18n="grade.g8">Grade 8</button>
+      <button class="gbtn" data-book="jr3" data-i18n="grade.g9">Grade 9</button>
       <button class="gbtn wrong-btn" id="wrongWordBtn" data-i18n="grade.wrong">📝 Wrong Words <span class="wrong-badge" id="wrongCount" style="display:none">0</span></button>
       <button class="gbtn custom" id="addVocabBtn" data-i18n="grade.custom">＋ Custom</button>
     </div>
@@ -424,7 +430,9 @@ const VOCAB={
   pep4:[['ball','球'],['cloud','云'],['desk','桌子'],['flower','花'],['horse','马'],['jacket','夹克'],['key','钥匙'],['lamp','灯'],['moon','月亮'],['orange','橙子'],['panda','熊猫'],['queen','女王'],['rain','雨'],['sheep','绵羊'],['tiger','老虎'],['umbrella','雨伞'],['window','窗户'],['fox','狐狸'],['bear','熊'],['frog','青蛙']],
   pep5:[['airport','机场'],['birthday','生日'],['calendar','日历'],['delicious','美味'],['elephant','大象'],['festival','节日'],['garden','花园'],['holiday','假期'],['journey','旅程'],['kitchen','厨房'],['library','图书馆'],['mountain','山'],['October','十月'],['postcard','明信片'],['question','问题'],['rainbow','彩虹'],['strawberry','草莓'],['Tuesday','星期二'],['weather','天气'],['zipper','拉链']],
   pep6:[['adventure','冒险'],['beautiful','美丽'],['century','世纪'],['difficult','困难'],['excellent','优秀'],['fantastic','极好'],['geography','地理'],['heritage','遗产'],['interesting','有趣'],['knowledge','知识'],['language','语言'],['national','国家'],['opposite','对立'],['popular','流行'],['relative','亲戚'],['scientific','科学'],['traditional','传统'],['volunteer','志愿者'],['wonderful','精彩'],['jealous','嫉妒']],
-  jr1:[['absent','缺席'],['believe','相信'],['careful','小心'],['eager','渴望'],['famous','著名'],['grateful','感激'],['honest','诚实'],['improve','提高'],['kindness','善良'],['listen','聆听'],['manage','管理'],['nervous','紧张'],['observe','观察'],['protect','保护'],['quality','质量'],['realize','意识'],['support','支持'],['unique','独特'],['wisdom','智慧'],['youth','青春']]
+  jr1:[['absent','缺席'],['believe','相信'],['careful','小心'],['eager','渴望'],['famous','著名'],['grateful','感激'],['honest','诚实'],['improve','提高'],['kindness','善良'],['listen','聆听'],['manage','管理'],['nervous','紧张'],['observe','观察'],['protect','保护'],['quality','质量'],['realize','意识'],['support','支持'],['unique','独特'],['wisdom','智慧'],['youth','青春']],
+  jr2:[['diary','日记'],['activity','活动'],['decide','决定'],['bicycle','自行车'],['building','建筑物'],['difference','差别'],['magazine','杂志'],['dentist','牙医'],['program','节目'],['competition','竞赛'],['talented','有才能的'],['comfortable','舒服的'],['theater','剧院'],['creative','有创造力的'],['discussion','讨论'],['engineer','工程师'],['scientist','科学家'],['prediction','预言'],['pollution','污染'],['invitation','邀请']],
+  jr3:[['vocabulary','词汇'],['pronunciation','发音'],['grammar','语法'],['memorize','记住'],['challenge','挑战'],['friendship','友谊'],['influence','影响'],['patient','耐心的'],['attention','注意'],['experience','经验'],['achieve','实现'],['confident','自信的'],['permission','许可'],['author','作家'],['mystery','神秘'],['escape','逃跑'],['ocean','海洋'],['prefer','更喜欢'],['energy','能量'],['custom','风俗']]
 };
 
 // ==================== LEVEL SYSTEM ====================
