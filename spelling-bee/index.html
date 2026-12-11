@@ -14,7 +14,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
 <title data-i18n-doc="page.title">EduPlay Spelling Bee — Free Online English Spelling Game for Kids</title>
-<meta name="description" content="EduPlay Spelling Bee: hear the word, spell it right. Free online English spelling game with PEP grade 3 to grade 7 word lists, Chinese hints and slow replay. No download, no sign-up.">
+<meta name="description" content="EduPlay Spelling Bee: hear the word, spell it right. Free online English spelling game with PEP grade 3 to grade 9 word lists, Chinese hints and slow replay. No download, no sign-up.">
 <meta name="keywords" content="spelling bee, English spelling game, kids spelling, PEP vocabulary,小学英语拼写,拼写游戏,免费英语游戏,EduPlay">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://eduplay.cc/spelling-bee/">
@@ -23,7 +23,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://eduplay.cc/spelling-bee/">
 <meta property="og:title" content="EduPlay Spelling Bee — Free Online English Spelling Game">
-<meta property="og:description" content="Hear the word, spell it right. 10 words a round, PEP grades 3–7, with Chinese hints and slow replay.">
+<meta property="og:description" content="Hear the word, spell it right. 10 words a round, PEP grades 3–9, with Chinese hints and slow replay.">
 <meta property="og:image" content="https://eduplay.cc/og-cover.jpg">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="EduPlay">
@@ -31,7 +31,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="EduPlay Spelling Bee — Free Online English Spelling Game">
-<meta name="twitter:description" content="Hear the word, spell it right. 10 words a round, PEP grades 3–7, with Chinese hints and slow replay.">
+<meta name="twitter:description" content="Hear the word, spell it right. 10 words a round, PEP grades 3–9, with Chinese hints and slow replay.">
 <meta name="twitter:image" content="https://eduplay.cc/og-cover.jpg">
 
 <!-- Structured Data -->
@@ -41,7 +41,7 @@
   "@type": "WebApplication",
   "name": "EduPlay Spelling Bee",
   "url": "https://eduplay.cc/spelling-bee/",
-  "description": "Hear the English word and spell it correctly. Free spelling game for kids, PEP grade 3 to grade 7 vocabulary, with Chinese meaning hints and slow replay.",
+  "description": "Hear the English word and spell it correctly. Free spelling game for kids, PEP grade 3 to grade 9 vocabulary, with Chinese meaning hints and slow replay.",
   "applicationCategory": "EducationalApplication",
   "operatingSystem": "Any",
   "inLanguage": "en",
@@ -80,6 +80,8 @@
     'grade.g5': '五年级',
     'grade.g6': '六年级',
     'grade.g7': '初一',
+    'grade.g8': '八年级',
+    'grade.g9': '九年级',
     'btn.start': '▶ 开始游戏',
     'btn.new': '🔄 换一局',
     'btn.submit': '提交',
@@ -133,6 +135,8 @@
     'grade.g5': 'Grade 5',
     'grade.g6': 'Grade 6',
     'grade.g7': 'Grade 7',
+    'grade.g8': 'Grade 8',
+    'grade.g9': 'Grade 9',
     'btn.start': '▶ Start Game',
     'btn.new': '🔄 New Round',
     'btn.submit': 'Check',
@@ -205,6 +209,8 @@
       <option value="pep5" data-i18n="grade.g5">Grade 5</option>
       <option value="pep6" data-i18n="grade.g6">Grade 6</option>
       <option value="jr1" data-i18n="grade.g7">Grade 7</option>
+      <option value="jr2" data-i18n="grade.g8">Grade 8</option>
+      <option value="jr3" data-i18n="grade.g9">Grade 9</option>
     </select>
     <button class="btn-go" id="startBtn" data-i18n="btn.start">▶ Start Game</button>
     <button class="btn-go btn-alt" id="newBtn" data-i18n="btn.new">🔄 New Round</button>
@@ -287,7 +293,10 @@ if (typeof EDU === 'undefined') {
 
 <script>
 /* ==================== VOCAB DATA ====================
- * Copied verbatim from word-match/index.html VOCAB (PEP grades 3-7).
+ * Copied verbatim from word-match/index.html VOCAB (PEP grades 3-7);
+ * jr2/jr3 (grades 8/9) added 2026-12-11 from word-scramble/index.html
+ * (PEP Go for it! grade 8/9 vocabulary via Koolearn). Pronunciation uses
+ * speechSynthesis (en-US), so new words need no audio files.
  * Format: [English word, Chinese meaning]. Spellings are standard English.
  */
 var VOCAB = {
@@ -295,7 +304,9 @@ var VOCAB = {
   pep4:[['ball','球'],['cloud','云'],['desk','桌子'],['flower','花'],['horse','马'],['jacket','夹克'],['key','钥匙'],['lamp','灯'],['moon','月亮'],['orange','橙子'],['panda','熊猫'],['queen','女王'],['rain','雨'],['sheep','绵羊'],['tiger','老虎'],['umbrella','雨伞'],['window','窗户'],['fox','狐狸'],['bear','熊'],['frog','青蛙']],
   pep5:[['airport','机场'],['birthday','生日'],['calendar','日历'],['delicious','美味'],['elephant','大象'],['festival','节日'],['garden','花园'],['holiday','假期'],['journey','旅程'],['kitchen','厨房'],['library','图书馆'],['mountain','山'],['October','十月'],['postcard','明信片'],['question','问题'],['rainbow','彩虹'],['strawberry','草莓'],['Tuesday','星期二'],['weather','天气'],['zipper','拉链']],
   pep6:[['adventure','冒险'],['beautiful','美丽'],['century','世纪'],['difficult','困难'],['excellent','优秀'],['fantastic','极好'],['geography','地理'],['heritage','遗产'],['interesting','有趣'],['knowledge','知识'],['language','语言'],['national','国家'],['opposite','对立'],['popular','流行'],['relative','亲戚'],['scientific','科学'],['traditional','传统'],['volunteer','志愿者'],['wonderful','精彩'],['jealous','嫉妒']],
-  jr1:[['absent','缺席'],['believe','相信'],['careful','小心'],['eager','渴望'],['famous','著名'],['grateful','感激'],['honest','诚实'],['improve','提高'],['kindness','善良'],['listen','聆听'],['manage','管理'],['nervous','紧张'],['observe','观察'],['protect','保护'],['quality','质量'],['realize','意识'],['support','支持'],['unique','独特'],['wisdom','智慧'],['youth','青春']]
+  jr1:[['absent','缺席'],['believe','相信'],['careful','小心'],['eager','渴望'],['famous','著名'],['grateful','感激'],['honest','诚实'],['improve','提高'],['kindness','善良'],['listen','聆听'],['manage','管理'],['nervous','紧张'],['observe','观察'],['protect','保护'],['quality','质量'],['realize','意识'],['support','支持'],['unique','独特'],['wisdom','智慧'],['youth','青春']],
+  jr2:[['diary','日记'],['activity','活动'],['decide','决定'],['bicycle','自行车'],['building','建筑物'],['difference','差别'],['magazine','杂志'],['dentist','牙医'],['program','节目'],['competition','竞赛'],['talented','有才能的'],['comfortable','舒服的'],['theater','剧院'],['creative','有创造力的'],['discussion','讨论'],['engineer','工程师'],['scientist','科学家'],['prediction','预言'],['pollution','污染'],['invitation','邀请']],
+  jr3:[['vocabulary','词汇'],['pronunciation','发音'],['grammar','语法'],['memorize','记住'],['challenge','挑战'],['friendship','友谊'],['influence','影响'],['patient','耐心的'],['attention','注意'],['experience','经验'],['achieve','实现'],['confident','自信的'],['permission','许可'],['author','作家'],['mystery','神秘'],['escape','逃跑'],['ocean','海洋'],['prefer','更喜欢'],['energy','能量'],['custom','风俗']]
 };
 
 /* ==================== STATE ==================== */
