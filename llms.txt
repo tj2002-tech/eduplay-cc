@@ -34,6 +34,7 @@
 
 - [About](https://eduplay.cc/about/)
 - [My Progress](https://eduplay.cc/progress/): Learning record and wrong word book for the word games; progress is stored only in the visitor's browser (localStorage), no account.
+- [For Parents](https://eduplay.cc/parents/): Parent guide — what EduPlay is, why it is currently free with no ads or sign-up, where progress is stored (browser only), suggested daily routine, and FAQ.
 - [Guestbook](https://eduplay.cc/guestbook/): Leave a message — username and message only.
 - [Privacy Policy](https://eduplay.cc/privacy/)
 - [Terms](https://eduplay.cc/terms/)
