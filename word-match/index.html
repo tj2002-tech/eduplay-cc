@@ -344,6 +344,7 @@
   }
 };</script>
 <script src="/js/i18n.js"></script>
+<script src="/js/progress.js"></script>
 </head>
 <body>
 <nav>
@@ -358,6 +359,7 @@
       <li><a href="/math-blitz/" data-i18n="nav.mathBlitz">Math Blitz</a></li>
       <li><a href="/blog/" data-i18n="nav.blog">Blog</a></li>
       <li><a href="/guestbook/" data-i18n="nav.guestbook">Guestbook</a></li>
+      <li><a href="/progress/" data-i18n="nav.progress">My Progress</a></li>
     </ul>
   </div>
 </nav>
@@ -1086,7 +1088,7 @@ function startGame(){
   document.querySelectorAll('.overlay').forEach(o=>o.remove());
   G.isReviewMode=G.book==='wrongwords';
   G.reviewMatches={};
-  Object.assign(G,{score:0,combo:1,maxCombo:1,matched:0,errors:0,selEn:null,selZh:null,running:true,matchedPairs:[],startTime:Date.now()});
+  Object.assign(G,{score:0,combo:1,maxCombo:1,matched:0,errors:0,selEn:null,selZh:null,running:true,matchedPairs:[],roundWrong:{},_recorded:false,startTime:Date.now()});
 
   const n=parseInt(document.getElementById('pairSel').value);
   const ts=document.getElementById('timeSel').value;
@@ -1186,6 +1188,7 @@ function checkMatch(){
     const enWord=en.dataset.word;
     if(!userData.wrongWords[enWord])userData.wrongWords[enWord]={zh:en.dataset.pair,count:0};
     userData.wrongWords[enWord].count++;
+    if(G.roundWrong)G.roundWrong[enWord]=en.dataset.pair;
     saveData();
     renderWrongWordCount();
     en.classList.add('wrong');zh.classList.add('wrong');
@@ -1217,6 +1220,7 @@ function endGame(reason){
   if(G.maxCombo>userData.maxCombo)userData.maxCombo=G.maxCombo;
   doCheckin();
   saveData();
+  if(window.EduProgress&&!G._recorded){G._recorded=true;EduProgress.record('word-match',{score:G.score,correct:G.matched,total:G.total,wrongWords:Object.keys(G.roundWrong||{}).map(function(w){return{word:w,meaning:G.roundWrong[w]}})});}
   checkGameAchievements();
 
   let xpEarned=20;
