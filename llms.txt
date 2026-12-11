@@ -33,6 +33,7 @@
 ## Other
 
 - [About](https://eduplay.cc/about/)
+- [My Progress](https://eduplay.cc/progress/): Learning record and wrong word book for the word games; progress is stored only in the visitor's browser (localStorage), no account.
 - [Guestbook](https://eduplay.cc/guestbook/): Leave a message — username and message only.
 - [Privacy Policy](https://eduplay.cc/privacy/)
 - [Terms](https://eduplay.cc/terms/)
