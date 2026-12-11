@@ -105,6 +105,7 @@
   }
 };</script>
 <script src="/js/i18n.js"></script>
+<script src="/js/progress.js"></script>
 </head>
 <body>
 <nav>
@@ -115,6 +116,7 @@
       <li><a href="/word-family/" style="color:var(--purple)" data-i18n="nav.wordFamily">Word Family</a></li>
       <li><a href="/blog/" data-i18n="nav.blog">Blog</a></li>
       <li><a href="/guestbook/" data-i18n="nav.guestbook">Guestbook</a></li>
+      <li><a href="/progress/" data-i18n="nav.progress">My Progress</a></li>
     </ul>
   </div>
 </nav>
@@ -212,7 +214,7 @@ function renderDetail(f){
     </div>
     ${buildWebSVG(f,colorMap)}
     <div class="word-grid">${f.words.map((w,i)=>`
-      <div class="wcard" style="background:${COLORS[i]}" onclick="speakText('${w.en}')">
+      <div class="wcard" style="background:${COLORS[i]}" onclick="tapWord('${w.en}','${w.cn}')">
         <div class="wcard-top">
           <span class="wcard-emoji">${w.emoji}</span>
           <button class="wcard-spk" onclick="event.stopPropagation();speakText('${w.en}')">🔊</button>
@@ -278,6 +280,7 @@ function goWordMatch(){
   try{localStorage.setItem('eduplay_custom_vocab',JSON.stringify({name:f.family,pairs:f.words.map(w=>[w.en,w.cn])}));}catch(e){}
   window.open('/word-match/','_blank');
 }
+function tapWord(en,cn){speakText(en);if(window.EduProgress)EduProgress.recordExposure('word-family',en,cn);}
 function speakText(text){
   if(!('speechSynthesis' in window))return fallbackAudio(text);
   speechSynthesis.cancel();
