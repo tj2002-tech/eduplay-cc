@@ -50,6 +50,7 @@
   };
 
   function detect() {
+    if (location.pathname.indexOf('/zh/') === 0 || location.pathname === '/zh') return 'zh';
     try {
       var saved = window.localStorage.getItem(STORAGE_KEY);
       if (saved === 'zh' || saved === 'en') return saved;
@@ -126,7 +127,14 @@
     b.setAttribute('data-i18n-aria', 'lang.switchAria');
     b.setAttribute('aria-label', 'Switch language / 切换语言');
     b.textContent = lang === 'zh' ? 'EN' : '中文';
-    b.addEventListener('click', function () { setLang(lang === 'zh' ? 'en' : 'zh'); });
+    b.addEventListener('click', function () {
+      var target = lang === 'zh' ? 'en' : 'zh';
+      try { window.localStorage.setItem(STORAGE_KEY, target); } catch (e) {}
+      var p = location.pathname;
+      if (target === 'zh' && p.indexOf('/zh/') !== 0) { location.href = '/zh' + (p === '/' ? '/' : p); return; }
+      if (target === 'en' && p.indexOf('/zh/') === 0) { location.href = p.slice(3) || '/'; return; }
+      setLang(target);
+    });
     return b;
   }
 
