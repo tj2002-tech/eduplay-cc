@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PJ712EBEXJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-PJ712EBEXJ');
+</script>
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&family=Ma+Shan+Zheng&display=swap">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title data-i18n-doc="page.title">EduPlay 单词消消乐 — 免费在线英语单词游戏｜人教版词库</title>
+<meta name="description" content="EduPlay 单词消消乐：免费在线英语单词游戏，趣味英中配对消除，覆盖人教版3~9年级词库，支持自定义词组。每日打卡、成就系统、错词复习，让孩子爱上背单词！">
+<meta name="keywords" content="单词消消乐,小学英语单词,英语游戏,人教版词汇,单词配对,免费英语学习,EduPlay">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://eduplay.cc/zh/word-match/">
+<link rel="alternate" hreflang="en" href="https://eduplay.cc/word-match/">
+<link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/word-match/">
+<link rel="alternate" hreflang="x-default" href="https://eduplay.cc/word-match/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eduplay.cc/zh/word-match/">
+<meta property="og:title" content="EduPlay 单词消消乐 — 免费在线英语单词游戏">
+<meta property="og:description" content="趣味英中配对消除，覆盖人教版3~9年级词库，支持自定义词组。每日打卡+成就系统，让孩子爱上背单词！">
+<meta property="og:image" content="https://eduplay.cc/og-cover.jpg">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="EduPlay">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EduPlay 单词消消乐 — 免费在线小学英语单词游戏">
+<meta name="twitter:description" content="趣味英中配对消除，覆盖人教版3~9年级词库，支持自定义词组。每日打卡+成就系统！">
+<meta name="twitter:image" content="https://eduplay.cc/og-cover.jpg">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "EduPlay 单词消消乐",
+  "url": "https://eduplay.cc/",
+  "description": "趣味英中配对消除游戏，覆盖人教版3~9年级词库，支持自定义词组，每日打卡，成就系统。",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "zh-CN",
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  }
+}
+</script>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/css/word-match.css">
+<script>window.__DICT = {
+  zh: {
+    'page.title': 'EduPlay 单词消消乐 — 免费在线英语单词游戏｜人教版词库',
+    'nav.games': '游戏大厅',
+    'nav.wordFamily': '词族点读',
+    'nav.wordMatch': '单词消消乐',
+    'nav.wordPop': '词力消消乐',
+    'nav.memoryFlip': '记忆翻牌',
+    'nav.mathBlitz': '数学口算',
+    'nav.blog': '学习博客',
+    'stat.score': '得分',
+    'stat.combo': '连击',
+    'stat.sec': '秒',
+    'lb.titleAttr': '排行榜',
+    'ach.titleAttr': '成就',
+    'xp.lvlAttr': '点击查看等级详情',
+    'streak.text': '连续打卡 {n} 天',
+    'streak.sub.done': '✅ 今日已打卡',
+    'streak.sub.pending': '完成一局即可打卡',
+    'grade.label': '📚 选择词库',
+    'grade.g3': '三年级',
+    'grade.g4': '四年级',
+    'grade.g5': '五年级',
+    'grade.g6': '六年级',
+    'grade.g7': '初一',
+    'grade.g8': '八年级',
+    'grade.g9': '九年级',
+    'grade.wrong': '📝 错词本',
+    'grade.custom': '＋ 自定义',
+    'pair.6': '6 对',
+    'pair.8': '8 对',
+    'pair.10': '10 对',
+    'pair.12': '12 对',
+    'time.60': '60 秒',
+    'time.90': '90 秒',
+    'time.120': '120 秒',
+    'time.0': '无限制',
+    'btn.start': '▶ 开始游戏',
+    'hint.ready': '点击 <b>开始游戏</b>，然后把 <b style="color:var(--blue)">蓝色英文气泡</b> 和对应的 <b style="color:var(--pink)">粉色中文气泡</b> 配对消除 🎯',
+    'hint.empty.review': '<b style="color:#EF4444">错词本是空的！先去玩几局攒错词吧 😊</b>',
+    'hint.empty.normal': '<b style="color:#EF4444">该词组为空，请选择其他词库或添加单词</b>',
+    'hint.mode.review': '📝 <b style="color:#EF4444">错词复习模式</b> — 配对成功 3 次自动从错词本移除',
+    'hint.mode.normal': '点击 <b style="color:var(--blue)">蓝色气泡</b>（英文）→ 再点 <b style="color:var(--pink)">粉色气泡</b>（中文）配对消除 ✨',
+    'lvl.1': '单词新手', 'lvl.2': '单词新手', 'lvl.3': '单词新手',
+    'lvl.4': '词汇学徒', 'lvl.5': '词汇学徒', 'lvl.6': '词汇学徒',
+    'lvl.7': '词汇达人', 'lvl.8': '词汇达人', 'lvl.9': '词汇达人', 'lvl.10': '词汇达人',
+    'lvl.11': '词汇大师', 'lvl.12': '词汇大师', 'lvl.13': '词汇大师', 'lvl.14': '词汇大师', 'lvl.15': '词汇大师',
+    'lvl.16': '词汇传说', 'lvl.17': '词汇传说', 'lvl.18': '词汇传说', 'lvl.19': '词汇传说', 'lvl.20': '词汇传说',
+    'lvlup.title': '升级啦！Lv.{n}',
+    'lvlup.sub': '继续努力，词汇量与日俱增！',
+    'lvlup.close': '太棒了！',
+    'ach.title': '🏆 成就墙',
+    'ach.progress': '已解锁 {n} / {total}',
+    'ach.close': '关闭',
+    'ach.unlocked': '成就解锁！',
+    'ach.first_game.name': '初次冒险', 'ach.first_game.desc': '完成第 1 局游戏',
+    'ach.perfect.name': '十全十美', 'ach.perfect.desc': '单局全部消除',
+    'ach.combo5.name': '连击达人', 'ach.combo5.desc': '单局连击达到 5',
+    'ach.combo8.name': '连击传说', 'ach.combo8.desc': '单局连击达到 8',
+    'ach.words100.name': '百词斩', 'ach.words100.desc': '累计消除 100 对',
+    'ach.words500.name': '五百强', 'ach.words500.desc': '累计消除 500 对',
+    'ach.words1000.name': '千词王', 'ach.words1000.desc': '累计消除 1000 对',
+    'ach.streak3.name': '坚持三天', 'ach.streak3.desc': '连续打卡 3 天',
+    'ach.streak7.name': '七天勇士', 'ach.streak7.desc': '连续打卡 7 天',
+    'ach.streak30.name': '月度之星', 'ach.streak30.desc': '连续打卡 30 天',
+    'ach.speed12.name': '闪电手速', 'ach.speed12.desc': '60秒内消除12对',
+    'ach.zero_error.name': '零失误', 'ach.zero_error.desc': '单局 0 次错误配对',
+    'ach.custom3.name': '定制达人', 'ach.custom3.desc': '创建 3 个自定义词组',
+    'ach.lv5.name': '初入江湖', 'ach.lv5.desc': '达到 5 级',
+    'ach.lv10.name': '词汇达人', 'ach.lv10.desc': '达到 10 级',
+    'ach.lv20.name': '传说宗师', 'ach.lv20.desc': '达到 20 级',
+    'lb.title': '📊 排行榜',
+    'lb.sub': '你的个人历史最佳记录（本地）',
+    'lb.tab.score': '🏅 最高分', 'lb.unit.score': '分',
+    'lb.tab.combo': '🔥 最高连击', 'lb.unit.combo': '连击',
+    'lb.tab.pairs': '📚 消除对数', 'lb.unit.pairs': '对',
+    'lb.tab.streak': '📅 打卡天数', 'lb.unit.streak': '天',
+    'lb.close': '关闭',
+    'lb.clear': '清除排行数据',
+    'lb.empty': '暂无记录，快去玩一局吧！',
+    'lb.clear.confirm': '确定清除所有排行榜数据？',
+    'ww.title': '📝 错词本',
+    'ww.empty': '🎉 错词本是空的，继续保持！',
+    'ww.sub': '共 {n} 个错词，专项复习强化记忆',
+    'ww.start': '🎯 错词复习模式',
+    'ww.close': '关闭',
+    'mastered': '✓ 已掌握！',
+    'share.game': '单词消消乐',
+    'share.score': '本局得分',
+    'share.combo': '🔥 最高连击',
+    'share.acc': '🎯 正确率',
+    'share.pairs': '📊 累计消除',
+    'share.streak': '📅 打卡天数',
+    'share.unit.pairs': '对',
+    'share.unit.streak': '天',
+    'share.footer': '来 PK 我！→ eduplay.cc',
+    'share.dl': '💾 保存图片',
+    'share.cancel': '关闭',
+    'cv.edit': '✏️ 编辑词组',
+    'cv.create': '＋ 创建自定义词组',
+    'cv.sub': '输入英中单词对，每行一对，用空格或Tab分隔',
+    'cv.name': '词组名称',
+    'cv.name.ph': '例如：Unit 3 单词',
+    'cv.pairs': '单词对（每行一对）',
+    'cv.hint': '支持空格或Tab分隔，也可从Excel直接粘贴。上限50对。',
+    'cv.cancel': '取消',
+    'cv.save': '保存',
+    'cv.saved': '✓ 已保存',
+    'cv.err.name': '请输入词组名称',
+    'cv.err.empty': '请输入至少一对单词',
+    'cv.err.line': '第 {n} 行格式错误：「{line}」',
+    'cv.err.incomplete': '第 {n} 行内容不完整',
+    'cv.err.none': '没有解析到有效的单词对',
+    'cv.err.limit': '单词对数量超过上限（50对），已截取前50对',
+    'cv.saved.title': '已保存的词组',
+    'cv.item.count': '{n}对',
+    'cv.del.confirm': '确定删除词组「{name}」？',
+    'end.win': '全部消除！',
+    'end.time': '时间到了！',
+    'end.win.sub': '太棒了！所有单词配对成功',
+    'end.lose.sub': '已消除 {n} / {total} 对',
+    'end.total': '总分',
+    'end.combo': '🔥 最高连击 ×{n}',
+    'end.acc': '🎯 正确率 {n}%',
+    'end.cumulative': '📊 累计 {n} 对',
+    'end.again': '🔄 再来一局',
+    'end.share': '📸 生成分享卡片',
+    'end.words': '查看本局单词 ▾',
+    'end.words.hide': '收起单词 ▴',
+    'combo.nice': '不错！',
+    'combo.great': '太棒了！',
+    'combo.master': '连击达人！',
+    'combo.unstoppable': '无敌！',
+    'combo.insane': '逆天！',
+    'combo.legend': '传说！',
+    'xp.cur': '当前经验：{n} XP',
+    'xp.next': '距离 Lv.{n2} 还需：{n} XP',
+    'xp.max': '已达最高等级！',
+    'nav.sitemap': '网站地图',
+    'footer.tagline': '免费在线教育游戏，让学习更有趣 🎮',
+    'context.link': '配对单词很好玩？其实还有一个更快的记词方法——按<a href="/zh/blog/word-family-learning/"><strong>词族</strong></a>学（<em>cat、hat、bat</em>）。看看我们的免费指南，词族学习到底比一个个背快多少。'
+  },
+  en: {
+    'page.title': 'EduPlay Word Match — Free Online English Word Match Game',
+    'nav.games': 'Game Hub',
+    'nav.wordFamily': 'Word Family',
+    'nav.wordMatch': 'Word Match',
+    'nav.wordPop': 'Word Pop',
+    'nav.memoryFlip': 'Memory Flip',
+    'nav.mathBlitz': 'Math Blitz',
+    'nav.blog': 'Blog',
+    'stat.score': 'Score',
+    'stat.combo': 'Combo',
+    'stat.sec': 's',
+    'lb.titleAttr': 'Leaderboard',
+    'ach.titleAttr': 'Achievements',
+    'xp.lvlAttr': 'Click for level details',
+    'streak.text': '{n}-day streak',
+    'streak.sub.done': '✅ Checked in today',
+    'streak.sub.pending': 'Play one round to check in',
+    'grade.label': '📚 Choose Word List',
+    'grade.g3': 'Grade 3',
+    'grade.g4': 'Grade 4',
+    'grade.g5': 'Grade 5',
+    'grade.g6': 'Grade 6',
+    'grade.g7': 'Grade 7',
+    'grade.g8': 'Grade 8',
+    'grade.g9': 'Grade 9',
+    'grade.wrong': '📝 Wrong Words',
+    'grade.custom': '＋ Custom',
+    'pair.6': '6 pairs',
+    'pair.8': '8 pairs',
+    'pair.10': '10 pairs',
+    'pair.12': '12 pairs',
+    'time.60': '60 s',
+    'time.90': '90 s',
+    'time.120': '120 s',
+    'time.0': 'No Limit',
+    'btn.start': '▶ Start Game',
+    'hint.ready': 'Tap <b>Start Game</b>, then match each <b style="color:var(--blue)">blue English bubble</b> with its <b style="color:var(--pink)">pink Chinese bubble</b> 🎯',
+    'hint.empty.review': '<b style="color:#EF4444">Your wrong word book is empty! Play a few rounds to collect words 😊</b>',
+    'hint.empty.normal': '<b style="color:#EF4444">This word list is empty. Pick another list or add words</b>',
+    'hint.mode.review': '📝 <b style="color:#EF4444">Wrong Word Review</b> — matching a word 3 times removes it from the book',
+    'hint.mode.normal': 'Tap a <b style="color:var(--blue)">blue bubble</b> (English) → then a <b style="color:var(--pink)">pink bubble</b> (Chinese) to match ✨',
+    'lvl.1': 'Newbie', 'lvl.2': 'Newbie', 'lvl.3': 'Newbie',
+    'lvl.4': 'Apprentice', 'lvl.5': 'Apprentice', 'lvl.6': 'Apprentice',
+    'lvl.7': 'Expert', 'lvl.8': 'Expert', 'lvl.9': 'Expert', 'lvl.10': 'Expert',
+    'lvl.11': 'Master', 'lvl.12': 'Master', 'lvl.13': 'Master', 'lvl.14': 'Master', 'lvl.15': 'Master',
+    'lvl.16': 'Legend', 'lvl.17': 'Legend', 'lvl.18': 'Legend', 'lvl.19': 'Legend', 'lvl.20': 'Legend',
+    'lvlup.title': 'Level up! Lv.{n}',
+    'lvlup.sub': 'Keep going — your vocabulary grows every day!',
+    'lvlup.close': 'Awesome!',
+    'ach.title': '🏆 Achievements',
+    'ach.progress': 'Unlocked {n} / {total}',
+    'ach.close': 'Close',
+    'ach.unlocked': 'Achievement unlocked!',
+    'ach.first_game.name': 'First Steps', 'ach.first_game.desc': 'Finish your first game',
+    'ach.perfect.name': 'Perfect Run', 'ach.perfect.desc': 'Clear all pairs in one game',
+    'ach.combo5.name': 'Combo Master', 'ach.combo5.desc': 'Reach a combo of 5 in one game',
+    'ach.combo8.name': 'Combo Legend', 'ach.combo8.desc': 'Reach a combo of 8 in one game',
+    'ach.words100.name': 'Hundred Club', 'ach.words100.desc': 'Clear 100 pairs in total',
+    'ach.words500.name': '500 Club', 'ach.words500.desc': 'Clear 500 pairs in total',
+    'ach.words1000.name': 'Word King', 'ach.words1000.desc': 'Clear 1000 pairs in total',
+    'ach.streak3.name': 'Three Days Strong', 'ach.streak3.desc': 'Check in for 3 days in a row',
+    'ach.streak7.name': 'Week Warrior', 'ach.streak7.desc': 'Check in for 7 days in a row',
+    'ach.streak30.name': 'Month Star', 'ach.streak30.desc': 'Check in for 30 days in a row',
+    'ach.speed12.name': 'Lightning Hands', 'ach.speed12.desc': 'Clear 12 pairs in 60 seconds',
+    'ach.zero_error.name': 'Flawless', 'ach.zero_error.desc': 'Zero wrong matches in one game',
+    'ach.custom3.name': 'Custom Creator', 'ach.custom3.desc': 'Create 3 custom word lists',
+    'ach.lv5.name': 'Rising Star', 'ach.lv5.desc': 'Reach level 5',
+    'ach.lv10.name': 'Vocabulary Expert', 'ach.lv10.desc': 'Reach level 10',
+    'ach.lv20.name': 'Grand Master', 'ach.lv20.desc': 'Reach level 20',
+    'lb.title': '📊 Leaderboard',
+    'lb.sub': 'Your personal best records (local)',
+    'lb.tab.score': '🏅 Best Score', 'lb.unit.score': 'pts',
+    'lb.tab.combo': '🔥 Best Combo', 'lb.unit.combo': 'combo',
+    'lb.tab.pairs': '📚 Pairs Cleared', 'lb.unit.pairs': 'pairs',
+    'lb.tab.streak': '📅 Check-in Days', 'lb.unit.streak': 'days',
+    'lb.close': 'Close',
+    'lb.clear': 'Clear leaderboard',
+    'lb.empty': 'No records yet — go play a round!',
+    'lb.clear.confirm': 'Clear all leaderboard data?',
+    'ww.title': '📝 Wrong Word Book',
+    'ww.empty': '🎉 Your wrong word book is empty — keep it up!',
+    'ww.sub': '{n} wrong words — review them to strengthen memory',
+    'ww.start': '🎯 Review Mode',
+    'ww.close': 'Close',
+    'mastered': '✓ Mastered!',
+    'share.game': 'Word Match',
+    'share.score': 'Score',
+    'share.combo': '🔥 Best Combo',
+    'share.acc': '🎯 Accuracy',
+    'share.pairs': '📊 Total Pairs',
+    'share.streak': '📅 Check-in Days',
+    'share.unit.pairs': 'pairs',
+    'share.unit.streak': 'days',
+    'share.footer': 'Beat me! → eduplay.cc',
+    'share.dl': '💾 Save Image',
+    'share.cancel': 'Close',
+    'cv.edit': '✏️ Edit List',
+    'cv.create': '＋ Create Custom List',
+    'cv.sub': 'Enter English-Chinese pairs, one per line, separated by space or Tab',
+    'cv.name': 'List Name',
+    'cv.name.ph': 'e.g. Unit 3 Words',
+    'cv.pairs': 'Word Pairs (one per line)',
+    'cv.hint': 'Supports space or Tab; you can paste from Excel. Max 50 pairs.',
+    'cv.cancel': 'Cancel',
+    'cv.save': 'Save',
+    'cv.saved': '✓ Saved',
+    'cv.err.name': 'Enter a list name',
+    'cv.err.empty': 'Enter at least one word pair',
+    'cv.err.line': 'Line {n} format error: "{line}"',
+    'cv.err.incomplete': 'Line {n} is incomplete',
+    'cv.err.none': 'No valid word pairs found',
+    'cv.err.limit': 'Too many pairs (max 50) — keeping the first 50',
+    'cv.saved.title': 'Saved Lists',
+    'cv.item.count': '{n} pairs',
+    'cv.del.confirm': 'Delete list "{name}"?',
+    'end.win': 'All cleared!',
+    'end.time': "Time's up!",
+    'end.win.sub': 'Awesome! All word pairs matched',
+    'end.lose.sub': '{n} / {total} pairs cleared',
+    'end.total': 'Total Score',
+    'end.combo': '🔥 Best Combo ×{n}',
+    'end.acc': '🎯 Accuracy {n}%',
+    'end.cumulative': '📊 Total {n} pairs',
+    'end.again': '🔄 Play Again',
+    'end.share': '📸 Share Card',
+    'end.words': 'Words this round ▾',
+    'end.words.hide': 'Hide words ▴',
+    'combo.nice': 'Nice!',
+    'combo.great': 'Awesome!',
+    'combo.master': 'Combo master!',
+    'combo.unstoppable': 'Unstoppable!',
+    'combo.insane': 'Insane!',
+    'combo.legend': 'Legendary!',
+    'xp.cur': 'Current XP: {n}',
+    'xp.next': '{n} XP to reach Lv.{n2}',
+    'xp.max': 'Max level reached!',
+    'nav.sitemap': 'Sitemap',
+    'footer.tagline': 'Free educational games that make learning fun 🎮',
+    'context.link': 'Having fun matching words? There is a faster way to learn them — by <a href="/zh/blog/word-family-learning/"><strong>word family</strong></a> (<em>cat, hat, bat</em>). See how much faster word-family learning really is in our free guide for parents and teachers.'
+  }
+};</script>
+<script src="/js/i18n.js"></script>
+<script src="/js/progress.js"></script>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="/zh/" class="logo">Edu<span>Play</span></a>
+    <ul class="nav-links">
+      <li><a href="/zh/" data-i18n="nav.games">游戏大厅</a></li>
+      <li><a href="/zh/word-family/" data-i18n="nav.wordFamily">词族点读</a></li>
+      <li><a href="/zh/word-match/" style="color:var(--pink)" data-i18n="nav.wordMatch">单词消消乐</a></li>
+      <li><a href="/zh/word-pop/" data-i18n="nav.wordPop">词力消消乐</a></li>
+      <li><a href="/zh/memory-flip/" data-i18n="nav.memoryFlip">记忆翻牌</a></li>
+      <li><a href="/zh/math-blitz/" data-i18n="nav.mathBlitz">数学口算</a></li>
+      <li><a href="/zh/blog/" data-i18n="nav.blog">学习博客</a></li>
+      <li><a href="/zh/guestbook/" data-i18n="nav.guestbook">留言板</a></li>
+      <li><a href="/zh/progress/" data-i18n="nav.progress">学习记录</a></li>
+    </ul>
+  </div>
+</nav>
+
+<canvas id="ptx"></canvas>
+<div id="comboFlash"><div id="comboText"></div><div id="comboSub"></div></div>
+
+<div id="app">
+  <div class="topbar">
+    <h1 class="logo">Edu<span>Play</span><span class="dot"></span></h1>
+    <div class="top-icons">
+      <div class="stat"><div class="stat-v" id="sScore">0</div><div class="stat-l" data-i18n="stat.score">得分</div></div>
+      <div class="stat"><div class="stat-v blue" id="sCombo">×1</div><div class="stat-l" data-i18n="stat.combo">连击</div></div>
+      <div class="stat"><div class="stat-v" id="sTimer">–</div><div class="stat-l" data-i18n="stat.sec">秒</div></div>
+      <button class="btn-icon" id="lbBtn" title="排行榜" data-i18n-title="lb.titleAttr">📊</button>
+      <button class="btn-icon" id="achBtn" title="成就" data-i18n-title="ach.titleAttr">🏆</button>
+    </div>
+  </div>
+
+  <!-- XP Bar -->
+  <div class="xp-bar-wrap">
+    <div class="xp-level-badge" id="xpLvl" title="点击查看等级详情" data-i18n-title="xp.lvlAttr">Lv.1</div>
+    <div class="xp-bar-bg"><div class="xp-bar-fill" id="xpFill" style="width:0%"></div></div>
+    <div class="xp-title" id="xpTitle">Newbie</div>
+  </div>
+
+  <!-- Streak Banner -->
+  <div class="streak-banner" id="streakBanner">
+    <div class="streak-fire">🔥</div>
+    <div class="streak-info">
+      <div class="streak-days" id="streakText">0-day streak</div>
+      <div class="streak-sub" id="streakSub">Play one round to check in</div>
+    </div>
+    <div class="streak-cal" id="streakCal"></div>
+  </div>
+
+  <div class="grade-wrap">
+    <div class="grade-label" data-i18n="grade.label">📚 选择词库</div>
+    <div class="grade-btns" id="gradeContainer">
+      <button class="gbtn active" data-book="pep3" data-i18n="grade.g3">三年级</button>
+      <button class="gbtn" data-book="pep4" data-i18n="grade.g4">四年级</button>
+      <button class="gbtn" data-book="pep5" data-i18n="grade.g5">五年级</button>
+      <button class="gbtn" data-book="pep6" data-i18n="grade.g6">六年级</button>
+      <button class="gbtn" data-book="jr1" data-i18n="grade.g7">初一</button>
+      <button class="gbtn" data-book="jr2" data-i18n="grade.g8">八年级</button>
+      <button class="gbtn" data-book="jr3" data-i18n="grade.g9">九年级</button>
+      <button class="gbtn wrong-btn" id="wrongWordBtn" data-i18n="grade.wrong">📝 错词本</button>
+      <button class="gbtn custom" id="addVocabBtn" data-i18n="grade.custom">＋ 自定义</button>
+    </div>
+  </div>
+
+  <div class="ctrl-row">
+    <select id="pairSel"><option value="6" data-i18n="pair.6">6 对</option><option value="8" selected data-i18n="pair.8">8 对</option><option value="10" data-i18n="pair.10">10 对</option><option value="12" data-i18n="pair.12">12 对</option></select>
+    <select id="timeSel"><option value="60" selected data-i18n="time.60">60 秒</option><option value="90" data-i18n="time.90">90 秒</option><option value="120" data-i18n="time.120">120 秒</option><option value="0" data-i18n="time.0">无限制</option></select>
+    <button class="btn-go" id="startBtn" data-i18n="btn.start">▶ 开始游戏</button>
+    <button class="btn-icon on" id="sndBtn">🔊</button>
+    <button class="btn-icon" id="fsBtn">⛶</button>
+  </div>
+
+  <div class="timer-strip"><div class="timer-fill" id="tFill" style="width:100%"></div></div>
+  <div class="hint-box" id="hint" data-i18n-html="hint.ready">点击 <b>开始游戏</b>，然后把 <b style="color:var(--blue)">蓝色英文气泡</b> 和对应的 <b style="color:var(--pink)">粉色中文气泡</b> 配对消除 🎯</div>
+  <div class="progress-row" id="progress"></div>
+  <div class="grid" id="grid"></div>
+</div>
+
+<script>
+// ==================== VOCAB DATA ====================
+const VOCAB={
+  pep3:[['apple','苹果'],['book','书本'],['cat','猫'],['dog','狗'],['egg','鸡蛋'],['fish','鱼'],['goat','山羊'],['hat','帽子'],['ice','冰'],['juice','果汁'],['kite','风筝'],['leg','腿'],['map','地图'],['nose','鼻子'],['pen','钢笔'],['red','红色'],['sun','太阳'],['tree','树'],['van','货车'],['yellow','黄色']],
+  pep4:[['ball','球'],['cloud','云'],['desk','桌子'],['flower','花'],['horse','马'],['jacket','夹克'],['key','钥匙'],['lamp','灯'],['moon','月亮'],['orange','橙子'],['panda','熊猫'],['queen','女王'],['rain','雨'],['sheep','绵羊'],['tiger','老虎'],['umbrella','雨伞'],['window','窗户'],['fox','狐狸'],['bear','熊'],['frog','青蛙']],
+  pep5:[['airport','机场'],['birthday','生日'],['calendar','日历'],['delicious','美味'],['elephant','大象'],['festival','节日'],['garden','花园'],['holiday','假期'],['journey','旅程'],['kitchen','厨房'],['library','图书馆'],['mountain','山'],['October','十月'],['postcard','明信片'],['question','问题'],['rainbow','彩虹'],['strawberry','草莓'],['Tuesday','星期二'],['weather','天气'],['zipper','拉链']],
+  pep6:[['adventure','冒险'],['beautiful','美丽'],['century','世纪'],['difficult','困难'],['excellent','优秀'],['fantastic','极好'],['geography','地理'],['heritage','遗产'],['interesting','有趣'],['knowledge','知识'],['language','语言'],['national','国家'],['opposite','对立'],['popular','流行'],['relative','亲戚'],['scientific','科学'],['traditional','传统'],['volunteer','志愿者'],['wonderful','精彩'],['jealous','嫉妒']],
+  jr1:[['absent','缺席'],['believe','相信'],['careful','小心'],['eager','渴望'],['famous','著名'],['grateful','感激'],['honest','诚实'],['improve','提高'],['kindness','善良'],['listen','聆听'],['manage','管理'],['nervous','紧张'],['observe','观察'],['protect','保护'],['quality','质量'],['realize','意识'],['support','支持'],['unique','独特'],['wisdom','智慧'],['youth','青春']],
+  jr2:[['diary','日记'],['activity','活动'],['decide','决定'],['bicycle','自行车'],['building','建筑物'],['difference','差别'],['magazine','杂志'],['dentist','牙医'],['program','节目'],['competition','竞赛'],['talented','有才能的'],['comfortable','舒服的'],['theater','剧院'],['creative','有创造力的'],['discussion','讨论'],['engineer','工程师'],['scientist','科学家'],['prediction','预言'],['pollution','污染'],['invitation','邀请']],
+  jr3:[['vocabulary','词汇'],['pronunciation','发音'],['grammar','语法'],['memorize','记住'],['challenge','挑战'],['friendship','友谊'],['influence','影响'],['patient','耐心的'],['attention','注意'],['experience','经验'],['achieve','实现'],['confident','自信的'],['permission','许可'],['author','作家'],['mystery','神秘'],['escape','逃跑'],['ocean','海洋'],['prefer','更喜欢'],['energy','能量'],['custom','风俗']]
+};
+
+// ==================== LEVEL SYSTEM ====================
+const LEVELS=[
+  {lv:1, xp:0,     titleKey:1, icon:'🌱'},
+  {lv:2, xp:100,   titleKey:2, icon:'🌱'},
+  {lv:3, xp:250,   titleKey:3, icon:'🌱'},
+  {lv:4, xp:450,   titleKey:4, icon:'📗'},
+  {lv:5, xp:700,   titleKey:5, icon:'📗'},
+  {lv:6, xp:1000,  titleKey:6, icon:'📗'},
+  {lv:7, xp:1350,  titleKey:7, icon:'📚'},
+  {lv:8, xp:1750,  titleKey:8, icon:'📚'},
+  {lv:9, xp:2200,  titleKey:9, icon:'📚'},
+  {lv:10,xp:2700,  titleKey:10, icon:'📚'},
+  {lv:11,xp:3300,  titleKey:11, icon:'🎓'},
+  {lv:12,xp:4000,  titleKey:12, icon:'🎓'},
+  {lv:13,xp:4800,  titleKey:13, icon:'🎓'},
+  {lv:14,xp:5700,  titleKey:14, icon:'🎓'},
+  {lv:15,xp:6700,  titleKey:15, icon:'🎓'},
+  {lv:16,xp:7800,  titleKey:16, icon:'👑'},
+  {lv:17,xp:9000,  titleKey:17, icon:'👑'},
+  {lv:18,xp:10300, titleKey:18, icon:'👑'},
+  {lv:19,xp:11700, titleKey:19, icon:'👑'},
+  {lv:20,xp:13200, titleKey:20, icon:'👑'},
+];
+function lvlTitle(lv){return EDU.t('lvl.'+lv)}
+
+function getLevelInfo(xp){
+  let cur=LEVELS[0];
+  for(let i=LEVELS.length-1;i>=0;i--){if(xp>=LEVELS[i].xp){cur=LEVELS[i];break}}
+  const nextIdx=LEVELS.findIndex(l=>l.lv===cur.lv);
+  const next=LEVELS[nextIdx+1]||null;
+  const pct=next?Math.round(((xp-cur.xp)/(next.xp-cur.xp))*100):100;
+  return{lv:cur.lv,title:lvlTitle(cur.lv),icon:cur.icon,pct,cur,next,xp};
+}
+
+function renderXPBar(){
+  const info=getLevelInfo(userData.xp||0);
+  document.getElementById('xpLvl').textContent='Lv.'+info.lv;
+  document.getElementById('xpFill').style.width=info.pct+'%';
+  document.getElementById('xpTitle').textContent=info.title;
+}
+
+function gainXP(amount,label,x,y){
+  userData.xp=(userData.xp||0)+amount;
+  const prevLv=getLevelInfo(userData.xp-amount).lv;
+  saveData();
+  renderXPBar();
+  // XP float toast
+  if(x!=null){
+    const d=document.createElement('div');
+    d.className='xp-gain-toast';
+    d.textContent='+'+amount+' XP';
+    d.style.cssText=`left:${x}px;top:${y-30}px`;
+    document.body.appendChild(d);
+    setTimeout(()=>d.remove(),1200);
+  }
+  // Check level up
+  const newLv=getLevelInfo(userData.xp).lv;
+  if(newLv>prevLv){
+    userData.level=newLv;
+    saveData();
+    setTimeout(()=>showLevelUp(getLevelInfo(userData.xp)),400);
+  }
+}
+
+function showLevelUp(info){
+  const ov=document.createElement('div');
+  ov.className='lvlup-overlay';
+  ov.innerHTML=`<div class="lvlup-card">
+    <div class="lv-icon">${info.icon}</div>
+    <h2>${EDU.t('lvlup.title',{n:info.lv})}</h2>
+    <div class="lv-sub">${EDU.t('lvlup.sub')}</div>
+    <div class="lv-title">${info.title}</div>
+    <button id="lvlupClose">${EDU.t('lvlup.close')}</button>
+  </div>`;
+  document.body.appendChild(ov);
+  burst(innerWidth/2,innerHeight/2,60);
+  document.getElementById('lvlupClose').onclick=()=>ov.remove();
+  ov.onclick=e=>{if(e.target===ov)ov.remove()};
+}
+
+// ==================== ACHIEVEMENTS DEF ====================
+const ACH_DEFS=[
+  {id:'first_game',cat:'新手',icon:'⭐'},
+  {id:'perfect',cat:'新手',icon:'🎯'},
+  {id:'combo5',cat:'连击',icon:'🔥'},
+  {id:'combo8',cat:'连击',icon:'💥'},
+  {id:'words100',cat:'积累',icon:'📚'},
+  {id:'words500',cat:'积累',icon:'📖'},
+  {id:'words1000',cat:'积累',icon:'👑'},
+  {id:'streak3',cat:'打卡',icon:'💪'},
+  {id:'streak7',cat:'打卡',icon:'🎖'},
+  {id:'streak30',cat:'打卡',icon:'🌟'},
+  {id:'speed12',cat:'挑战',icon:'⚡'},
+  {id:'zero_error',cat:'挑战',icon:'💎'},
+  {id:'custom3',cat:'词库',icon:'🎨'},
+  {id:'lv5',cat:'等级',icon:'📗'},
+  {id:'lv10',cat:'等级',icon:'📚'},
+  {id:'lv20',cat:'等级',icon:'👑'},
+];
+function achName(id){return EDU.t('ach.'+id+'.name')}
+function achDesc(id){return EDU.t('ach.'+id+'.desc')}
+
+// ==================== STORAGE ====================
+const STORE_KEY='eduplay_data';
+function defaultData(){
+  return{totalGames:0,totalScore:0,bestScore:0,maxCombo:0,totalPairs:0,
+    dailyStreak:0,lastPlayDate:'',checkinDates:[],
+    achievements:[],wrongWords:{},customVocabs:{},
+    todayPlayed:false,xp:0,level:1,
+    leaderboard:{scores:[],combos:[],pairs:[],streaks:[]}}
+}
+function loadData(){
+  try{const d=localStorage.getItem(STORE_KEY);if(!d)return defaultData();
+    const loaded={...defaultData(),...JSON.parse(d)};
+    if(!loaded.leaderboard)loaded.leaderboard={scores:[],combos:[],pairs:[],streaks:[]};
+    return loaded;
+  }catch(e){return defaultData()}
+}
+function saveData(){
+  try{localStorage.setItem(STORE_KEY,JSON.stringify(userData))}catch(e){}
+}
+let userData=loadData();
+
+// ==================== GAME STATE ====================
+let G={score:0,combo:1,maxCombo:1,matched:0,total:0,errors:0,
+  timer:60,tMax:60,iv:null,running:false,
+  selEn:null,selZh:null,snd:true,book:'pep3',
+  matchedPairs:[],currentVocab:[],startTime:0,
+  isReviewMode:false,reviewMatches:{}};
+
+// ==================== PARTICLE CANVAS ====================
+const cv=document.getElementById('ptx'),cx=cv.getContext('2d');
+let PX=[];
+function rsz(){cv.width=innerWidth;cv.height=innerHeight}rsz();addEventListener('resize',rsz);
+function burst(x,y,n){
+  n=n||22;
+  const cols=['#E85D8C','#4A9EF5','#F59E0B','#14B8A6','#8B5CF6','#FB923C','#34D399','#F472B6'];
+  for(let i=0;i<n;i++){const a=Math.random()*6.28,s=2.5+Math.random()*9;PX.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-2.5,r:2+Math.random()*6,l:1,c:cols[~~(Math.random()*cols.length)],shape:Math.random()>0.5?'circle':'star'})}
+}
+function drawStar(ctx,x,y,r){ctx.beginPath();for(let i=0;i<5;i++){const a=(i*4*Math.PI)/5-Math.PI/2;const px=x+Math.cos(a)*r,py=y+Math.sin(a)*r;i===0?ctx.moveTo(px,py):ctx.lineTo(px,py)}ctx.closePath();ctx.fill()}
+function drawPX(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  PX=PX.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=0.32;p.vx*=0.99;p.l-=0.02;p.r*=0.975;cx.globalAlpha=Math.max(0,p.l);cx.fillStyle=p.c;
+    if(p.shape==='star')drawStar(cx,p.x,p.y,p.r);else{cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.28);cx.fill()}return p.l>0});
+  cx.globalAlpha=1;requestAnimationFrame(drawPX)
+}drawPX();
+
+// ==================== AUDIO ====================
+const measureCanvas=document.createElement('canvas').getContext('2d');
+function speak(w){if(!G.snd||!speechSynthesis)return;const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=0.82;speechSynthesis.cancel();speechSynthesis.speak(u)}
+function playTone(freq,dur){if(!G.snd)return;try{const ac=new(window.AudioContext||window.webkitAudioContext)();const osc=ac.createOscillator(),gain=ac.createGain();osc.connect(gain);gain.connect(ac.destination);osc.frequency.value=freq;osc.type='sine';gain.gain.setValueAtTime(0.08,ac.currentTime);gain.gain.exponentialRampToValueAtTime(0.001,ac.currentTime+dur);osc.start(ac.currentTime);osc.stop(ac.currentTime+dur)}catch(e){}}
+
+// ==================== UTILS ====================
+function shuffle(a){let b=[...a];for(let i=b.length-1;i>0;i--){let j=~~(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+function pop(txt,x,y,c){const d=document.createElement('div');d.className='pop';d.textContent=txt;d.style.cssText=`left:${x-22}px;top:${y-12}px;color:${c}`;document.body.appendChild(d);setTimeout(()=>d.remove(),950)}
+let cTO;
+function showCombo(n){const msgs=[EDU.t('combo.nice'),EDU.t('combo.great'),EDU.t('combo.master'),EDU.t('combo.unstoppable'),EDU.t('combo.insane')];const cols=['#F59E0B','#FB923C','#E85D8C','#8B5CF6','#14B8A6'];const idx=Math.min(n-2,4);const el=document.getElementById('comboText'),sub=document.getElementById('comboSub');el.textContent='×'+n;el.style.color=cols[idx];sub.textContent=msgs[idx]||EDU.t('combo.legend');document.getElementById('comboFlash').classList.add('show');clearTimeout(cTO);cTO=setTimeout(()=>document.getElementById('comboFlash').classList.remove('show'),700)}
+function todayStr(){return new Date().toISOString().slice(0,10)}
+function getWeekDays(){const d=[];const now=new Date();const day=now.getDay()||7;for(let i=1;i<=7;i++){const dt=new Date(now);dt.setDate(now.getDate()-day+i);d.push(dt.toISOString().slice(0,10))}return d}
+
+// ==================== DAILY STREAK ====================
+function updateStreak(){
+  const today=todayStr();
+  if(userData.lastPlayDate){
+    const last=new Date(userData.lastPlayDate);
+    const diff=Math.floor((new Date(today)-last)/(86400000));
+    if(diff>1)userData.dailyStreak=0;
+  }
+  userData.todayPlayed=userData.lastPlayDate===today;
+}
+
+function doCheckin(){
+  const today=todayStr();
+  if(userData.lastPlayDate===today)return;
+  const last=userData.lastPlayDate?new Date(userData.lastPlayDate):null;
+  const diff=last?Math.floor((new Date(today)-last)/86400000):999;
+  if(diff===1)userData.dailyStreak++;
+  else if(diff>1)userData.dailyStreak=1;
+  else userData.dailyStreak=1;
+  userData.lastPlayDate=today;
+  userData.todayPlayed=true;
+  if(!userData.checkinDates)userData.checkinDates=[];
+  if(!userData.checkinDates.includes(today))userData.checkinDates.push(today);
+  if(userData.checkinDates.length>90)userData.checkinDates=userData.checkinDates.slice(-90);
+  saveData();
+  renderStreak();
+  checkStreakAchievements();
+  gainXP(30,'打卡',innerWidth/2,80);
+}
+
+function renderStreak(){
+  updateStreak();
+  document.getElementById('streakText').textContent=EDU.t('streak.text',{n:userData.dailyStreak});
+  document.getElementById('streakSub').textContent=userData.todayPlayed?EDU.t('streak.sub.done'):EDU.t('streak.sub.pending');
+  const cal=document.getElementById('streakCal');
+  cal.innerHTML='';
+  const week=getWeekDays();
+  const dayNames=EDU.getLang()==='zh'?['一','二','三','四','五','六','日']:['M','T','W','T','F','S','S'];
+  const today=todayStr();
+  week.forEach((d,i)=>{
+    const dot=document.createElement('div');
+    dot.className='streak-dot';
+    if(userData.checkinDates&&userData.checkinDates.includes(d))dot.classList.add('done');
+    if(d===today)dot.classList.add('today');
+    dot.textContent=dayNames[i];
+    cal.appendChild(dot);
+  });
+}
+
+// ==================== ACHIEVEMENTS ====================
+function unlockAch(id){
+  if(userData.achievements.includes(id))return;
+  userData.achievements.push(id);
+  saveData();
+  const def=ACH_DEFS.find(a=>a.id===id);
+  if(def){showAchToast(def);gainXP(40,'成就',innerWidth/2,100)}
+}
+
+function showAchToast(def){
+  const t=document.createElement('div');
+  t.className='ach-toast';
+  t.innerHTML=`<div class="ach-toast-icon">${def.icon}</div><div class="ach-toast-text">${EDU.t('ach.unlocked')}<span class="ach-toast-name">${achName(def.id)}</span></div>`;
+  document.body.appendChild(t);
+  setTimeout(()=>t.remove(),3200);
+}
+
+function checkGameAchievements(){
+  if(userData.totalGames>=1)unlockAch('first_game');
+  if(G.matched===G.total&&G.total>0)unlockAch('perfect');
+  if(G.maxCombo>=5)unlockAch('combo5');
+  if(G.maxCombo>=8)unlockAch('combo8');
+  if(userData.totalPairs>=100)unlockAch('words100');
+  if(userData.totalPairs>=500)unlockAch('words500');
+  if(userData.totalPairs>=1000)unlockAch('words1000');
+  if(G.tMax<=60&&G.matched>=12)unlockAch('speed12');
+  if(G.errors===0&&G.matched===G.total&&G.total>0)unlockAch('zero_error');
+  const lv=getLevelInfo(userData.xp).lv;
+  if(lv>=5)unlockAch('lv5');
+  if(lv>=10)unlockAch('lv10');
+  if(lv>=20)unlockAch('lv20');
+}
+
+function checkStreakAchievements(){
+  if(userData.dailyStreak>=3)unlockAch('streak3');
+  if(userData.dailyStreak>=7)unlockAch('streak7');
+  if(userData.dailyStreak>=30)unlockAch('streak30');
+}
+
+function checkCustomVocabAchievements(){
+  const count=Object.keys(userData.customVocabs).length;
+  if(count>=3)unlockAch('custom3');
+}
+
+function showAchievements(){
+  const unlocked=userData.achievements||[];
+  const total=ACH_DEFS.length;
+  const ov=document.createElement('div');
+  ov.className='ach-overlay';
+  ov.innerHTML=`<div class="ach-modal">
+    <h3>${EDU.t('ach.title')}</h3>
+    <div class="ach-progress">${EDU.t('ach.progress',{n:unlocked.length,total})}</div>
+    <div class="ach-grid" id="achGrid"></div>
+    <button class="ach-close" id="achClose">${EDU.t('ach.close')}</button>
+  </div>`;
+  document.body.appendChild(ov);
+  const grid=document.getElementById('achGrid');
+  ACH_DEFS.forEach(a=>{
+    const isUnlocked=unlocked.includes(a.id);
+    const card=document.createElement('div');
+    card.className='ach-card '+(isUnlocked?'unlocked':'locked');
+    card.innerHTML=`<div class="ach-icon">${a.icon}</div><div class="ach-name">${achName(a.id)}</div><div class="ach-desc">${achDesc(a.id)}</div>`;
+    grid.appendChild(card);
+  });
+  document.getElementById('achClose').onclick=()=>ov.remove();
+  ov.onclick=e=>{if(e.target===ov)ov.remove()};
+}
+
+// ==================== LEADERBOARD ====================
+function addToLeaderboard(entry){
+  if(!userData.leaderboard)userData.leaderboard={scores:[],combos:[],pairs:[],streaks:[]};
+  const lb=userData.leaderboard;
+  lb.scores.push({v:entry.score,date:todayStr()});
+  lb.combos.push({v:entry.combo,date:todayStr()});
+  lb.pairs.push({v:entry.pairs,date:todayStr()});
+  ['scores','combos','pairs'].forEach(k=>{
+    lb[k].sort((a,b)=>b.v-a.v);
+    if(lb[k].length>10)lb[k]=lb[k].slice(0,10);
+  });
+  lb.streaks.push({v:userData.dailyStreak,date:todayStr()});
+  lb.streaks.sort((a,b)=>b.v-a.v);
+  if(lb.streaks.length>10)lb.streaks=lb.streaks.slice(0,10);
+  saveData();
+}
+
+function showLeaderboard(){
+  const lb=userData.leaderboard||{scores:[],combos:[],pairs:[],streaks:[]};
+  const tabs=[
+    {key:'scores',label:EDU.t('lb.tab.score'),unit:EDU.t('lb.unit.score')},
+    {key:'combos',label:EDU.t('lb.tab.combo'),unit:EDU.t('lb.unit.combo')},
+    {key:'pairs',label:EDU.t('lb.tab.pairs'),unit:EDU.t('lb.unit.pairs')},
+    {key:'streaks',label:EDU.t('lb.tab.streak'),unit:EDU.t('lb.unit.streak')},
+  ];
+  let activeTab=0;
+  const ov=document.createElement('div');
+  ov.className='lb-overlay';
+  ov.innerHTML=`<div class="lb-modal">
+    <h3>${EDU.t('lb.title')}</h3>
+    <div class="lb-sub">${EDU.t('lb.sub')}</div>
+    <div class="lb-tabs" id="lbTabs"></div>
+    <div class="lb-list" id="lbList"></div>
+    <button class="lb-close" id="lbClose">${EDU.t('lb.close')}</button>
+    <button class="lb-clear" id="lbClear">${EDU.t('lb.clear')}</button>
+  </div>`;
+  document.body.appendChild(ov);
+
+  function renderTab(idx){
+    activeTab=idx;
+    const tabsEl=document.getElementById('lbTabs');
+    tabsEl.innerHTML='';
+    tabs.forEach((t,i)=>{
+      const btn=document.createElement('button');
+      btn.className='lb-tab'+(i===idx?' active':'');
+      btn.textContent=t.label;
+      btn.onclick=()=>renderTab(i);
+      tabsEl.appendChild(btn);
+    });
+    const {key,unit}=tabs[idx];
+    const data=lb[key]||[];
+    const list=document.getElementById('lbList');
+    if(data.length===0){list.innerHTML=`<div class="lb-empty">${EDU.t('lb.empty')}</div>`;return}
+    const rankClass=['gold','silver','bronze'];
+    list.innerHTML=data.map((item,i)=>`
+      <div class="lb-row">
+        <div class="lb-rank ${rankClass[i]||''}">${i===0?'🥇':i===1?'🥈':i===2?'🥉':`#${i+1}`}</div>
+        <div class="lb-info"><div class="lb-val">${item.v} ${unit}</div><div class="lb-date">${item.date}</div></div>
+      </div>`).join('');
+  }
+
+  renderTab(0);
+  document.getElementById('lbClose').onclick=()=>ov.remove();
+  document.getElementById('lbClear').onclick=()=>{
+    if(confirm(EDU.t('lb.clear.confirm')))
+    {userData.leaderboard={scores:[],combos:[],pairs:[],streaks:[]};saveData();renderTab(activeTab)}
+  };
+  ov.onclick=e=>{if(e.target===ov)ov.remove()};
+}
+
+// ==================== WRONG WORD BOOK ====================
+function renderWrongWordCount(){
+  const count=Object.keys(userData.wrongWords||{}).length;
+  const badge=document.getElementById('wrongCount');
+  if(count>0){badge.textContent=count;badge.style.display='inline-block'}
+  else badge.style.display='none';
+}
+
+function showWrongWordBook(){
+  const words=Object.entries(userData.wrongWords||{});
+  const ov=document.createElement('div');
+  ov.className='ww-overlay';
+  const listHTML=words.length===0
+    ?`<div class="ww-empty">${EDU.t('ww.empty')}</div>`
+    :words.sort((a,b)=>b[1].count-a[1].count).map(([en,{zh,count}])=>`
+      <div class="ww-row" id="wwr-${en.replace(/[^a-z]/gi,'_')}">
+        <div class="ww-en">${en}</div>
+        <div class="ww-zh">${zh}</div>
+        <div class="ww-cnt">×${count}</div>
+        <button class="ww-del" onclick="deleteWrongWord('${en.replace(/'/g,"\\'")}')">✕</button>
+      </div>`).join('');
+  ov.innerHTML=`<div class="ww-modal">
+    <h3>${EDU.t('ww.title')}</h3>
+    <div class="ww-sub">${EDU.t('ww.sub',{n:words.length})}</div>
+    <div class="ww-list">${listHTML}</div>
+    <div class="ww-btns">
+      ${words.length>0?`<button class="ww-start" id="wwStart">${EDU.t('ww.start')}</button>`:''}
+      <button class="ww-close" id="wwClose">${EDU.t('ww.close')}</button>
+    </div>
+  </div>`;
+  document.body.appendChild(ov);
+  if(words.length>0){
+    document.getElementById('wwStart').onclick=()=>{
+      ov.remove();
+      document.querySelectorAll('.gbtn').forEach(x=>x.classList.remove('active'));
+      document.getElementById('wrongWordBtn').classList.add('active');
+      G.book='wrongwords';
+      startGame();
+    };
+  }
+  document.getElementById('wwClose').onclick=()=>ov.remove();
+  ov.onclick=e=>{if(e.target===ov)ov.remove()};
+}
+
+window.deleteWrongWord=function(en){
+  delete userData.wrongWords[en];
+  saveData();
+  renderWrongWordCount();
+  const row=document.getElementById('wwr-'+en.replace(/[^a-z]/gi,'_'));
+  if(row)row.remove();
+};
+
+// ==================== SHARE CARD ====================
+function generateShareCard(data){
+  const W=400,H=520;
+  const c=document.createElement('canvas');
+  c.width=W;c.height=H;
+  const ctx=c.getContext('2d');
+
+  const grad=ctx.createLinearGradient(0,0,W,H);
+  grad.addColorStop(0,'#8B5CF6');grad.addColorStop(0.5,'#4A9EF5');grad.addColorStop(1,'#14B8A6');
+  ctx.fillStyle=grad;ctx.fillRect(0,0,W,H);
+
+  ctx.globalAlpha=0.12;
+  ctx.fillStyle='#fff';
+  ctx.beginPath();ctx.arc(340,60,120,0,6.28);ctx.fill();
+  ctx.beginPath();ctx.arc(50,440,90,0,6.28);ctx.fill();
+  ctx.globalAlpha=1;
+
+  ctx.fillStyle='rgba(255,255,255,0.95)';
+  roundRect(ctx,24,90,W-48,H-120,20);
+  ctx.fill();
+
+  ctx.font='bold 28px Fredoka One, sans-serif';
+  ctx.fillStyle='#E85D8C';
+  ctx.textAlign='center';
+  ctx.fillText('EduPlay',W/2,48);
+  ctx.font='bold 14px Nunito, sans-serif';
+  ctx.fillStyle='rgba(255,255,255,0.85)';
+  ctx.fillText(EDU.t('share.game'),W/2,70);
+
+  const info=getLevelInfo(data.xp);
+  ctx.fillStyle='#8B5CF6';
+  roundRect(ctx,W/2-55,102,110,30,15);ctx.fill();
+  ctx.font='bold 14px Nunito, sans-serif';
+  ctx.fillStyle='#fff';
+  ctx.textAlign='center';
+  ctx.fillText(`${info.icon} Lv.${info.lv} ${info.title}`,W/2,122);
+
+  ctx.fillStyle='#3D3D4E';
+  ctx.font='bold 18px Nunito, sans-serif';
+  ctx.fillText(EDU.t('share.score'),W/2,165);
+  ctx.font='bold 72px Fredoka One, sans-serif';
+  ctx.fillStyle='#4A9EF5';
+  ctx.fillText(data.score,W/2,240);
+
+  ctx.font='28px serif';
+  ctx.fillText(data.stars,W/2,275);
+
+  const chips=[
+    [EDU.t('share.combo'),`×${data.combo}`],
+    [EDU.t('share.acc'),`${data.acc}%`],
+    [EDU.t('share.pairs'),`${data.totalPairs}${EDU.t('share.unit.pairs')}`],
+    [EDU.t('share.streak'),`${data.streak}${EDU.t('share.unit.streak')}`],
+  ];
+  const chipW=156,chipH=60,chipGap=10;
+  const startX=24+12,startY=292;
+  chips.forEach(([label,val],i)=>{
+    const col=i%2,row=Math.floor(i/2);
+    const x=startX+col*(chipW+chipGap),y=startY+row*(chipH+chipGap);
+    ctx.fillStyle='#F7F0FF';
+    roundRect(ctx,x,y,chipW,chipH,12);ctx.fill();
+    ctx.fillStyle='#A0A0B8';
+    ctx.font='bold 11px Nunito, sans-serif';
+    ctx.textAlign='center';
+    ctx.fillText(label,x+chipW/2,y+20);
+    ctx.fillStyle='#8B5CF6';
+    ctx.font='bold 20px Fredoka One, sans-serif';
+    ctx.fillText(val,x+chipW/2,y+44);
+  });
+
+  ctx.fillStyle='rgba(255,255,255,0.7)';
+  ctx.font='bold 12px Nunito, sans-serif';
+  ctx.fillText(EDU.t('share.footer'),W/2,H-16);
+
+  return c;
+}
+
+function roundRect(ctx,x,y,w,h,r){
+  ctx.beginPath();ctx.moveTo(x+r,y);ctx.lineTo(x+w-r,y);ctx.arcTo(x+w,y,x+w,y+r,r);
+  ctx.lineTo(x+w,y+h-r);ctx.arcTo(x+w,y+h,x+w-r,y+h,r);ctx.lineTo(x+r,y+h);
+  ctx.arcTo(x,y+h,x,y+h-r,r);ctx.lineTo(x,y+r);ctx.arcTo(x,y,x+r,y,r);ctx.closePath();
+}
+
+function showShareCard(data){
+  const cardCanvas=generateShareCard(data);
+  const ov=document.createElement('div');
+  ov.className='share-overlay';
+  ov.innerHTML=`<div class="share-wrap"><div id="shareCanvasHolder"></div><div class="share-btns"><button class="share-dl" id="shareDl">${EDU.t('share.dl')}</button><button class="share-cancel" id="shareCancel">${EDU.t('share.cancel')}</button></div></div>`;
+  document.body.appendChild(ov);
+  document.getElementById('shareCanvasHolder').appendChild(cardCanvas);
+  document.getElementById('shareDl').onclick=()=>{
+    const a=document.createElement('a');
+    a.download='eduplay_'+todayStr()+'.png';
+    a.href=cardCanvas.toDataURL('image/png');
+    a.click();
+  };
+  document.getElementById('shareCancel').onclick=()=>ov.remove();
+  ov.onclick=e=>{if(e.target===ov)ov.remove()};
+}
+
+// ==================== CUSTOM VOCAB MODAL ====================
+function showCustomVocabEditor(editKey){
+  const existing=editKey?userData.customVocabs[editKey]:null;
+  const ov=document.createElement('div');
+  ov.className='cv-overlay';
+  ov.innerHTML=`<div class="cv-modal">
+    <h3>${existing?EDU.t('cv.edit'):EDU.t('cv.create')}</h3>
+    <div class="cv-sub">${EDU.t('cv.sub')}</div>
+    <label>${EDU.t('cv.name')}</label>
+    <input type="text" id="cvName" placeholder="${EDU.t('cv.name.ph')}" value="${existing?editKey:''}">
+    <label>${EDU.t('cv.pairs')}</label>
+    <textarea id="cvText" placeholder="apple 苹果&#10;book 书本&#10;cat 猫">${existing?existing.map(p=>p[0]+' '+p[1]).join('\n'):''}</textarea>
+    <div class="cv-hint">${EDU.t('cv.hint')}</div>
+    <div class="cv-error" id="cvError"></div>
+    <div class="cv-btns">
+      <button class="cv-cancel" id="cvCancel">${EDU.t('cv.cancel')}</button>
+      <button class="cv-save" id="cvSave">${EDU.t('cv.save')}</button>
+    </div>
+    <div class="cv-saved" id="cvSaved"></div>
+  </div>`;
+  document.body.appendChild(ov);
+  renderSavedVocabs();
+  document.getElementById('cvCancel').onclick=()=>ov.remove();
+  ov.onclick=e=>{if(e.target===ov)ov.remove()};
+  document.getElementById('cvSave').onclick=()=>{
+    const name=document.getElementById('cvName').value.trim();
+    const text=document.getElementById('cvText').value.trim();
+    const errEl=document.getElementById('cvError');
+    errEl.style.display='none';
+    if(!name){errEl.textContent=EDU.t('cv.err.name');errEl.style.display='block';return}
+    if(!text){errEl.textContent=EDU.t('cv.err.empty');errEl.style.display='block';return}
+    const lines=text.split('\n').map(l=>l.trim()).filter(l=>l);
+    const pairs=[];const errors=[];const seen=new Set();
+    lines.forEach((line,i)=>{
+      const parts=line.split(/[\t ]+/);
+      if(parts.length<2){errors.push(EDU.t('cv.err.line',{n:i+1,line}));return}
+      const en=parts[0].trim(),zh=parts.slice(1).join(' ').trim();
+      if(!en||!zh){errors.push(EDU.t('cv.err.incomplete',{n:i+1}));return}
+      if(seen.has(en.toLowerCase())){return}
+      seen.add(en.toLowerCase());
+      pairs.push([en,zh]);
+    });
+    if(errors.length>0){errEl.innerHTML=errors.slice(0,3).join('<br>');errEl.style.display='block';return}
+    if(pairs.length===0){errEl.textContent=EDU.t('cv.err.none');errEl.style.display='block';return}
+    if(pairs.length>50){errEl.textContent=EDU.t('cv.err.limit');pairs.length=50;errEl.style.display='block'}
+    if(existing&&editKey!==name)delete userData.customVocabs[editKey];
+    userData.customVocabs[name]=pairs;
+    saveData();renderGradeButtons();renderSavedVocabs();checkCustomVocabAchievements();
+    document.getElementById('cvName').value='';document.getElementById('cvText').value='';
+    errEl.style.display='none';
+    const saveBtn=document.getElementById('cvSave');
+    saveBtn.textContent='✓ '+EDU.t('cv.save');setTimeout(()=>saveBtn.textContent=EDU.t('cv.save'),1500);
+  };
+}
+
+function renderSavedVocabs(){
+  const container=document.getElementById('cvSaved');
+  if(!container)return;
+  const keys=Object.keys(userData.customVocabs);
+  if(keys.length===0){container.innerHTML='';return}
+  let html=`<div class="cv-saved-title">${EDU.t('cv.saved.title')}</div>`;
+  keys.forEach(k=>{
+    const count=userData.customVocabs[k].length;
+    html+=`<div class="cv-item">
+      <div><span class="cv-item-name">${k}</span> <span class="cv-item-count">${EDU.t('cv.item.count',{n:count})}</span></div>
+      <div class="cv-item-actions">
+        <button onclick="editCustomVocab('${k.replace(/'/g,"\\'")}')" title="${EDU.t('cv.edit')}">✏️</button>
+        <button onclick="deleteCustomVocab('${k.replace(/'/g,"\\'")}')" title="Delete">🗑️</button>
+      </div>
+    </div>`;
+  });
+  container.innerHTML=html;
+}
+
+window.editCustomVocab=function(key){document.querySelector('.cv-overlay')?.remove();showCustomVocabEditor(key)};
+window.deleteCustomVocab=function(key){
+  if(!confirm(EDU.t('cv.del.confirm',{name:key})))return;
+  delete userData.customVocabs[key];saveData();renderGradeButtons();renderSavedVocabs();
+};
+
+// ==================== GRADE BUTTONS ====================
+function renderGradeButtons(){
+  const container=document.getElementById('gradeContainer');
+  const existing=container.querySelectorAll('.gbtn.custom[data-book]');
+  existing.forEach(b=>b.remove());
+  const addBtn=document.getElementById('addVocabBtn');
+  Object.keys(userData.customVocabs).forEach(k=>{
+    const btn=document.createElement('button');
+    btn.className='gbtn custom';
+    btn.dataset.book='custom:'+k;
+    btn.textContent=k;
+    container.insertBefore(btn,addBtn);
+    btn.onclick=()=>{
+      container.querySelectorAll('.gbtn').forEach(x=>x.classList.remove('active'));
+      btn.classList.add('active');G.book='custom:'+k;
+    };
+  });
+}
+
+document.querySelectorAll('.gbtn[data-book]').forEach(b=>{
+  b.onclick=()=>{
+    document.querySelectorAll('.gbtn').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');G.book=b.dataset.book;
+  };
+});
+
+document.getElementById('addVocabBtn').onclick=()=>showCustomVocabEditor();
+document.getElementById('wrongWordBtn').onclick=()=>{showWrongWordBook()};
+
+// ==================== LAYOUT ====================
+function calcLayout(count){
+  const maxW=document.getElementById('grid').offsetWidth||640;
+  const gap=10;const options=[3,4,5,6];
+  let bestCols=4,bestRem=999;
+  for(const c of options){const rem=count%c;if(rem<bestRem){bestRem=rem;bestCols=c}}
+  const sz=Math.max(72,Math.min(130,Math.floor((maxW-gap*(bestCols-1))/bestCols)));
+  return{cols:bestCols,sz}
+}
+
+function fitTextToCircle(span,bubbleSz,isZh){
+  const maxW=bubbleSz*0.74;
+  let fs=Math.round(bubbleSz*(isZh?0.34:0.28));
+  const fontFamily=isZh?"'Ma Shan Zheng',sans-serif":"'Fredoka',cursive";
+  const fontWeight=isZh?'700':'600';
+  measureCanvas.font=`${fontWeight} ${fs}px ${fontFamily}`;
+  let tw=measureCanvas.measureText(span.textContent).width;
+  while(tw>maxW&&fs>10){fs--;measureCanvas.font=`${fontWeight} ${fs}px ${fontFamily}`;tw=measureCanvas.measureText(span.textContent).width}
+  span.style.fontSize=fs+'px';span.style.whiteSpace='nowrap';
+}
+
+function renderProgress(){
+  const wrap=document.getElementById('progress');wrap.innerHTML='';
+  for(let i=0;i<G.total;i++){const dot=document.createElement('div');dot.className='pdot'+(i<G.matched?' done':'');wrap.appendChild(dot)}
+}
+
+// ==================== GET VOCAB ====================
+function getVocab(){
+  if(G.book==='wrongwords'){
+    return Object.entries(userData.wrongWords||{}).map(([en,{zh}])=>[en,zh]);
+  }
+  if(G.book.startsWith('custom:')){
+    const key=G.book.slice(7);
+    return userData.customVocabs[key]||[];
+  }
+  return VOCAB[G.book]||VOCAB.pep3;
+}
+
+// ==================== START GAME ====================
+function startGame(){
+  clearInterval(G.iv);
+  document.querySelectorAll('.overlay').forEach(o=>o.remove());
+  G.isReviewMode=G.book==='wrongwords';
+  G.reviewMatches={};
+  Object.assign(G,{score:0,combo:1,maxCombo:1,matched:0,errors:0,selEn:null,selZh:null,running:true,matchedPairs:[],roundWrong:{},_recorded:false,startTime:Date.now()});
+
+  const n=parseInt(document.getElementById('pairSel').value);
+  const ts=document.getElementById('timeSel').value;
+  G.tMax=parseInt(ts)||9999;G.timer=G.tMax;
+
+  const allVocab=getVocab();
+  if(allVocab.length===0){
+    document.getElementById('hint').innerHTML=G.isReviewMode?EDU.t('hint.empty.review'):EDU.t('hint.empty.normal');
+    G.running=false;return;
+  }
+  const vocab=shuffle(allVocab).slice(0,Math.min(n,allVocab.length));
+  G.total=vocab.length;G.currentVocab=vocab;
+
+  let tiles=shuffle([...vocab.map(p=>({word:p[0],type:'en',pair:p[1]})),...vocab.map(p=>({word:p[1],type:'zh',pair:p[0]}))]);
+  const count=tiles.length;const{cols,sz}=calcLayout(count);
+  const rem=count%cols;
+  if(rem>0)for(let i=0;i<cols-rem;i++)tiles.push({type:'empty'});
+
+  const grid=document.getElementById('grid');grid.innerHTML='';
+  tiles.forEach((t,idx)=>{
+    const b=document.createElement('div');
+    b.className='bubble entering '+(t.type==='empty'?'empty':t.type);
+    b.style.width=sz+'px';b.style.height=sz+'px';
+    if(t.type!=='empty'){
+      b.dataset.word=t.word;b.dataset.type=t.type;b.dataset.pair=t.pair;
+      const span=document.createElement('span');span.className='btext';span.textContent=t.word;
+      fitTextToCircle(span,sz,t.type==='zh');
+      b.appendChild(span);b.onclick=()=>onBubble(b);
+    }else{b.style.visibility='hidden'}
+    grid.appendChild(b);
+    setTimeout(()=>{b.classList.remove('entering');b.classList.add('entered');b.style.transition='transform 0.18s cubic-bezier(.34,1.56,.64,1),box-shadow 0.18s,opacity 0.35s'},40+idx*35);
+  });
+
+  const modeHint=G.isReviewMode?EDU.t('hint.mode.review'):EDU.t('hint.mode.normal');
+  document.getElementById('hint').innerHTML=modeHint;
+  renderProgress();updateHUD();updateTimer();
+  if(G.tMax<9999){G.iv=setInterval(()=>{if(!G.running)return;G.timer--;updateTimer();if(G.timer<=0)endGame('time')},1000)}
+}
+
+// ==================== BUBBLE CLICK ====================
+function onBubble(el){
+  if(!G.running||el.classList.contains('gone'))return;
+  const type=el.dataset.type;
+  playTone(type==='en'?520:660,0.12);
+  if(type==='en'){
+    if(G.selEn)G.selEn.classList.remove('selected');
+    if(G.selEn===el){G.selEn=null;return}
+    G.selEn=el;el.classList.add('selected');
+    if(G.selZh)checkMatch();
+  }else{
+    if(G.selZh)G.selZh.classList.remove('selected');
+    if(G.selZh===el){G.selZh=null;return}
+    G.selZh=el;el.classList.add('selected');
+    if(G.selEn)checkMatch();
+  }
+}
+
+// ==================== CHECK MATCH ====================
+function checkMatch(){
+  const en=G.selEn,zh=G.selZh;
+  if(en.dataset.pair===zh.dataset.word){
+    speak(en.dataset.word);playTone(880,0.15);setTimeout(()=>playTone(1100,0.15),100);
+    const pts=100*G.combo;G.score+=pts;G.matched++;
+    G.matchedPairs.push([en.dataset.word,zh.dataset.word]);
+    if(G.combo>G.maxCombo)G.maxCombo=G.combo;
+    const pc=G.combo++;
+    const er=en.getBoundingClientRect(),zr=zh.getBoundingClientRect();
+    burst((er.left+er.right)/2,(er.top+er.bottom)/2,28);
+    burst((zr.left+zr.right)/2,(zr.top+zr.bottom)/2,28);
+    pop('+'+pts,(er.left+er.right)/2,(er.top+er.bottom)/2-10,'#F59E0B');
+    if(pc>=2)showCombo(pc);
+
+    if(G.isReviewMode){
+      const enWord=en.dataset.word;
+      G.reviewMatches[enWord]=(G.reviewMatches[enWord]||0)+1;
+      if(G.reviewMatches[enWord]>=3&&userData.wrongWords[enWord]){
+        delete userData.wrongWords[enWord];
+        saveData();
+        renderWrongWordCount();
+        const removeEl=document.createElement('div');
+        removeEl.className='pop';removeEl.textContent=EDU.t('mastered');
+        removeEl.style.cssText=`left:${(er.left+er.right)/2-40}px;top:${(er.top+er.bottom)/2-40}px;color:#14B8A6;font-size:16px`;
+        document.body.appendChild(removeEl);setTimeout(()=>removeEl.remove(),950);
+      }
+    }
+
+    en.classList.remove('selected');zh.classList.remove('selected');
+    en.classList.add('gone');zh.classList.add('gone');
+    setTimeout(()=>{en.style.visibility='hidden';zh.style.visibility='hidden'},450);
+    G.selEn=null;G.selZh=null;
+    const scoreEl=document.getElementById('sScore');scoreEl.classList.add('pop-anim');setTimeout(()=>scoreEl.classList.remove('pop-anim'),250);
+    updateHUD();renderProgress();
+    if(G.matched===G.total)setTimeout(()=>endGame('win'),500);
+  }else{
+    G.combo=1;G.errors++;
+    playTone(220,0.25);
+    const enWord=en.dataset.word;
+    if(!userData.wrongWords[enWord])userData.wrongWords[enWord]={zh:en.dataset.pair,count:0};
+    userData.wrongWords[enWord].count++;
+    if(G.roundWrong)G.roundWrong[enWord]=en.dataset.pair;
+    saveData();
+    renderWrongWordCount();
+    en.classList.add('wrong');zh.classList.add('wrong');
+    document.getElementById('app').classList.add('screen-shake');
+    setTimeout(()=>document.getElementById('app').classList.remove('screen-shake'),300);
+    setTimeout(()=>{en.classList.remove('wrong','selected');zh.classList.remove('wrong','selected');G.selEn=null;G.selZh=null},480);
+    updateHUD();
+  }
+}
+
+function updateHUD(){document.getElementById('sScore').textContent=G.score;document.getElementById('sCombo').textContent='×'+G.combo}
+function updateTimer(){
+  const el=document.getElementById('sTimer'),bar=document.getElementById('tFill');
+  if(G.tMax>=9999){el.textContent='∞';bar.style.width='100%';return}
+  const pct=Math.max(0,(G.timer/G.tMax)*100);
+  el.textContent=G.timer;bar.style.width=pct+'%';bar.className='timer-fill'+(G.timer<=10?' warn':'');
+}
+function confetti(){for(let i=0;i<80;i++)setTimeout(()=>burst(Math.random()*innerWidth,-10,8),i*20)}
+
+// ==================== END GAME ====================
+function endGame(reason){
+  clearInterval(G.iv);G.running=false;
+  if(reason==='win')confetti();
+
+  userData.totalGames++;
+  userData.totalScore+=G.score;
+  userData.totalPairs+=G.matched;
+  if(G.score>userData.bestScore)userData.bestScore=G.score;
+  if(G.maxCombo>userData.maxCombo)userData.maxCombo=G.maxCombo;
+  doCheckin();
+  saveData();
+  if(window.EduProgress&&!G._recorded){G._recorded=true;EduProgress.record('word-match',{score:G.score,correct:G.matched,total:G.total,wrongWords:Object.keys(G.roundWrong||{}).map(function(w){return{word:w,meaning:G.roundWrong[w]}})});}
+  checkGameAchievements();
+
+  let xpEarned=20;
+  if(G.matched===G.total&&G.total>0)xpEarned+=50;
+  if(G.maxCombo>=3)xpEarned+=10;
+  gainXP(xpEarned,null,null,null);
+
+  addToLeaderboard({score:G.score,combo:G.maxCombo,pairs:G.matched});
+
+  const win=reason==='win',acc=G.total>0?Math.round((G.matched/G.total)*100):0;
+  const stars=G.matched===G.total?'⭐⭐⭐':G.matched/G.total>=0.6?'⭐⭐☆':'⭐☆☆';
+  const lvInfo=getLevelInfo(userData.xp);
+
+  let wordListHTML='';
+  if(G.currentVocab.length>0){
+    wordListHTML='<div class="word-list-wrap">';
+    G.currentVocab.forEach(pair=>{
+      const matched=G.matchedPairs.some(m=>m[0]===pair[0]);
+      wordListHTML+=`<div class="word-pair"><span class="check">${matched?'✅':'❌'}</span><span class="en-w">${pair[0]}</span><span class="zh-w">${pair[1]}</span></div>`;
+    });
+    wordListHTML+='</div>';
+  }
+
+  const shareData={score:G.score,combo:G.maxCombo,acc,stars,streak:userData.dailyStreak,totalPairs:userData.totalPairs,xp:userData.xp};
+
+  const ov=document.createElement('div');ov.className='overlay';
+  ov.innerHTML=`<div class="modal">
+    <div class="em">${win?'🎉':'⏰'}</div>
+    <div class="stars">${stars}</div>
+    <h2>${win?EDU.t('end.win'):EDU.t('end.time')}</h2>
+    <p class="sub">${win?EDU.t('end.win.sub'):EDU.t('end.lose.sub',{n:G.matched,total:G.total})}</p>
+    <span class="big">${G.score}</span>
+    <div class="big-label">${EDU.t('end.total')}</div>
+    <div class="chips">
+      <span class="chip">${EDU.t('end.combo',{n:G.maxCombo})}</span>
+      <span class="chip">${EDU.t('end.acc',{n:acc})}</span>
+      <span class="chip">${EDU.t('end.cumulative',{n:userData.totalPairs})}</span>
+      <span class="chip">${lvInfo.icon} Lv.${lvInfo.lv} ${lvInfo.title}</span>
+    </div>
+    <button class="btn-go" onclick="document.querySelector('.overlay').remove();startGame()">${EDU.t('end.again')}</button>
+    <button class="btn-share" id="shareBtn">${EDU.t('end.share')}</button>
+    <button class="btn-link" id="toggleWordList">${EDU.t('end.words')}</button>
+    <div id="wordListContainer" style="display:none;max-height:200px;overflow-y:auto">${wordListHTML}</div>
+  </div>`;
+  document.body.appendChild(ov);
+
+  document.getElementById('shareBtn').onclick=()=>showShareCard(shareData);
+  document.getElementById('toggleWordList').onclick=()=>{
+    const c=document.getElementById('wordListContainer');
+    const shown=c.style.display!=='none';
+    c.style.display=shown?'none':'block';
+    document.getElementById('toggleWordList').textContent=shown?EDU.t('end.words'):EDU.t('end.words.hide');
+  };
+}
+
+// ==================== INIT ====================
+document.getElementById('startBtn').onclick=startGame;
+document.getElementById('sndBtn').onclick=function(){G.snd=!G.snd;this.textContent=G.snd?'🔊':'🔇';this.className='btn-icon'+(G.snd?' on':'')};
+document.getElementById('fsBtn').onclick=()=>{!document.fullscreenElement?document.documentElement.requestFullscreen?.():document.exitFullscreen?.()};
+document.getElementById('achBtn').onclick=showAchievements;
+document.getElementById('lbBtn').onclick=showLeaderboard;
+document.getElementById('xpLvl').onclick=()=>{
+  const info=getLevelInfo(userData.xp);
+  const next=info.next;
+  alert(`${info.icon} Lv.${info.lv} ${info.title}\n${EDU.t('xp.cur',{n:userData.xp})}\n${next?EDU.t('xp.next',{n:next.xp-userData.xp,n2:next.lv}):EDU.t('xp.max')}`);
+};
+
+renderStreak();
+renderGradeButtons();
+renderXPBar();
+renderWrongWordCount();
+</script>
+<section class="context-links" style="max-width:760px;margin:0 auto 36px;padding:22px 24px;background:#fff;border:1px solid #e8e6f2;border-radius:16px;box-shadow:0 2px 12px rgba(0,0,0,.05);line-height:1.9;font-size:16px">
+  <p style="margin:0" data-i18n-html="context.link">配对单词很好玩？其实还有一个更快的记词方法——按<a href="/zh/blog/word-family-learning/"><strong>词族</strong></a>学（<em>cat、hat、bat</em>）。看看我们的免费指南，词族学习到底比一个个背快多少。</p>
+</section>
+<footer>
+  <p>© 2026 EduPlay · <a href="/zh/" data-i18n="nav.games">游戏大厅</a> · <a href="/zh/blog/" data-i18n="nav.blog">学习博客</a> · <a href="/sitemap.xml" data-i18n="nav.sitemap">网站地图</a></p>
+  <p style="margin-top:6px" data-i18n="footer.tagline">免费在线教育游戏，让学习更有趣 🎮</p>
+</footer>
+
+</body>
+</html>
