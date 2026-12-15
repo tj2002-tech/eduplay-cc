@@ -1,127 +1,375 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://eduplay.cc/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/word-match/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/memory-flip/</loc>
-    <lastmod>2026-06-26</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/math-blitz/</loc>
-    <lastmod>2026-06-26</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/word-family/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/word-pop/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/idiom-chain/</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/spelling-bee/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/word-scramble/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/</loc>
-    <lastmod>2026-06-26</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/top-recess-games/</loc>
-    <lastmod>2026-06-26</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/word-learning-tips/</loc>
-    <lastmod>2026-06-26</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/grade3-vocab/</loc>
-    <lastmod>2026-06-26</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/word-family-learning/</loc>
-    <lastmod>2026-06-26</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/math-practice/</loc>
-    <lastmod>2026-11-02</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/fractions-basics/</loc>
-    <lastmod>2026-11-23</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/times-table/</loc>
-    <lastmod>2026-11-17</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/word-problems/</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/idiom-chain-game/</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/phonics-basics/</loc>
-    <lastmod>2026-11-02</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/listening-skills/</loc>
-    <lastmod>2026-11-03</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/classroom-quiet-tips/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/english-reading/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/blog/spaced-repetition-vocab/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/quiet-garden/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/privacy/</loc>
-    <lastmod>2026-10-13</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/terms/</loc>
-    <lastmod>2026-10-13</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/about/</loc>
-    <lastmod>2026-10-13</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/progress/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/parents/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://eduplay.cc/guestbook/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+  <loc>https://eduplay.cc/</loc><lastmod>2026-12-11</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/word-match/</loc><lastmod>2026-12-11</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/word-match/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/word-match/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/word-match/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/word-match/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/word-match/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/word-match/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/word-match/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/memory-flip/</loc><lastmod>2026-06-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/memory-flip/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/memory-flip/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/memory-flip/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/memory-flip/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/memory-flip/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/memory-flip/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/memory-flip/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/math-blitz/</loc><lastmod>2026-06-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/math-blitz/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/math-blitz/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/math-blitz/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/math-blitz/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/math-blitz/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/math-blitz/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/math-blitz/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/word-family/</loc><lastmod>2026-12-11</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/word-family/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/word-family/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/word-family/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/word-family/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/word-family/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/word-family/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/word-family/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/word-pop/</loc><lastmod>2026-12-11</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/word-pop/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/word-pop/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/word-pop/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/word-pop/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/word-pop/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/word-pop/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/word-pop/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/idiom-chain/</loc><lastmod>2026-11-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/idiom-chain/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/idiom-chain/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/idiom-chain/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/idiom-chain/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/idiom-chain/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/idiom-chain/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/idiom-chain/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/spelling-bee/</loc><lastmod>2026-12-11</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/spelling-bee/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/spelling-bee/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/spelling-bee/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/spelling-bee/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/spelling-bee/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/spelling-bee/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/spelling-bee/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/word-scramble/</loc><lastmod>2026-12-11</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/word-scramble/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/word-scramble/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/word-scramble/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/word-scramble/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/word-scramble/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/word-scramble/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/word-scramble/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/</loc><lastmod>2026-06-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/top-recess-games/</loc><lastmod>2026-06-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/top-recess-games/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/top-recess-games/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/top-recess-games/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/top-recess-games/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/top-recess-games/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/top-recess-games/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/top-recess-games/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/word-learning-tips/</loc><lastmod>2026-06-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/word-learning-tips/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/word-learning-tips/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/word-learning-tips/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/word-learning-tips/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/word-learning-tips/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/word-learning-tips/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/word-learning-tips/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/grade3-vocab/</loc><lastmod>2026-06-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/grade3-vocab/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/grade3-vocab/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/grade3-vocab/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/grade3-vocab/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/grade3-vocab/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/grade3-vocab/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/grade3-vocab/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/word-family-learning/</loc><lastmod>2026-06-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/word-family-learning/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/word-family-learning/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/word-family-learning/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/word-family-learning/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/word-family-learning/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/word-family-learning/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/word-family-learning/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/math-practice/</loc><lastmod>2026-11-02</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/math-practice/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/math-practice/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/math-practice/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/math-practice/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/math-practice/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/math-practice/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/math-practice/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/fractions-basics/</loc><lastmod>2026-11-23</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/fractions-basics/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/fractions-basics/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/fractions-basics/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/fractions-basics/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/fractions-basics/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/fractions-basics/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/fractions-basics/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/times-table/</loc><lastmod>2026-11-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/times-table/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/times-table/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/times-table/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/times-table/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/times-table/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/times-table/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/times-table/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/word-problems/</loc><lastmod>2026-11-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/word-problems/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/word-problems/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/word-problems/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/word-problems/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/word-problems/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/word-problems/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/word-problems/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/idiom-chain-game/</loc><lastmod>2026-11-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/idiom-chain-game/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/idiom-chain-game/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/idiom-chain-game/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/idiom-chain-game/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/idiom-chain-game/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/idiom-chain-game/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/idiom-chain-game/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/phonics-basics/</loc><lastmod>2026-11-02</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/phonics-basics/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/phonics-basics/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/phonics-basics/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/phonics-basics/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/phonics-basics/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/phonics-basics/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/phonics-basics/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/listening-skills/</loc><lastmod>2026-11-03</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/listening-skills/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/listening-skills/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/listening-skills/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/listening-skills/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/listening-skills/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/listening-skills/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/listening-skills/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/classroom-quiet-tips/</loc><lastmod>2026-11-04</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/classroom-quiet-tips/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/classroom-quiet-tips/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/classroom-quiet-tips/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/classroom-quiet-tips/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/classroom-quiet-tips/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/classroom-quiet-tips/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/classroom-quiet-tips/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/english-reading/</loc><lastmod>2026-12-08</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/english-reading/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/english-reading/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/english-reading/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/english-reading/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/english-reading/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/english-reading/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/english-reading/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/blog/spaced-repetition-vocab/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/spaced-repetition-vocab/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/spaced-repetition-vocab/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/spaced-repetition-vocab/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/blog/spaced-repetition-vocab/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/spaced-repetition-vocab/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/spaced-repetition-vocab/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/blog/spaced-repetition-vocab/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/quiet-garden/</loc><lastmod>2026-11-04</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/quiet-garden/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/quiet-garden/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/quiet-garden/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/quiet-garden/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/quiet-garden/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/quiet-garden/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/quiet-garden/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/privacy/</loc><lastmod>2026-10-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/privacy/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/privacy/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/privacy/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/privacy/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/privacy/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/privacy/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/privacy/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/terms/</loc><lastmod>2026-10-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/terms/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/terms/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/terms/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/terms/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/terms/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/terms/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/terms/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/about/</loc><lastmod>2026-10-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/about/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/about/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/about/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/about/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/about/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/about/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/about/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/progress/</loc><lastmod>2026-12-11</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/progress/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/progress/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/progress/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/progress/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/progress/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/progress/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/progress/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/parents/</loc><lastmod>2026-12-11</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/parents/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/parents/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/parents/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/parents/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/parents/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/parents/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/parents/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/guestbook/</loc><lastmod>2026-12-08</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/guestbook/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/guestbook/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/guestbook/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/guestbook/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/guestbook/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/guestbook/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/guestbook/"/>
+</url>
 </urlset>
