@@ -10,7 +10,6 @@ Crawl-delay: 1
 # Bing
 User-agent: Bingbot
 Allow: /
-Crawl-delay: 1
 
 # Other common crawlers
 User-agent: Sogou Spider
