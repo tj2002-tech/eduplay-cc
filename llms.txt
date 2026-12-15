@@ -39,3 +39,5 @@
 - [Guestbook](https://eduplay.cc/guestbook/): Leave a message — username and message only.
 - [Privacy Policy](https://eduplay.cc/privacy/)
 - [Terms](https://eduplay.cc/terms/)
+
+Chinese mirror: https://eduplay.cc/zh/ (all pages, hreflang zh-CN)
