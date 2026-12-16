@@ -41,3 +41,5 @@
 - [Terms](https://eduplay.cc/terms/)
 
 Chinese mirror: https://eduplay.cc/zh/ (all pages, hreflang zh-CN)
+
+Full index (every page with title and summary, incl. /zh/ mirror): https://eduplay.cc/llms-full.txt
