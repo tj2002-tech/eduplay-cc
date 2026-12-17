@@ -111,6 +111,7 @@
     'end.first': '🔀 一次拼对 {n} 个',
     'end.best': '🏆 历史最佳 {n} 分',
     'end.again': '🔄 再来一局',
+    'end.shareScore': '📣 分享我的成绩',
     'end.review': '错词回顾 ▾',
     'end.review.hide': '收起回顾 ▴',
     'end.review.empty': '🎉 全部一次拼对，太棒了！',
@@ -166,6 +167,7 @@
     'end.first': '🔀 First-try correct: {n}',
     'end.best': '🏆 Personal Best {n} pts',
     'end.again': '🔄 Play Again',
+    'end.shareScore': '📣 Share My Score',
     'end.review': 'Review Missed Words ▾',
     'end.review.hide': 'Hide Review ▴',
     'end.review.empty': '🎉 Every word right first try — amazing!',
@@ -445,6 +447,7 @@ function endGame(){
     '<span class="chip">'+EDU.t('end.first',{n:G.firstTry})+'</span>'+
     '<span class="chip">'+EDU.t('end.best',{n:b})+'</span></div>'+
     '<button class="btn-go" id="againBtn">'+EDU.t('end.again')+'</button>'+
+    '<button class="btn-go" style="background:linear-gradient(135deg,#E85D8C,#8B5CF6);color:#fff" data-edu-score="word-scramble" data-score="'+G.score+'" data-unit="/100" data-detail="'+acc+'%">'+EDU.t('end.shareScore')+'</button>'+
     '<button class="btn-link" id="wordsBtn">'+EDU.t('end.review')+'</button>'+
     '<div class="word-list-wrap" id="wordList" style="display:none">'+review+'</div></div>';
   document.body.appendChild(ov);
