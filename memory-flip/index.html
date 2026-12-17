@@ -71,6 +71,7 @@
     'end.flips': '次翻牌',
     'end.score': '分',
     'end.again': '🔄 再来一局',
+    'end.shareScore': '📣 分享我的成绩',
     'end.back': '返回查看',
     'nav.sitemap': '网站地图',
     'footer.tagline': '免费在线教育游戏，让学习更有趣 🎮',
@@ -103,6 +104,7 @@
     'end.flips': 'flips',
     'end.score': 'pts',
     'end.again': '🔄 Play Again',
+    'end.shareScore': '📣 Share My Score',
     'end.back': 'Back',
     'nav.sitemap': 'Sitemap',
     'footer.tagline': 'Free educational games that make learning fun 🎮',
@@ -349,6 +351,7 @@ function endGame() {
         <span class="chip orange">🏆 ${score} ${EDU.t('end.score')}</span>
       </div>
       <button class="btn-go" onclick="document.querySelector('.overlay').remove();startGame()">${EDU.t('end.again')}</button>
+      <button class="btn-go" style="background:linear-gradient(135deg,#E85D8C,#8B5CF6);color:#fff" data-edu-score="memory-flip" data-score="${score}" data-detail="${fmt(G.timer)} · 🃏 ${G.flips}">${EDU.t('end.shareScore')}</button>
       <button class="btn-go" style="background:linear-gradient(135deg,var(--pink),var(--orange))" onclick="document.querySelector('.overlay').remove()">${EDU.t('end.back')}</button>
     </div>`;
   document.body.appendChild(ov);
