@@ -109,6 +109,18 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/word-scramble/"/>
 </url>
 <url>
+  <loc>https://eduplay.cc/sentence-builder/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/sentence-builder/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/sentence-builder/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/sentence-builder/"/>
+</url>
+<url>
+  <loc>https://eduplay.cc/zh/sentence-builder/</loc><lastmod>2026-12-17</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/sentence-builder/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/sentence-builder/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://eduplay.cc/sentence-builder/"/>
+</url>
+<url>
   <loc>https://eduplay.cc/blog/</loc><lastmod>2026-06-26</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://eduplay.cc/blog/"/>
   <xhtml:link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/blog/"/>
