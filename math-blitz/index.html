@@ -75,6 +75,7 @@
     'end.score': '分',
     'end.combo': '🔥 最高 {n} 连击',
     'end.again': '🔄 再来一局',
+    'end.shareScore': '📣 分享我的成绩',
     'end.diff': '换个难度',
     'nav.sitemap': '网站地图',
     'footer.tagline': '免费在线教育游戏，让学习更有趣 🎮',
@@ -111,6 +112,7 @@
     'end.score': 'pts',
     'end.combo': '🔥 Best {n} combo',
     'end.again': '🔄 Play Again',
+    'end.shareScore': '📣 Share My Score',
     'end.diff': 'Change difficulty',
     'nav.sitemap': 'Sitemap',
     'footer.tagline': 'Free educational games that make learning fun 🎮',
@@ -459,6 +461,7 @@ function endGame() {
         <span class="chip purple">${EDU.t('end.combo', {n: G.maxCombo})}</span>
       </div>
       <button class="btn-go primary" onclick="this.closest('.overlay').remove();startGame()">${EDU.t('end.again')}</button>
+      <button class="btn-go" style="background:linear-gradient(135deg,#E85D8C,#8B5CF6);color:#fff" data-edu-score="math-blitz" data-score="${G.score}" data-detail="${correct}/${TOTAL} · ${accuracy}%">${EDU.t('end.shareScore')}</button>
       <button class="btn-go secondary" onclick="this.closest('.overlay').remove();backMenu()">${EDU.t('end.diff')}</button>
     </div>`;
   document.body.appendChild(ov);
