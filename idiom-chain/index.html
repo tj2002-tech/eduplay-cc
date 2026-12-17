@@ -99,6 +99,7 @@
     'end.acc': '🎯 正确率 {n}%',
     'end.best': '🏆 历史最佳 {n} 分',
     'end.again': '🔄 再来一局',
+    'end.shareScore': '📣 分享我的成绩',
     'end.chainwords': '本局接龙 ▾',
     'end.chainwords.hide': '收起接龙 ▴',
     'nav.sitemap': '网站地图',
@@ -141,6 +142,7 @@
     'end.acc': '🎯 Accuracy {n}%',
     'end.best': '🏆 Personal Best {n} pts',
     'end.again': '🔄 Play Again',
+    'end.shareScore': '📣 Share My Score',
     'end.chainwords': 'Chain this round ▾',
     'end.chainwords.hide': 'Hide chain ▴',
     'nav.sitemap': 'Sitemap',
@@ -329,6 +331,7 @@ function endGame(){
     '<span class="chip">'+EDU.t('end.acc',{n:acc})+'</span>'+
     '<span class="chip">'+EDU.t('end.best',{n:b})+'</span></div>'+
     '<button class="btn-go" id="againBtn">'+EDU.t('end.again')+'</button>'+
+    '<button class="btn-go" style="background:linear-gradient(135deg,#E85D8C,#8B5CF6);color:#fff" data-edu-score="idiom-chain" data-score="'+G.score+'" data-detail="⛓ '+G.maxChain+'">'+EDU.t('end.shareScore')+'</button>'+
     '<button class="btn-link" id="wordsBtn">'+EDU.t('end.chainwords')+'</button>'+
     '<div class="word-list-wrap" id="wordList" style="display:none"></div></div>';
   document.body.appendChild(ov);
