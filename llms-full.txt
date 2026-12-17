@@ -4,7 +4,7 @@
 
 ## Home
 
-- [EduPlay Games — Free Online English and Math Games for Kids](https://eduplay.cc/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等9款课间小游戏，无需下载，打开即玩。
+- [EduPlay Games — Free Online English and Math Games for Kids](https://eduplay.cc/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等10款课间小游戏，无需下载，打开即玩。
 
 ## Games
 
@@ -16,6 +16,7 @@
 - [EduPlay 成语接龙 — Free Online Chinese Idiom Chain Game](https://eduplay.cc/idiom-chain/): EduPlay 成语接龙：免费在线中文成语游戏，用上一个成语的最后一字开头接出下一个成语，积累语文词汇，适合小学四至六年级。
 - [EduPlay Spelling Bee — Free Online English Spelling Game for Kids](https://eduplay.cc/spelling-bee/): EduPlay Spelling Bee: hear the word, spell it right. Free online English spelling game with PEP grade 3 to grade 9 word lists, Chinese hints and slow replay. No download, no sign-up.
 - [EduPlay Word Scramble — Free Online English Word Game for Kids](https://eduplay.cc/word-scramble/): EduPlay Word Scramble: unscramble the letters to spell the word. Free online English word game with PEP grade 3 to grade 9 word lists and Chinese meaning hints. No download, no sign-up.
+- [EduPlay Sentence Builder — Free Online English Sentence Game for Kids](https://eduplay.cc/sentence-builder/): EduPlay Sentence Builder: tap the mixed-up words into the right order to build the English sentence. Free online sentence game for grades 3 to 9, with Chinese meaning hints. No download, no sign-up.
 - [教室安静神器 — 免费在线课堂噪音检测与安静森林 | EduPlay](https://eduplay.cc/quiet-garden/): 教室安静神器（Quiet Garden）：用麦克风实时检测课堂分贝，安静越久森林长得越茂盛。课堂噪音管理可视化工具，数据只在本地、完全免费，无需下载。
 
 ## Blog
@@ -47,7 +48,7 @@
 
 ## Chinese mirror (zh-CN) — Home
 
-- [EduPlay 英语游戏网站 — 免费在线英语与数学游戏｜人教版3~9年级词库](https://eduplay.cc/zh/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等9款课间小游戏，无需下载，打开即玩。
+- [EduPlay 英语游戏网站 — 免费在线英语与数学游戏｜人教版3~9年级词库](https://eduplay.cc/zh/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等10款课间小游戏，无需下载，打开即玩。
 
 ## Chinese mirror (zh-CN) — Games
 
@@ -59,6 +60,7 @@
 - [EduPlay 成语接龙 — 免费在线中文成语游戏](https://eduplay.cc/zh/idiom-chain/): EduPlay 成语接龙：免费在线中文成语游戏，用上一个成语的最后一字开头接出下一个成语，积累语文词汇，适合小学四至六年级。
 - [EduPlay 拼写小蜜蜂 — 免费在线英语拼写游戏](https://eduplay.cc/zh/spelling-bee/): EduPlay Spelling Bee: hear the word, spell it right. Free online English spelling game with PEP grade 3 to grade 9 word lists, Chinese hints and slow replay. No download, no sign-up.
 - [EduPlay 单词拼拼乐 — 免费在线英语单词游戏](https://eduplay.cc/zh/word-scramble/): EduPlay Word Scramble: unscramble the letters to spell the word. Free online English word game with PEP grade 3 to grade 9 word lists and Chinese meaning hints. No download, no sign-up.
+- [EduPlay 句子小建筑 — 免费在线英语连词成句游戏](https://eduplay.cc/zh/sentence-builder/): EduPlay Sentence Builder: tap the mixed-up words into the right order to build the English sentence. Free online sentence game for grades 3 to 9, with Chinese meaning hints. No download, no sign-up.
 - [教室安静神器 — 免费在线课堂噪音检测与安静森林 | EduPlay](https://eduplay.cc/zh/quiet-garden/): 教室安静神器（Quiet Garden）：用麦克风实时检测课堂分贝，安静越久森林长得越茂盛。课堂噪音管理可视化工具，数据只在本地、完全免费，无需下载。
 
 ## Chinese mirror (zh-CN) — Blog
