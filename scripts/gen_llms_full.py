@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://eduplay.cc"
 GAMES = {
     "word-match", "memory-flip", "math-blitz", "word-family", "word-pop",
-    "quiet-garden", "idiom-chain", "spelling-bee", "word-scramble",
+    "quiet-garden", "idiom-chain", "spelling-bee", "word-scramble", "sentence-builder",
 }
 
 
