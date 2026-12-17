@@ -102,18 +102,20 @@
     setTimeout(function () { toast.classList.remove('show'); }, 2200);
   }
 
-  function copyLink() {
+  function copyLink(override) {
+    if (typeof override !== 'string') override = null;
     refresh();
-    track('copy_link');
+    var copyText = override || url;
+    if (!override) track('copy_link');
     function done() { showToast(T.copied); }
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(done, function () { fallback(); });
+      navigator.clipboard.writeText(copyText).then(done, function () { fallback(); });
     } else fallback();
     function fallback() {
       var ta = document.createElement('textarea');
-      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      ta.value = copyText; ta.style.position = 'fixed'; ta.style.opacity = '0';
       document.body.appendChild(ta); ta.select();
-      var ok=false; try { ok = document.execCommand('copy'); } catch (e) {} if (ok) done(); else window.prompt(T.copy, url);
+      var ok=false; try { ok = document.execCommand('copy'); } catch (e) {} if (ok) done(); else window.prompt(T.copy, copyText);
       ta.remove();
     }
   }
@@ -148,7 +150,7 @@
     return lines;
   }
 
-  function drawCard(cb) {
+  function drawCard(cb, score) {
     var W = 750, H = 1000;
     var cv = document.createElement('canvas'); cv.width = W; cv.height = H;
     var ctx = cv.getContext('2d');
@@ -159,13 +161,28 @@
     function finish() {
       ctx.textAlign = 'center';
       ctx.fillStyle = '#3D3D4E';
-      ctx.font = '800 40px Nunito, "PingFang SC", "Microsoft YaHei", sans-serif';
-      var lines = wrapText(ctx, title, W - 110, 3);
-      lines.forEach(function (ln, i) { ctx.fillText(ln, W / 2, 420 + i * 54); });
-      var y = 420 + lines.length * 54 + 6;
-      ctx.fillStyle = '#8B5CF6';
-      ctx.font = '700 27px Nunito, "PingFang SC", "Microsoft YaHei", sans-serif';
-      ctx.fillText(T.tagline, W / 2, y);
+      if (score) {
+        var st = scoreText(score);
+        ctx.font = '800 42px Nunito, "PingFang SC", "Microsoft YaHei", sans-serif';
+        ctx.fillText(st.gameName, W / 2, 410);
+        ctx.fillStyle = '#E85D8C';
+        ctx.font = '900 110px Nunito, "PingFang SC", sans-serif';
+        ctx.fillText(String(score.score), W / 2, 525);
+        ctx.fillStyle = '#3D3D4E';
+        ctx.font = '800 30px Nunito, "PingFang SC", "Microsoft YaHei", sans-serif';
+        ctx.fillText(st.unitLine, W / 2, 575);
+        ctx.fillStyle = '#8B5CF6';
+        ctx.font = '700 28px Nunito, "PingFang SC", "Microsoft YaHei", sans-serif';
+        ctx.fillText(st.challenge, W / 2, 625);
+      } else {
+        ctx.font = '800 40px Nunito, "PingFang SC", "Microsoft YaHei", sans-serif';
+        var lines = wrapText(ctx, title, W - 110, 3);
+        lines.forEach(function (ln, i) { ctx.fillText(ln, W / 2, 420 + i * 54); });
+        var y = 420 + lines.length * 54 + 6;
+        ctx.fillStyle = '#8B5CF6';
+        ctx.font = '700 27px Nunito, "PingFang SC", "Microsoft YaHei", sans-serif';
+        ctx.fillText(T.tagline, W / 2, y);
+      }
 
       // QR
       var qr = window.qrcode(0, 'M');
@@ -203,9 +220,10 @@
 
   var lastFocus = null;
   function closeModal() { if (modal) modal.classList.remove('open'); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
-  function openWeChat() {
+  function openWeChat(score) {
+    if (score && score.score == null) score = null;
     refresh();
-    track('wechat_card');
+    if (score) trackScore('wechat_card', score); else track('wechat_card');
     lastFocus = document.activeElement;
     if (!modal) {
       modal = el('div', 'edu-share-modal');
@@ -221,7 +239,7 @@
       dl.download = 'eduplay-share.png';
       dl.addEventListener('click', function () { track('wechat_download'); });
       var cp = btn('edu-share-copy', null, T.copy);
-      cp.addEventListener('click', copyLink);
+      cp.addEventListener('click', function () { copyLink(); });
       var cl = btn('edu-share-x', null, T.close);
       cl.addEventListener('click', closeModal);
       row.appendChild(dl); row.appendChild(cp); row.appendChild(cl);
@@ -240,19 +258,135 @@
       modal._dl = dl;
       document.body.appendChild(modal);
     }
+    var st2 = score ? scoreText(score) : null;
+    modal.querySelector('h3').textContent = st2 ? st2.cardTitle : T.cardTitle;
+    modal.querySelector('p').textContent = T.cardHint;
     loadQr(function () {
       drawCard(function (dataUrl) {
         cardImg.src = dataUrl;
         modal._dl.href = dataUrl;
         modal.classList.add('open');
         var f = modal.querySelector('.edu-share-card a[href]'); if (f) f.focus();
-      });
+      }, score);
     });
   }
 
+
+  /* ---------- Score share (eduShareScore) ---------- */
+  var GAME_NAMES = {
+    'math-blitz': ['Math Blitz', '数学口算抢答'],
+    'memory-flip': ['Memory Flip', '记忆翻牌'],
+    'word-match': ['Word Match', '单词消消乐'],
+    'word-pop': ['Word Pop', '词力消消乐'],
+    'idiom-chain': ['Idiom Chain', '成语接龙'],
+    'spelling-bee': ['Spelling Bee', '拼写小蜜蜂'],
+    'word-scramble': ['Word Scramble', '单词拼拼乐'],
+    'sentence-builder': ['Sentence Builder', '句子小建筑']
+  };
+  function scoreText(o) {
+    var zh = lang() === 'zh';
+    var names = GAME_NAMES[o.game];
+    var gameName = o.gameName || (names ? names[zh ? 1 : 0] : (document.title || 'EduPlay').split(/[—|]/)[0].replace('EduPlay', '').trim());
+    var unit = o.unit || (zh ? '分' : 'pts');
+    var detail = o.detail ? (zh ? '（' + o.detail + '）' : ' (' + o.detail + ')') : '';
+    return {
+      gameName: gameName,
+      unitLine: unit.charAt(0) === '/' ? (zh ? '我的成绩（满分 ' + unit.slice(1) + '）' : 'My score (out of ' + unit.slice(1) + ')') : (zh ? '我的成绩 · ' + unit : 'My score · ' + unit),
+      challenge: zh ? '你能超过我吗？' : 'Can you beat me?',
+      cardTitle: zh ? '成绩分享卡' : 'Score share card',
+      heading: zh ? '分享我的成绩' : 'Share my score',
+      text: zh
+        ? '我在 EduPlay「' + gameName + '」得了 ' + o.score + ' ' + unit + detail + '，你能超过我吗？'
+        : 'I scored ' + o.score + ' ' + unit + ' in ' + gameName + ' on EduPlay' + detail + ' — can you beat me?'
+    };
+  }
+  function trackScore(method, o) {
+    try { if (window.gtag) window.gtag('event', 'score_share', { method: method, game: o.game || '', score: Number(o.score) || 0 }); } catch (e) {}
+  }
+  var scoreModal;
+  function eduShareScore(o) {
+    if (!o || o.score == null) return;
+    refresh();
+    var st = scoreText(o);
+    var zh = lang() === 'zh';
+    if (!document.querySelector('style[data-edu-share]')) {
+      var style = el('style'); style.setAttribute('data-edu-share', '1'); style.textContent = css;
+      document.head.appendChild(style);
+    }
+    if (scoreModal) scoreModal.remove();
+    scoreModal = el('div', 'edu-share-modal open');
+    scoreModal.setAttribute('role', 'dialog'); scoreModal.setAttribute('aria-modal', 'true');
+    scoreModal.setAttribute('aria-label', st.heading);
+    var card = el('div', 'edu-share-card');
+    card.appendChild(el('h3', null, '🏆 ' + st.gameName));
+    var big = el('div', null, String(o.score));
+    big.style.cssText = 'font-size:56px;font-weight:900;color:#E85D8C;line-height:1.1';
+    card.appendChild(big);
+    card.appendChild(el('p', null, st.text));
+    var row = el('div', 'edu-share-row');
+    function closeScore() { scoreModal.remove(); scoreModal = null; }
+    if (navigator.share) {
+      var native = btn('edu-share-native', '↗', zh ? '分享' : 'Share');
+      native.addEventListener('click', function () {
+        trackScore('web_share', o);
+        navigator.share({ title: st.heading, text: st.text, url: url }).catch(function () {});
+      });
+      row.appendChild(native);
+    }
+    var wx = btn('edu-share-wechat', '微', zh ? '微信卡片' : 'WeChat card');
+    wx.addEventListener('click', function () { closeScore(); openWeChat(o); });
+    row.appendChild(wx);
+    var u = encodeURIComponent(url), t = encodeURIComponent(st.text);
+    [['edu-share-x', '𝕏', 'X', 'https://twitter.com/intent/tweet?text=' + t + '&url=' + u],
+     ['edu-share-fb', 'f', 'Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' + u],
+     ['edu-share-wa', '✆', 'WhatsApp', 'https://wa.me/?text=' + encodeURIComponent(st.text + ' ' + url)],
+     ['edu-share-tg', '✈', 'Telegram', 'https://t.me/share/url?url=' + u + '&text=' + t]
+    ].forEach(function (l) {
+      var a = linkBtn(l[0], l[1], l[2], l[3]);
+      a.addEventListener('click', function () { trackScore(l[2].toLowerCase(), o); });
+      row.appendChild(a);
+    });
+    var cp = btn('edu-share-copy', '🔗', zh ? '复制文案' : 'Copy text');
+    cp.addEventListener('click', function () { trackScore('copy_link', o); copyLink(st.text + ' ' + url); });
+    row.appendChild(cp);
+    var cl = btn('edu-share-x', null, zh ? '关闭' : 'Close');
+    cl.addEventListener('click', closeScore);
+    row.appendChild(cl);
+    card.appendChild(row);
+    scoreModal.appendChild(card);
+    scoreModal.addEventListener('click', function (e) { if (e.target === scoreModal) closeScore(); });
+    scoreModal.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeScore();
+      if (e.key !== 'Tab') return;
+      var f = scoreModal.querySelectorAll('a[href],button');
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+    document.body.appendChild(scoreModal);
+    var fb2 = scoreModal.querySelector('button'); if (fb2) fb2.focus();
+  }
+  window.eduShareScore = eduShareScore;
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-edu-score]');
+    if (!b) return;
+    var score = b.getAttribute('data-score');
+    if (score == null && b.getAttribute('data-score-from')) {
+      var src = document.querySelector(b.getAttribute('data-score-from'));
+      score = src ? src.textContent.trim() : null;
+    }
+    var detail = b.getAttribute('data-detail') || '';
+    if (!detail && b.getAttribute('data-detail-from')) {
+      var d = document.querySelector(b.getAttribute('data-detail-from'));
+      if (d) detail = d.textContent.trim();
+    }
+    eduShareScore({ game: b.getAttribute('data-edu-score'), score: score, detail: detail, unit: b.getAttribute('data-unit') || undefined });
+  });
+
   function build() {
     refresh();
-    var style = el('style'); style.textContent = css;
+    var style = el('style'); style.setAttribute('data-edu-share', '1'); style.textContent = css;
     document.head.appendChild(style);
 
     var sec = el('section', 'edu-share');
@@ -269,7 +403,7 @@
       row.appendChild(native);
     }
     var wx = btn('edu-share-wechat', '微', T.wechat);
-    wx.addEventListener('click', openWeChat);
+    wx.addEventListener('click', function () { openWeChat(); });
     row.appendChild(wx);
 
     var u = encodeURIComponent(url), t = encodeURIComponent(text);
@@ -293,7 +427,7 @@
       row.appendChild(a);
     });
     var cp = btn('edu-share-copy', '🔗', T.copy);
-    cp.addEventListener('click', copyLink);
+    cp.addEventListener('click', function () { copyLink(); });
     row.appendChild(cp);
 
     sec.appendChild(row);
