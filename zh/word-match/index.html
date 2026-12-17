@@ -188,7 +188,7 @@
     'end.acc': '🎯 正确率 {n}%',
     'end.cumulative': '📊 累计 {n} 对',
     'end.again': '🔄 再来一局',
-    'end.share': '📸 生成分享卡片',
+    'end.share': '📣 分享我的成绩',
     'end.words': '查看本局单词 ▾',
     'end.words.hide': '收起单词 ▴',
     'combo.nice': '不错！',
@@ -329,7 +329,7 @@
     'end.acc': '🎯 Accuracy {n}%',
     'end.cumulative': '📊 Total {n} pairs',
     'end.again': '🔄 Play Again',
-    'end.share': '📸 Share Card',
+    'end.share': '📣 Share My Score',
     'end.words': 'Words this round ▾',
     'end.words.hide': 'Hide words ▴',
     'combo.nice': 'Nice!',
@@ -791,6 +791,7 @@ function showLeaderboard(){
 function renderWrongWordCount(){
   const count=Object.keys(userData.wrongWords||{}).length;
   const badge=document.getElementById('wrongCount');
+  if(!badge)return;
   if(count>0){badge.textContent=count;badge.style.display='inline-block'}
   else badge.style.display='none';
 }
@@ -1264,13 +1265,13 @@ function endGame(reason){
       <span class="chip">${lvInfo.icon} Lv.${lvInfo.lv} ${lvInfo.title}</span>
     </div>
     <button class="btn-go" onclick="document.querySelector('.overlay').remove();startGame()">${EDU.t('end.again')}</button>
-    <button class="btn-share" id="shareBtn">${EDU.t('end.share')}</button>
+    <button class="btn-share" id="shareBtn" data-edu-score="word-match" data-score="${G.score}" data-detail="🔥 ×${G.maxCombo} · ${acc}%">${EDU.t('end.share')}</button>
     <button class="btn-link" id="toggleWordList">${EDU.t('end.words')}</button>
     <div id="wordListContainer" style="display:none;max-height:200px;overflow-y:auto">${wordListHTML}</div>
   </div>`;
   document.body.appendChild(ov);
 
-  document.getElementById('shareBtn').onclick=()=>showShareCard(shareData);
+  if(!window.eduShareScore)document.getElementById('shareBtn').onclick=()=>showShareCard(shareData);
   document.getElementById('toggleWordList').onclick=()=>{
     const c=document.getElementById('wordListContainer');
     const shown=c.style.display!=='none';
