@@ -15,6 +15,8 @@
 - [Word Scramble](https://eduplay.cc/word-scramble/): Unscramble-the-letters game — tap mixed-up letters back into the right order. PEP grade 3 to grade 9 word lists, with Chinese meaning hints.
 - [Sentence Builder](https://eduplay.cc/sentence-builder/): Build-the-sentence game — tap shuffled words into the right order. Three levels for grades 3–9 (60 sentences), with Chinese meanings and read-aloud.
 
+- [Odd One Out](https://eduplay.cc/odd-one-out/): Odd-one-out game — four English words, three belong together, tap the different one. Three levels for grades 3–9 (60 groups), with Chinese meanings and read-aloud.
+
 ## Blog
 
 - [Blog](https://eduplay.cc/blog/): English learning tips and classroom ideas.
