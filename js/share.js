@@ -281,7 +281,8 @@
     'idiom-chain': ['Idiom Chain', '成语接龙'],
     'spelling-bee': ['Spelling Bee', '拼写小蜜蜂'],
     'word-scramble': ['Word Scramble', '单词拼拼乐'],
-    'sentence-builder': ['Sentence Builder', '句子小建筑']
+    'sentence-builder': ['Sentence Builder', '句子小建筑'],
+    'odd-one-out': ['Odd One Out', '找不同']
   };
   function scoreText(o) {
     var zh = lang() === 'zh';
