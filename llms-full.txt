@@ -4,7 +4,7 @@
 
 ## Home
 
-- [EduPlay Games — Free Online English and Math Games for Kids](https://eduplay.cc/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等10款课间小游戏，无需下载，打开即玩。
+- [EduPlay Games — Free Online English and Math Games for Kids](https://eduplay.cc/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等11款课间小游戏，无需下载，打开即玩。
 
 ## Games
 
@@ -40,6 +40,7 @@
 
 ## Other pages
 
+- [EduPlay Odd One Out — Free Online English Word Game for Kids](https://eduplay.cc/odd-one-out/): EduPlay Odd One Out: four English words, three belong together and one does not. Tap the odd one out! Free online vocabulary game for grades 3 to 9, with Chinese meanings. No download, no sign-up.
 - [Privacy Policy — EduPlay Free Online Primary-School Games](https://eduplay.cc/privacy/): EduPlay 隐私政策：本站为面向小学生的免费教育游戏站，不收集可识别个人的信息，仅使用匿名聚合数据分析与浏览器本地进度存储。
 - [Terms of Use — EduPlay Free Online Primary-School Games](https://eduplay.cc/terms/): EduPlay 使用条款：本站内容供教育及个人学习使用，按
 - [About Us — EduPlay Free Online Primary-School Games](https://eduplay.cc/about/): EduPlay 是一个完全免费的在线小学教育游戏站，用游戏化方式帮 3 年级至初一的孩子轻松学英语、练数学。了解我们的使命与理念。
@@ -49,7 +50,7 @@
 
 ## Chinese mirror (zh-CN) — Home
 
-- [EduPlay 英语游戏网站 — 免费在线英语与数学游戏｜人教版3~9年级词库](https://eduplay.cc/zh/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等10款课间小游戏，无需下载，打开即玩。
+- [EduPlay 英语游戏网站 — 免费在线英语与数学游戏｜人教版3~9年级词库](https://eduplay.cc/zh/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等11款课间小游戏，无需下载，打开即玩。
 
 ## Chinese mirror (zh-CN) — Games
 
@@ -85,6 +86,7 @@
 
 ## Chinese mirror (zh-CN) — Other pages
 
+- [EduPlay 找不同 — 免费在线英语单词分类游戏](https://eduplay.cc/zh/odd-one-out/): EduPlay Odd One Out: four English words, three belong together and one does not. Tap the odd one out! Free online vocabulary game for grades 3 to 9, with Chinese meanings. No download, no sign-up.
 - [隐私政策 — EduPlay 免费在线小学教育游戏](https://eduplay.cc/zh/privacy/): EduPlay 隐私政策：本站为面向小学生的免费教育游戏站，不收集可识别个人的信息，仅使用匿名聚合数据分析与浏览器本地进度存储。
 - [使用条款 — EduPlay 免费在线小学教育游戏](https://eduplay.cc/zh/terms/): EduPlay 使用条款：本站内容供教育及个人学习使用，按
 - [关于我们 — EduPlay 免费在线小学教育游戏](https://eduplay.cc/zh/about/): EduPlay 是一个完全免费的在线小学教育游戏站，用游戏化方式帮 3 年级至初一的孩子轻松学英语、练数学。了解我们的使命与理念。
