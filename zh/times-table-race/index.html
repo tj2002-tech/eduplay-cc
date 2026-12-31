@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PJ712EBEXJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PJ712EBEXJ');
+</script>
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title data-i18n-doc="page.title">EduPlay 乘法小赛车 — 免费在线乘法口诀游戏</title>
+<meta name="description" content="EduPlay Times Table Race: answer multiplication questions to drive your race car to the finish line before your rival! Free online times table game for grades 3 to 9. No download, no sign-up.">
+<meta name="keywords" content="times table game, multiplication game, times tables practice, math game for kids, multiplication race,乘法口诀,乘法游戏,口算练习,免费数学游戏,EduPlay">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://eduplay.cc/zh/times-table-race/">
+<link rel="alternate" hreflang="en" href="https://eduplay.cc/times-table-race/">
+<link rel="alternate" hreflang="zh-CN" href="https://eduplay.cc/zh/times-table-race/">
+<link rel="alternate" hreflang="x-default" href="https://eduplay.cc/times-table-race/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eduplay.cc/zh/times-table-race/">
+<meta property="og:title" content="EduPlay Times Table Race — Free Multiplication Game">
+<meta property="og:description" content="Answer times table questions to race your car to the finish line. 10 questions a race, grades 3–9, can you beat your rival?">
+<meta property="og:image" content="https://eduplay.cc/og-cover.jpg">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="EduPlay">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EduPlay Times Table Race — Free Multiplication Game">
+<meta name="twitter:description" content="Answer times table questions to race your car to the finish line. 10 questions a race, grades 3–9, can you beat your rival?">
+<meta name="twitter:image" content="https://eduplay.cc/og-cover.jpg">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "EduPlay Times Table Race",
+  "url": "https://eduplay.cc/times-table-race/",
+  "description": "Answer multiplication questions to drive your race car to the finish line before your rival. Free times table game for kids in grades 3 to 9.",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "en",
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/css/times-table-race.css">
+<script>window.__DICT = {
+  zh: {
+    'page.title': 'EduPlay 乘法小赛车 — 免费在线乘法口诀游戏',
+    'nav.games': '游戏大厅',
+    'nav.wordFamily': '词族点读',
+    'nav.wordMatch': '单词消消乐',
+    'nav.wordPop': '词力消消乐',
+    'nav.memoryFlip': '记忆翻牌',
+    'nav.mathBlitz': '数学口算',
+    'nav.idiomChain': '成语接龙',
+    'nav.spellingBee': '拼写小蜜蜂',
+    'nav.wordScramble': '单词拼拼乐',
+    'nav.sentenceBuilder': '句子小建筑',
+    'nav.oddOneOut': '找不同',
+    'nav.timesTableRace': '乘法小赛车',
+    'nav.blog': '学习博客',
+    'stat.score': '得分',
+    'stat.round': '第几题',
+    'stat.streak': '连对',
+    'level.label': '📚 选择难度',
+    'level.easy': '简单（3–4 年级）',
+    'level.medium': '进阶（5–6 年级）',
+    'level.hard': '挑战（7–9 年级）',
+    'btn.start': '▶ 开始比赛',
+    'btn.new': '🔄 换一局',
+    'btn.hint': '💡 拆分提示',
+    'btn.listen': '🔊 听一听',
+    'hint.ready': '点击 <b>开始比赛</b>，答对乘法题让你的赛车冲向终点，抢在对手前面 🏎️',
+    'hint.play': '选出正确答案，赛车就会往前开一步',
+    'track.you': '你',
+    'track.rival': '对手',
+    'track.time': '⏱ {n} 秒',
+    'fb.first': '✅ 答对了！+10 分，赛车加速 🏎️💨',
+    'fb.second': '✅ 答对了！+5 分',
+    'fb.wrong1': '❌ 不对，再想想',
+    'fb.hint.used': '💡 提示已经显示过啦',
+    'prog.label': '第 {n} / 10 题',
+    'end.title': '比赛完成！',
+    'end.sub': '10 道乘法题全部答完',
+    'end.score': '总分（满分 100）',
+    'end.acc': '🎯 正确率 {n}%',
+    'end.first': '🏎️ 一次答对 {n} 题',
+    'end.time': '⏱ 用时 {n} 秒',
+    'end.best': '🏆 历史最佳 {n} 分',
+    'end.win': '🥇 你抢在对手前面冲线啦！',
+    'end.lose': '🚙 对手先冲线，再来一局超过它！',
+    'end.again': '🔄 再来一局',
+    'end.shareScore': '📣 分享我的成绩',
+    'end.review': '错题回顾 ▾',
+    'end.review.hide': '收起回顾 ▴',
+    'end.review.empty': '🎉 全部一次答对，太棒了！',
+    'share.detail': '用时 {n} 秒',
+    'nav.sitemap': '网站地图',
+    'footer.tagline': '免费在线教育游戏，让学习更有趣 🎮'
+  },
+  en: {
+    'page.title': 'EduPlay Times Table Race — Free Multiplication Game for Kids',
+    'nav.games': 'Game Hub',
+    'nav.wordFamily': 'Word Family',
+    'nav.wordMatch': 'Word Match',
+    'nav.wordPop': 'Word Pop',
+    'nav.memoryFlip': 'Memory Flip',
+    'nav.mathBlitz': 'Math Blitz',
+    'nav.idiomChain': 'Idiom Chain',
+    'nav.spellingBee': 'Spelling Bee',
+    'nav.wordScramble': 'Word Scramble',
+    'nav.sentenceBuilder': 'Sentence Builder',
+    'nav.oddOneOut': 'Odd One Out',
+    'nav.timesTableRace': 'Times Table Race',
+    'nav.blog': 'Blog',
+    'stat.score': 'Score',
+    'stat.round': 'Question',
+    'stat.streak': 'Streak',
+    'level.label': '📚 Choose Level',
+    'level.easy': 'Easy (Grades 3–4)',
+    'level.medium': 'Medium (Grades 5–6)',
+    'level.hard': 'Hard (Grades 7–9)',
+    'btn.start': '▶ Start Race',
+    'btn.new': '🔄 New Race',
+    'btn.hint': '💡 Split Hint',
+    'btn.listen': '🔊 Listen',
+    'hint.ready': 'Tap <b>Start Race</b>. Answer times table questions to drive your car to the finish line before your rival 🏎️',
+    'hint.play': 'Pick the right answer and your car moves forward',
+    'track.you': 'You',
+    'track.rival': 'Rival',
+    'track.time': '⏱ {n}s',
+    'fb.first': '✅ Correct! +10 pts — your car zooms ahead 🏎️💨',
+    'fb.second': '✅ Correct! +5 pts',
+    'fb.wrong1': '❌ Not quite — try again',
+    'fb.hint.used': '💡 The hint is already shown',
+    'prog.label': 'Question {n} of 10',
+    'end.title': 'Race Complete!',
+    'end.sub': 'All 10 multiplication questions done',
+    'end.score': 'Total Score (out of 100)',
+    'end.acc': '🎯 Accuracy {n}%',
+    'end.first': '🏎️ First-try correct: {n}',
+    'end.time': '⏱ Finished in {n}s',
+    'end.best': '🏆 Personal Best {n} pts',
+    'end.win': '🥇 You crossed the finish line before your rival!',
+    'end.lose': '🚙 Your rival finished first — race again and beat it!',
+    'end.again': '🔄 Race Again',
+    'end.shareScore': '📣 Share My Score',
+    'end.review': 'Review Missed Questions ▾',
+    'end.review.hide': 'Hide Review ▴',
+    'end.review.empty': '🎉 Every one right first try — amazing!',
+    'share.detail': 'finished in {n}s',
+    'nav.sitemap': 'Sitemap',
+    'footer.tagline': 'Free educational games that make learning fun 🎮'
+  }
+};</script>
+<script src="/js/i18n.js"></script>
+<script src="/js/progress.js"></script>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="/zh/" class="logo">Edu<span>Play</span></a>
+    <ul class="nav-links">
+      <li><a href="/zh/" data-i18n="nav.games">Game Hub</a></li>
+      <li><a href="/zh/word-family/" data-i18n="nav.wordFamily">Word Family</a></li>
+      <li><a href="/zh/word-match/" data-i18n="nav.wordMatch">Word Match</a></li>
+      <li><a href="/zh/word-pop/" data-i18n="nav.wordPop">Word Pop</a></li>
+      <li><a href="/zh/memory-flip/" data-i18n="nav.memoryFlip">Memory Flip</a></li>
+      <li><a href="/zh/math-blitz/" data-i18n="nav.mathBlitz">Math Blitz</a></li>
+      <li><a href="/zh/idiom-chain/" data-i18n="nav.idiomChain">Idiom Chain</a></li>
+      <li><a href="/zh/spelling-bee/" data-i18n="nav.spellingBee">Spelling Bee</a></li>
+      <li><a href="/zh/word-scramble/" data-i18n="nav.wordScramble">Word Scramble</a></li>
+      <li><a href="/zh/sentence-builder/" data-i18n="nav.sentenceBuilder">Sentence Builder</a></li>
+      <li><a href="/zh/odd-one-out/" data-i18n="nav.oddOneOut">Odd One Out</a></li>
+      <li><a href="/zh/times-table-race/" style="color:var(--teal)" data-i18n="nav.timesTableRace">Times Table Race</a></li>
+      <li><a href="/zh/blog/" data-i18n="nav.blog">Blog</a></li>
+      <li><a href="/zh/guestbook/" data-i18n="nav.guestbook">Guestbook</a></li>
+      <li><a href="/zh/progress/" data-i18n="nav.progress">My Progress</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div id="app">
+  <div class="topbar">
+    <h1 class="logo">Edu<span>Play</span><span class="dot"></span></h1>
+    <div class="top-icons">
+      <div class="stat"><div class="stat-v" id="sScore">0</div><div class="stat-l" data-i18n="stat.score">Score</div></div>
+      <div class="stat"><div class="stat-v blue" id="sRound">–</div><div class="stat-l" data-i18n="stat.round">Question</div></div>
+      <div class="stat"><div class="stat-v" id="sStreak">0</div><div class="stat-l" data-i18n="stat.streak">Streak</div></div>
+    </div>
+  </div>
+
+  <div class="ctrl-row">
+    <select id="levelSel" aria-label="level">
+      <option value="easy" selected data-i18n="level.easy">Easy (Grades 3–4)</option>
+      <option value="medium" data-i18n="level.medium">Medium (Grades 5–6)</option>
+      <option value="hard" data-i18n="level.hard">Hard (Grades 7–9)</option>
+    </select>
+    <button class="btn-go" id="startBtn" data-i18n="btn.start">▶ Start Race</button>
+    <button class="btn-go btn-alt" id="newBtn" data-i18n="btn.new">🔄 New Race</button>
+    <button class="btn-icon on" id="sndBtn">🔊</button>
+  </div>
+
+  <div class="track-wrap">
+    <div class="track-head"><span>🏁 <span data-i18n="nav.timesTableRace">Times Table Race</span></span><span id="raceTime">⏱ 0s</span></div>
+    <div class="lane"><span class="lane-label" data-i18n="track.you">You</span><span class="car" id="youCar" style="left:2%">🏎️</span><span class="flag">🏁</span></div>
+    <div class="lane"><span class="lane-label" data-i18n="track.rival">Rival</span><span class="car" id="rivalCar" style="left:2%">🚙</span><span class="flag">🏁</span></div>
+  </div>
+
+  <div class="hint-box" id="hint" data-i18n-html="hint.ready">Tap <b>Start Race</b>. Answer times table questions to drive your car to the finish line before your rival 🏎️</div>
+
+  <div class="word-card" id="wordCard">
+    <div class="word-label" id="progLabel">🏎️ Times Table Race</div>
+    <div class="equation" id="equation">? × ? = <span class="qmark">?</span></div>
+    <div class="options" id="options"></div>
+    <div class="action-row">
+      <button class="btn-mini" id="hintBtn" data-i18n="btn.hint">💡 Split Hint</button>
+      <button class="btn-mini" id="listenBtn" data-i18n="btn.listen">🔊 Listen</button>
+    </div>
+  </div>
+
+  <div class="feedback" id="feedback"></div>
+
+  <div class="history-label" id="historyLabel"></div>
+  <div class="history" id="history"></div>
+</div>
+
+<footer>
+  <div><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/sitemap.xml" data-i18n="nav.sitemap">Sitemap</a> · <a href="mailto:hi@eduplay.cc">Contact</a></div>
+  <div data-i18n="footer.tagline">Free educational games that make learning fun 🎮</div>
+</footer>
+<script>
+/* Fallback if /js/i18n.js failed to load (e.g. preview hosted on another origin):
+ * define a minimal window.EDU from the inline __DICT so the game can never
+ * brick on a missing i18n script. When i18n.js loads, this block is a no-op. */
+if (typeof EDU === 'undefined') {
+  (function () {
+    var lang = 'en';
+    try {
+      var s = localStorage.getItem('eduplay-lang');
+      if (s === 'zh' || s === 'en') lang = s;
+      else if ((navigator.language || '').toLowerCase().indexOf('zh') === 0) lang = 'zh';
+    } catch (e) {
+      if ((navigator.language || '').toLowerCase().indexOf('zh') === 0) lang = 'zh';
+    }
+    function t(k, vars) {
+      var d = (window.__DICT || {})[lang] || {};
+      var v = d[k];
+      if (v === undefined || v === null) v = ((window.__DICT || {}).en || {})[k];
+      if (v === undefined || v === null) return k;
+      if (vars) Object.keys(vars).forEach(function (key) { v = v.split('{' + key + '}').join(vars[key]); });
+      return v;
+    }
+    function apply() {
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      var els, i, k, v;
+      els = document.querySelectorAll('[data-i18n]');
+      for (i = 0; i < els.length; i++) { k = els[i].getAttribute('data-i18n'); v = t(k); if (v !== k) els[i].textContent = v; }
+      els = document.querySelectorAll('[data-i18n-html]');
+      for (i = 0; i < els.length; i++) { k = els[i].getAttribute('data-i18n-html'); v = t(k); if (v !== k) els[i].innerHTML = v; }
+      els = document.querySelectorAll('[data-i18n-ph]');
+      for (i = 0; i < els.length; i++) els[i].setAttribute('placeholder', t(els[i].getAttribute('data-i18n-ph')));
+      var tv = t('page.title');
+      if (tv !== 'page.title') document.title = tv;
+    }
+    window.EDU = {
+      getLang: function () { return lang; },
+      setLang: function (l) { lang = (l === 'zh') ? 'zh' : 'en'; try { localStorage.setItem('eduplay-lang', lang); } catch (e) {} apply(); },
+      t: t,
+      apply: apply
+    };
+    apply();
+  })();
+}
+</script>
+
+<script>
+/* ==================== QUESTION GENERATION ====================
+ * Questions are generated, never hand-listed, so every product is exact by
+ * construction. Levels: easy (grades 3-4) = 2-5 times table x 2-9;
+ * medium (grades 5-6) = 6-9 times table; hard (grades 7-9) = two-digit x
+ * one-digit (11-19 x 3-9) mixed with missing-factor questions (a x ? = p).
+ * Distractors are plausible near-misses: a neighbouring row/column of the
+ * table, answer +/- one factor, answer +/- 10 (missing factor: +/- 1, 2).
+ * No question repeats within a race.
+ */
+var ROUND_LEN = 10;
+var RIVAL_SECONDS = {easy: 90, medium: 75, hard: 90};
+function randInt(lo, hi){return lo + Math.floor(Math.random() * (hi - lo + 1))}
+function shuffle(a){var b=a.slice();for(var i=b.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=b[i];b[i]=b[j];b[j]=t}return b}
+function makeQuestion(level){
+  var a, b, missing = false;
+  if(level === 'easy'){ a = randInt(2, 5); b = randInt(2, 9); }
+  else if(level === 'medium'){ a = randInt(6, 9); b = randInt(3, 9); }
+  else if(Math.random() < 0.5){ a = randInt(11, 19); b = randInt(3, 9); }
+  else { a = randInt(6, 12); b = randInt(3, 9); missing = true; }
+  if(!missing && Math.random() < 0.5){ var t = a; a = b; b = t; }
+  var product = a * b;
+  var answer = missing ? b : product;
+  var cands = missing
+    ? [b + 1, b - 1, b + 2, b - 2, b + 3]
+    : [(a + 1) * b, (a - 1) * b, a * (b + 1), a * (b - 1), product + a, product - a, product + b, product - b, product + 10, product - 10];
+  var opts = [answer];
+  var pool = shuffle(cands);
+  for(var i = 0; i < pool.length && opts.length < 4; i++){
+    if(pool[i] > 0 && opts.indexOf(pool[i]) === -1) opts.push(pool[i]);
+  }
+  var d = 1;
+  while(opts.length < 4){ if(opts.indexOf(answer + d) === -1) opts.push(answer + d); d++; }
+  return {a: a, b: b, product: product, missing: missing, answer: answer,
+    options: shuffle(opts).map(function(v){return {value: v, isAnswer: v === answer, state: ''}}),
+    key: (missing ? 'm' : 'p') + a + 'x' + b};
+}
+function equationText(q, showAnswer){
+  if(q.missing) return q.a + ' × ' + (showAnswer ? q.b : '?') + ' = ' + q.product;
+  return q.a + ' × ' + q.b + ' = ' + (showAnswer ? q.product : '?');
+}
+function hintText(q){
+  var zh = EDU.getLang() === 'zh';
+  if(q.missing){
+    return (zh ? '💡 想一想：' : '💡 Think: ') + q.product + ' ÷ ' + q.a + ' = ?' +
+      (zh ? '，也就是 ' + q.a + ' 乘几等于 ' + q.product : ', that is, ' + q.a + ' times what equals ' + q.product);
+  }
+  var big = Math.max(q.a, q.b), small = Math.min(q.a, q.b);
+  if(small > 5){
+    return (zh ? '💡 拆一拆：' : '💡 Split it: ') + big + ' × ' + small + ' = ' +
+      big + ' × 5 + ' + big + ' × ' + (small - 5) + ' = ' + (big * 5) + ' + ' + (big * (small - 5));
+  }
+  return (zh ? '💡 拆一拆：' : '💡 Split it: ') + big + ' × ' + small + ' = ' +
+    big + ' × ' + (small - 1) + ' + ' + big + ' = ' + (big * (small - 1)) + ' + ' + big;
+}
+
+/* ==================== STATE ==================== */
+var G = {score:0, streak:0, bestStreak:0, idx:0, tries:0, firstTry:0, answers:0,
+  correct:0, solved:0, running:false, locked:false, snd:true, round:[], cur:null,
+  missed:[], hintUsed:false, level:'easy', startAt:0, elapsed:0, timer:null};
+var BEST_KEY = 'eduplay_times_table_race_best';
+function best(){try{return +(localStorage.getItem(BEST_KEY)||0)}catch(e){return 0}}
+function saveBest(v){try{localStorage.setItem(BEST_KEY,String(v))}catch(e){}}
+
+/* ==================== AUDIO ==================== */
+function playTone(f,d){if(!G.snd)return;try{var ac=new(window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),g=ac.createGain();o.connect(g);g.connect(ac.destination);o.frequency.value=f;o.type='sine';g.gain.setValueAtTime(0.08,ac.currentTime);g.gain.exponentialRampToValueAtTime(0.001,ac.currentTime+d);o.start(ac.currentTime);o.stop(ac.currentTime+d)}catch(e){}}
+function speak(text){
+  try{
+    if(!window.speechSynthesis)return;
+    window.speechSynthesis.cancel();
+    var u=new SpeechSynthesisUtterance(text);
+    u.lang='en-US';u.rate=0.8;
+    window.speechSynthesis.speak(u);
+  }catch(e){}
+}
+
+/* ==================== UI ==================== */
+var $=function(id){return document.getElementById(id)};
+function carLeft(pct){return (2 + Math.min(1, Math.max(0, pct)) * 84) + '%'}
+function renderTrack(){
+  $('youCar').style.left = carLeft(G.solved / ROUND_LEN);
+  var rivalPct = G.running || G.elapsed ? G.elapsed / RIVAL_SECONDS[G.level] : 0;
+  $('rivalCar').style.left = carLeft(rivalPct);
+  $('raceTime').textContent = EDU.t('track.time', {n: G.elapsed});
+}
+function renderOptions(){
+  var box=$('options');
+  box.innerHTML='';
+  if(!G.cur)return;
+  for(var i=0;i<G.cur.options.length;i++){
+    (function(i){
+      var o=G.cur.options[i];
+      var b=document.createElement('button');
+      b.type='button';
+      b.className='option-card answer-card'+(o.state?' '+o.state:'');
+      b.disabled=!!o.state;
+      b.innerHTML='<span class="answer-num">'+o.value+'</span>';
+      b.onclick=function(){pick(i)};
+      box.appendChild(b);
+    })(i);
+  }
+}
+function renderCard(){
+  $('progLabel').textContent='🏎️ '+EDU.t('prog.label',{n:G.idx+1});
+  var q=G.cur;
+  $('equation').innerHTML = q.missing
+    ? q.a+' × <span class="qmark">?</span> = '+q.product
+    : q.a+' × '+q.b+' = <span class="qmark">?</span>';
+  renderOptions();
+}
+function renderStats(){
+  $('sScore').textContent=G.score;
+  $('sRound').textContent=G.running?(G.idx+1)+'/'+ROUND_LEN:'–';
+  $('sStreak').textContent=G.streak;
+  renderTrack();
+}
+function renderHistory(){
+  $('history').innerHTML=G.round.slice(0,G.idx).map(function(q){
+    var ok=G.missed.indexOf(q)===-1;
+    return '<span class="hist-chip'+(ok?' ok':' bad')+'">'+equationText(q,true)+'</span>';
+  }).join('');
+}
+function fb(msg, ok){
+  var el=$('feedback');
+  el.innerHTML=msg;
+  el.className='feedback '+(ok?'ok':'bad');
+}
+function tick(){
+  G.elapsed=Math.floor((Date.now()-G.startAt)/1000);
+  renderTrack();
+}
+function nextQuestion(){
+  G.idx++;
+  G.locked=false;
+  renderHistory();
+  if(G.idx>=ROUND_LEN){endGame();return}
+  G.cur=G.round[G.idx];
+  G.tries=0;G.hintUsed=false;
+  renderCard();renderStats();
+  fb('',true);
+  $('hint').innerHTML=EDU.t('hint.play');
+}
+function newRound(){
+  G.level=$('levelSel').value||'easy';
+  G.round=[];
+  var seen={};
+  while(G.round.length<ROUND_LEN){
+    var q=makeQuestion(G.level);
+    if(seen[q.key])continue;
+    seen[q.key]=1;
+    G.round.push(q);
+  }
+  G.idx=0;G.tries=0;G.hintUsed=false;G.locked=false;
+  /* A new race is a fresh race: reset score/accuracy/review/timer. */
+  G.score=0;G.streak=0;G.bestStreak=0;G.firstTry=0;G.answers=0;G.correct=0;G.solved=0;G.missed=[];
+  G.cur=G.round[0];
+  G.startAt=Date.now();G.elapsed=0;
+  if(G.timer)clearInterval(G.timer);
+  G.timer=setInterval(tick,500);
+  renderCard();renderStats();renderHistory();
+  $('hint').innerHTML=EDU.t('hint.play');
+}
+
+/* ==================== GAME FLOW ==================== */
+function startGame(){
+  G.running=true;
+  fb('',true);
+  newRound();
+}
+function endGame(){
+  G.running=false;
+  if(G.timer){clearInterval(G.timer);G.timer=null}
+  G.elapsed=Math.floor((Date.now()-G.startAt)/1000);
+  renderStats();renderHistory();
+  var acc=G.answers?Math.round(G.correct/G.answers*100):100;
+  var b=best();
+  if(G.score>b){saveBest(G.score);b=G.score}
+  if(window.EduProgress)EduProgress.record('times-table-race',{score:G.score,correct:G.correct,total:ROUND_LEN,wrongWords:[]});
+  var won=G.elapsed<RIVAL_SECONDS[G.level];
+  var review=G.missed.length?G.missed.map(function(q){
+    return '<div class="word-pair"><span class="en-w">'+equationText(q,true)+'</span></div>';
+  }).join(''):('<div class="review-empty">'+EDU.t('end.review.empty')+'</div>');
+  var ov=document.createElement('div');
+  ov.className='overlay';
+  ov.innerHTML='<div class="modal"><div class="em">🏁</div><h2>'+EDU.t('end.title')+'</h2>'+
+    '<div class="sub">'+EDU.t(won?'end.win':'end.lose')+'</div>'+
+    '<span class="big">'+G.score+'</span><div class="big-label">'+EDU.t('end.score')+'</div>'+
+    '<div class="chips"><span class="chip">'+EDU.t('end.acc',{n:acc})+'</span>'+
+    '<span class="chip">'+EDU.t('end.first',{n:G.firstTry})+'</span>'+
+    '<span class="chip">'+EDU.t('end.time',{n:G.elapsed})+'</span>'+
+    '<span class="chip">'+EDU.t('end.best',{n:b})+'</span></div>'+
+    '<button class="btn-go" id="againBtn">'+EDU.t('end.again')+'</button>'+
+    '<button class="btn-go" style="background:linear-gradient(135deg,#E85D8C,#8B5CF6);color:#fff" data-edu-score="times-table-race" data-score="'+G.score+'" data-unit="/100" data-detail="'+EDU.t('share.detail',{n:G.elapsed})+'">'+EDU.t('end.shareScore')+'</button>'+
+    '<button class="btn-link" id="wordsBtn">'+EDU.t('end.review')+'</button>'+
+    '<div class="word-list-wrap" id="wordList" style="display:none">'+review+'</div></div>';
+  document.body.appendChild(ov);
+  $('againBtn').onclick=function(){ov.remove();startGame()};
+  $('wordsBtn').onclick=function(){
+    var wl=$('wordList');
+    var open=wl.style.display!=='none';
+    wl.style.display=open?'none':'block';
+    $('wordsBtn').textContent=open?EDU.t('end.review'):EDU.t('end.review.hide');
+  };
+  ov.onclick=function(e){if(e.target===ov)ov.remove()};
+}
+function pick(i){
+  if(!G.running||G.locked||!G.cur)return;
+  var o=G.cur.options[i];
+  if(o.state)return;
+  G.answers++;
+  if(o.isAnswer){
+    o.state='correct';
+    G.correct++;G.solved++;
+    if(G.tries===0&&!G.hintUsed){G.score+=10;G.firstTry++;fb(EDU.t('fb.first')+'<br>'+equationText(G.cur,true),true)}
+    else{G.score+=5;fb(EDU.t('fb.second')+'<br>'+equationText(G.cur,true),true)}
+    G.streak++;G.bestStreak=Math.max(G.bestStreak,G.streak);
+    playTone(660,0.15);
+    renderOptions();renderStats();
+    G.locked=true;
+    setTimeout(nextQuestion,1500);
+    return;
+  }
+  o.state='wrong';
+  G.tries++;
+  G.streak=0;
+  playTone(160,0.2);
+  renderOptions();renderStats();
+  if(G.tries===1){
+    fb(EDU.t('fb.wrong1'),false);
+    return;
+  }
+  for(var j=0;j<G.cur.options.length;j++){
+    if(G.cur.options[j].isAnswer)G.cur.options[j].state='correct';
+  }
+  G.missed.push(G.cur);
+  G.solved++;
+  fb('❌ '+equationText(G.cur,true),false);
+  renderOptions();renderStats();
+  G.locked=true;
+  setTimeout(nextQuestion,2200);
+}
+function giveHint(){
+  if(!G.running||!G.cur||G.locked)return;
+  if(G.hintUsed){fb(EDU.t('fb.hint.used'),false);return}
+  G.hintUsed=true;
+  fb(hintText(G.cur),true);
+}
+
+/* ==================== WIRING ==================== */
+$('startBtn').onclick=startGame;
+$('newBtn').onclick=function(){if(!G.running)startGame();else newRound()};
+$('hintBtn').onclick=giveHint;
+$('listenBtn').onclick=function(){
+  if(G.running&&G.cur)speak(G.cur.missing
+    ? G.cur.a+' times what equals '+G.cur.product+'?'
+    : 'What is '+G.cur.a+' times '+G.cur.b+'?');
+};
+$('sndBtn').onclick=function(){G.snd=!G.snd;this.classList.toggle('on',G.snd);this.textContent=G.snd?'🔊':'🔇'};
+$('levelSel').addEventListener('change',function(){if(G.running)newRound()});
+renderStats();
+</script>
+<script src="/js/share.js" defer></script>
+</body>
+</html>

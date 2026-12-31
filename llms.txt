@@ -16,6 +16,7 @@
 - [Sentence Builder](https://eduplay.cc/sentence-builder/): Build-the-sentence game — tap shuffled words into the right order. Three levels for grades 3–9 (60 sentences), with Chinese meanings and read-aloud.
 
 - [Odd One Out](https://eduplay.cc/odd-one-out/): Odd-one-out game — four English words, three belong together, tap the different one. Three levels for grades 3–9 (60 groups), with Chinese meanings and read-aloud.
+- [Times Table Race](https://eduplay.cc/times-table-race/): Multiplication race game — answer times table questions to speed your car to the finish line before your rival. 10 questions a race, grades 3–9.
 
 ## Blog
 

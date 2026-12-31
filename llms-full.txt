@@ -4,7 +4,7 @@
 
 ## Home
 
-- [EduPlay Games — Free Online English and Math Games for Kids](https://eduplay.cc/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等11款课间小游戏，无需下载，打开即玩。
+- [EduPlay Games — Free Online English and Math Games for Kids](https://eduplay.cc/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等12款课间小游戏，无需下载，打开即玩。
 
 ## Games
 
@@ -17,6 +17,8 @@
 - [EduPlay Spelling Bee — Free Online English Spelling Game for Kids](https://eduplay.cc/spelling-bee/): EduPlay Spelling Bee: hear the word, spell it right. Free online English spelling game with PEP grade 3 to grade 9 word lists, Chinese hints and slow replay. No download, no sign-up.
 - [EduPlay Word Scramble — Free Online English Word Game for Kids](https://eduplay.cc/word-scramble/): EduPlay Word Scramble: unscramble the letters to spell the word. Free online English word game with PEP grade 3 to grade 9 word lists and Chinese meaning hints. No download, no sign-up.
 - [EduPlay Sentence Builder — Free Online English Sentence Game for Kids](https://eduplay.cc/sentence-builder/): EduPlay Sentence Builder: tap the mixed-up words into the right order to build the English sentence. Free online sentence game for grades 3 to 9, with Chinese meaning hints. No download, no sign-up.
+- [EduPlay Odd One Out — Free Online English Word Game for Kids](https://eduplay.cc/odd-one-out/): EduPlay Odd One Out: four English words, three belong together and one does not. Tap the odd one out! Free online vocabulary game for grades 3 to 9, with Chinese meanings. No download, no sign-up.
+- [EduPlay Times Table Race — Free Multiplication Game for Kids](https://eduplay.cc/times-table-race/): EduPlay Times Table Race: answer multiplication questions to drive your race car to the finish line before your rival! Free online times table game for grades 3 to 9. No download, no sign-up.
 - [教室安静神器 — 免费在线课堂噪音检测与安静森林 | EduPlay](https://eduplay.cc/quiet-garden/): 教室安静神器（Quiet Garden）：用麦克风实时检测课堂分贝，安静越久森林长得越茂盛。课堂噪音管理可视化工具，数据只在本地、完全免费，无需下载。
 
 ## Blog
@@ -37,11 +39,10 @@
 - [How to practice English reading for primary school kids? A leveled path + a 15-minute daily routine | EduPlay Blog](https://eduplay.cc/blog/english-reading/): 孩子单词都认识，句子却读不懂？从绘本指读到章节书的4级阅读路线，配五指法则选书与每天15分钟家庭练习，附免费认词游戏打牢词汇底子。
 - [Why Kids Forget English Words: Spaced Repetition + a 7-Day Review Plan | EduPlay Blog](https://eduplay.cc/blog/spaced-repetition-vocab/): 背单词总是忘？间隔重复复习法：遗忘先快后慢，用7天复习表（当天/+1/+2/+4/+7/+14）每天3-5分钟，配错词本三列法和免费单词游戏，记得牢又不费时。
 - [Kids Answer in Single Words? Sentence Frames + a 10-Minute Speaking Routine | EduPlay Blog](https://eduplay.cc/blog/speaking-full-sentences/): 孩子只会蹦单词、说不出完整句？句型框替换法一个框换十个词，每天10分钟3+4+3口语练习，配5个家庭小游戏和免费语序游戏Sentence Builder。
-- [Present Simple vs Continuous](https://eduplay.cc/blog/present-simple-vs-continuous/): Habit vs right now on one timeline, three signal-word groups, two formulas and three traps, a 7-day 10-minute routine, with Sentence Builder and word games.
+- [Present Simple vs Present Continuous: Signal Words + One Timeline | EduPlay Blog](https://eduplay.cc/blog/present-simple-vs-continuous/): 一般现在时和现在进行时总混？一条时间线分清习惯与此刻，3组信号词选时态，两个公式+三个易错点，7天每天10分钟练习，配免费语序与单词游戏。
 
 ## Other pages
 
-- [EduPlay Odd One Out — Free Online English Word Game for Kids](https://eduplay.cc/odd-one-out/): EduPlay Odd One Out: four English words, three belong together and one does not. Tap the odd one out! Free online vocabulary game for grades 3 to 9, with Chinese meanings. No download, no sign-up.
 - [Privacy Policy — EduPlay Free Online Primary-School Games](https://eduplay.cc/privacy/): EduPlay 隐私政策：本站为面向小学生的免费教育游戏站，不收集可识别个人的信息，仅使用匿名聚合数据分析与浏览器本地进度存储。
 - [Terms of Use — EduPlay Free Online Primary-School Games](https://eduplay.cc/terms/): EduPlay 使用条款：本站内容供教育及个人学习使用，按
 - [About Us — EduPlay Free Online Primary-School Games](https://eduplay.cc/about/): EduPlay 是一个完全免费的在线小学教育游戏站，用游戏化方式帮 3 年级至初一的孩子轻松学英语、练数学。了解我们的使命与理念。
@@ -51,7 +52,7 @@
 
 ## Chinese mirror (zh-CN) — Home
 
-- [EduPlay 英语游戏网站 — 免费在线英语与数学游戏｜人教版3~9年级词库](https://eduplay.cc/zh/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等11款课间小游戏，无需下载，打开即玩。
+- [EduPlay 英语游戏网站 — 免费在线英语与数学游戏｜人教版3~9年级词库](https://eduplay.cc/zh/): EduPlay 英语游戏网站：免费在线英语与数学游戏，含人教版3~9年级词族点读、单词消消乐、记忆翻牌、数学口算等12款课间小游戏，无需下载，打开即玩。
 
 ## Chinese mirror (zh-CN) — Games
 
@@ -64,6 +65,8 @@
 - [EduPlay 拼写小蜜蜂 — 免费在线英语拼写游戏](https://eduplay.cc/zh/spelling-bee/): EduPlay Spelling Bee: hear the word, spell it right. Free online English spelling game with PEP grade 3 to grade 9 word lists, Chinese hints and slow replay. No download, no sign-up.
 - [EduPlay 单词拼拼乐 — 免费在线英语单词游戏](https://eduplay.cc/zh/word-scramble/): EduPlay Word Scramble: unscramble the letters to spell the word. Free online English word game with PEP grade 3 to grade 9 word lists and Chinese meaning hints. No download, no sign-up.
 - [EduPlay 句子小建筑 — 免费在线英语连词成句游戏](https://eduplay.cc/zh/sentence-builder/): EduPlay Sentence Builder: tap the mixed-up words into the right order to build the English sentence. Free online sentence game for grades 3 to 9, with Chinese meaning hints. No download, no sign-up.
+- [EduPlay 找不同 — 免费在线英语单词分类游戏](https://eduplay.cc/zh/odd-one-out/): EduPlay Odd One Out: four English words, three belong together and one does not. Tap the odd one out! Free online vocabulary game for grades 3 to 9, with Chinese meanings. No download, no sign-up.
+- [EduPlay 乘法小赛车 — 免费在线乘法口诀游戏](https://eduplay.cc/zh/times-table-race/): EduPlay Times Table Race: answer multiplication questions to drive your race car to the finish line before your rival! Free online times table game for grades 3 to 9. No download, no sign-up.
 - [教室安静神器 — 免费在线课堂噪音检测与安静森林 | EduPlay](https://eduplay.cc/zh/quiet-garden/): 教室安静神器（Quiet Garden）：用麦克风实时检测课堂分贝，安静越久森林长得越茂盛。课堂噪音管理可视化工具，数据只在本地、完全免费，无需下载。
 
 ## Chinese mirror (zh-CN) — Blog
@@ -84,10 +87,10 @@
 - [小学英语阅读怎么练？分级阅读路线 + 每天15分钟家庭练习 | EduPlay博客](https://eduplay.cc/zh/blog/english-reading/): 孩子单词都认识，句子却读不懂？从绘本指读到章节书的4级阅读路线，配五指法则选书与每天15分钟家庭练习，附免费认词游戏打牢词汇底子。
 - [背单词总是忘？间隔重复复习法 + 错词本：7天复习计划 | EduPlay博客](https://eduplay.cc/zh/blog/spaced-repetition-vocab/): 背单词总是忘？间隔重复复习法：遗忘先快后慢，用7天复习表（当天/+1/+2/+4/+7/+14）每天3-5分钟，配错词本三列法和免费单词游戏，记得牢又不费时。
 - [孩子只会蹦单词？开口说完整句：句型框替换法 + 每天10分钟口语练习 | EduPlay博客](https://eduplay.cc/zh/blog/speaking-full-sentences/): 孩子只会蹦单词、说不出完整句？句型框替换法一个框换十个词，每天10分钟3+4+3口语练习，配5个家庭小游戏和免费语序游戏Sentence Builder。
+- [一般现在时 vs 现在进行时总混？3 组信号词 + 一条时间线分清 | EduPlay博客](https://eduplay.cc/zh/blog/present-simple-vs-continuous/): 一般现在时和现在进行时总混？一条时间线分清习惯与此刻，3组信号词选时态，两个公式+三个易错点，7天每天10分钟练习，配免费语序与单词游戏。
 
 ## Chinese mirror (zh-CN) — Other pages
 
-- [EduPlay 找不同 — 免费在线英语单词分类游戏](https://eduplay.cc/zh/odd-one-out/): EduPlay Odd One Out: four English words, three belong together and one does not. Tap the odd one out! Free online vocabulary game for grades 3 to 9, with Chinese meanings. No download, no sign-up.
 - [隐私政策 — EduPlay 免费在线小学教育游戏](https://eduplay.cc/zh/privacy/): EduPlay 隐私政策：本站为面向小学生的免费教育游戏站，不收集可识别个人的信息，仅使用匿名聚合数据分析与浏览器本地进度存储。
 - [使用条款 — EduPlay 免费在线小学教育游戏](https://eduplay.cc/zh/terms/): EduPlay 使用条款：本站内容供教育及个人学习使用，按
 - [关于我们 — EduPlay 免费在线小学教育游戏](https://eduplay.cc/zh/about/): EduPlay 是一个完全免费的在线小学教育游戏站，用游戏化方式帮 3 年级至初一的孩子轻松学英语、练数学。了解我们的使命与理念。

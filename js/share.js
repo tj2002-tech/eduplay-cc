@@ -282,7 +282,8 @@
     'spelling-bee': ['Spelling Bee', '拼写小蜜蜂'],
     'word-scramble': ['Word Scramble', '单词拼拼乐'],
     'sentence-builder': ['Sentence Builder', '句子小建筑'],
-    'odd-one-out': ['Odd One Out', '找不同']
+    'odd-one-out': ['Odd One Out', '找不同'],
+    'times-table-race': ['Times Table Race', '乘法小赛车']
   };
   function scoreText(o) {
     var zh = lang() === 'zh';
