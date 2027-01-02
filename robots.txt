@@ -44,3 +44,32 @@ Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
+
+# Chinese search engines
+User-agent: Bytespider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: ToutiaoSpider
+Allow: /
+
+# Chinese AI crawlers
+User-agent: KimiBot
+Allow: /
+
+User-agent: Kimi-SearchBot
+Allow: /
+
+User-agent: Kimi-User
+Allow: /
+
+User-agent: QwenBot
+Allow: /
+
+User-agent: TongyiBot
+Allow: /
