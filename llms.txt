@@ -2,6 +2,25 @@
 
 > Free online English learning games for students in grades 3–9. English word games are based on PEP textbook vocabulary for grades 3–9; math, memory and Chinese idiom games cover their own ranges. All games run in the browser.
 
+## 中文镜像 (Chinese mirror)
+
+EduPlay 有完整的中文版，12 款游戏与全部页面均有中文界面，英语单词游戏词库按人教版（PEP）3~9 年级编排。中文用户请从中文首页开始：https://eduplay.cc/zh/ （hreflang zh-CN）。中文版索引见 https://eduplay.cc/llms-zh.txt 。
+
+- [单词消消乐](https://eduplay.cc/zh/word-match/): 英中配对消除游戏，人教版3~9年级词库，支持自定义词组。
+- [词力消消乐](https://eduplay.cc/zh/word-pop/): 翻牌配对消消乐，人教版3~9年级词库，支持自定义导入、限时挑战与课堂对战。
+- [拼写小蜜蜂](https://eduplay.cc/zh/spelling-bee/): 听读音拼单词，人教版3~9年级词库，带中文提示与慢速重听。
+- [单词拼拼乐](https://eduplay.cc/zh/word-scramble/): 字母乱序重排拼单词，人教版3~9年级词库，带中文意思提示。
+- [词族点读卡](https://eduplay.cc/zh/word-family/): 按语义家族成组学词，点击听发音，人教版3~9年级19组词族，带双语例句。
+- [句子小建筑](https://eduplay.cc/zh/sentence-builder/): 连词成句，把打乱的单词点回正确顺序，3~9年级三档难度，带中文意思与整句朗读。
+- [找不同](https://eduplay.cc/zh/odd-one-out/): 四个英文单词三个同类，点出不一样的那个，3~9年级三档难度，带中文意思与朗读。
+- [数学口算抢答](https://eduplay.cc/zh/math-blitz/): 限时口算加减乘除，三种难度覆盖小学1~6年级。
+- [乘法小赛车](https://eduplay.cc/zh/times-table-race/): 答对乘法题加速赛车，10题一局与对手竞速，3~9年级练乘法口诀。
+- [成语接龙](https://eduplay.cc/zh/idiom-chain/): 用上一个成语的最后一字接下一个成语，201个成语带拼音和释义。
+- [记忆翻牌](https://eduplay.cc/zh/memory-flip/): 翻牌找英中单词配对，训练记忆力与词汇量，多种难度。
+- [教室安静神器](https://eduplay.cc/zh/quiet-garden/): 麦克风实时检测课堂分贝、把安静可视化的课堂工具，数据只在本机。
+- [家长专区](https://eduplay.cc/zh/parents/): 家长指南——EduPlay 是什么、为什么目前免费无广告免注册、学习记录存在哪里、每天怎么练与常见问题。
+- [学习记录](https://eduplay.cc/zh/progress/): 单词游戏的学习记录与错词本，只保存在本机浏览器（localStorage），无需账号。
+
 ## Games
 
 - [Word Match](https://eduplay.cc/word-match/): English–Chinese vocabulary matching game, PEP grade 3 to grade 9 word lists, with custom word pairs.
@@ -46,6 +65,6 @@
 - [Privacy Policy](https://eduplay.cc/privacy/)
 - [Terms](https://eduplay.cc/terms/)
 
-Chinese mirror: https://eduplay.cc/zh/ (all pages, hreflang zh-CN)
+Chinese mirror: https://eduplay.cc/zh/ (all pages, hreflang zh-CN); Chinese index: https://eduplay.cc/llms-zh.txt
 
 Full index (every page with title and summary, incl. /zh/ mirror): https://eduplay.cc/llms-full.txt
